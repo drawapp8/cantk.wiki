@@ -1,3 +1,7 @@
+The style of [UIElement](https://github.com/drawapp8/cantk/wiki/UIElement).
+
+***
+
 * _lineColor_ The border color of element, if it has border.
 
 * _fillColor_ The background color of element.
