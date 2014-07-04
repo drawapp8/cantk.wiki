@@ -56,6 +56,31 @@ UIElement is the base class of all UI controls.
 * **removeChild**  Remove an element from the children array.
   * *child*  The element to remove.
 
+* **openWindow**  Open a new window.
+  * *name*  The name of new window.
+  * *onWindowClose*  Callback function, it will be called when new window closed.
+  * *closeCurrent*  If close current window before open new window.
+  * *initData*  The init data for new window, you can get it in the event onOpen/onBeforeOpen Event of window.
+
+Example:
+
+To open the window named "win-bonus" in the onClick event handler of a button.
+```
+this.openWindow("win-bonus", 
+	function (retInfo) {console.log("window closed.");});
+```
+
+* **closeWindow**  Close current window.
+  * *retInfo*  The parameter will be passed to callback function of onWindowClose specified when openWindow.
+
+Example:
+
+To close current window in the onClick event handler of a button.
+```
+var retCode = 0;
+this.closeWindow(retCode);
+```
+
 ## Events
 ***
 
