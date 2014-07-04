@@ -19,7 +19,7 @@ UIElement is the base class of all UI controls.
 
 * **name**  The name of the element.
 
-* **style**  The style of the element. see 
+* **style**  The style of the element. See [Style](https://github.com/drawapp8/cantk/wiki/style)
 
 * **scale**  The scale of the element.
 
