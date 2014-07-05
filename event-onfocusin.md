@@ -1,0 +1,1 @@
+* **onFocusIn()** This event is triggered when a editor get focus.
