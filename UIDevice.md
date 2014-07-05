@@ -1,5 +1,7 @@
 UIDevice works as a device simulator on PC browser, and no use on mobile device. In running mode, it contains only a screen, and in preview/design mode, it also contains some buttons.
 
+It is a subclass of [UIElement](https://github.com/drawapp8/cantk/wiki/UIElement).
+
 ***
 
 ## Attributes
