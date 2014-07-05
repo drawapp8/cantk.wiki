@@ -21,5 +21,15 @@ UIDevice works as a device simulator on PC browser, and no use on mobile device.
 
 * *snapIt()* take a screen shot of current window.
 
+## Screenshots
+
+***
+
+Running Mode Device:
+
+![Running Mode](https://raw.githubusercontent.com/wiki/drawapp8/cantk/screenshots/english/uidevice-running-mode.png)
 
 
+Design Mode Device:
+
+![Design Mode](https://raw.githubusercontent.com/wiki/drawapp8/cantk/screenshots/english/uidevice-design-mode.png)
