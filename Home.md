@@ -39,6 +39,11 @@ Features
 
 9. Support the main stream mobile platform, iOS, android, windows phone, firefox, blackberry, tizen, etc.
 
+Documentation
+==============================================
+
+[Application Programming Interface](https://github.com/drawapp8/cantk/wiki/English-API)
+
 Screenshots
 ==============================================
 
