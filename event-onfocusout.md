@@ -1,0 +1,1 @@
+* **onFocusOut()** This event is triggered when a editor lost focus.
