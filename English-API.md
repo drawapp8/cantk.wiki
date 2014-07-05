@@ -8,4 +8,7 @@
 
 * [UIScreen](https://github.com/drawapp8/cantk/wiki/UIScreen)
 
+* [UIWindowManager](https://github.com/drawapp8/cantk/wiki/UIWindowManager)
+
 * [UILabel](https://github.com/drawapp8/cantk/wiki/UILabel)
+
