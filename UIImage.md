@@ -1,4 +1,4 @@
-UImage is used to display an image. 
+UIImage is used to display an image. 
 
 It is a subclass of [UIElement](https://github.com/drawapp8/cantk/wiki/UIElement).
 
