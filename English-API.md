@@ -20,5 +20,15 @@
 
 * [UILabel](https://github.com/drawapp8/cantk/wiki/UILabel)
 
+* [UIImage](https://github.com/drawapp8/cantk/wiki/UIImage)
+
 * [UIButton](https://github.com/drawapp8/cantk/wiki/UIButton)
+
+* [UICheckBox](https://github.com/drawapp8/cantk/wiki/UICheckBox)
+
+* [UIRadioBox](https://github.com/drawapp8/cantk/wiki/UIRadioBox)
+
+* [UIColorTile](https://github.com/drawapp8/cantk/wiki/UIColorTile)
+
+* [UIColorButton](https://github.com/drawapp8/cantk/wiki/UIColorButton)
 
