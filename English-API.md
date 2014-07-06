@@ -18,3 +18,5 @@
 
 * [UILabel](https://github.com/drawapp8/cantk/wiki/UILabel)
 
+* [UIButton](https://github.com/drawapp8/cantk/wiki/UIButton)
+
