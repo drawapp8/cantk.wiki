@@ -16,6 +16,8 @@
 
 * [UIDialog](https://github.com/drawapp8/cantk/wiki/UIDialog)
 
+* [UIToolbar](https://github.com/drawapp8/cantk/wiki/UIToolbar)
+
 * [UILabel](https://github.com/drawapp8/cantk/wiki/UILabel)
 
 * [UIButton](https://github.com/drawapp8/cantk/wiki/UIButton)
