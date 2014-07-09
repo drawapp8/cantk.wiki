@@ -34,3 +34,16 @@ Any attributes or methods not listed here maybe changed in future, access them i
 
 * [UIColorButton](https://github.com/drawapp8/cantk/wiki/UIColorButton)
 
+* [UIGrid](https://github.com/drawapp8/cantk/wiki/UIGrid)
+
+* [UIGridView](https://github.com/drawapp8/cantk/wiki/UIGridView)
+
+* [UIList](https://github.com/drawapp8/cantk/wiki/UIList)
+
+* [UIListView](https://github.com/drawapp8/cantk/wiki/UIListView)
+
+* [UIPage](https://github.com/drawapp8/cantk/wiki/UIPage)
+
+* [UIViewPager](https://github.com/drawapp8/cantk/wiki/UIViewPager)
+
+* [UIPageIndicator](https://github.com/drawapp8/cantk/wiki/UIPageIndicator)
