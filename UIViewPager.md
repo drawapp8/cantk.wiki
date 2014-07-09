@@ -1,4 +1,4 @@
-UIViewPager is a UIPage manager, it shows only current UIPage to user. Generally, a tab control is composed of one UIViewPager, several UIPage and one UIPageIndicator.
+UIViewPager is a UIPage manager, it shows only current UIPage to user. Generally, a tab control is composed of one [UIViewPager](https://github.com/drawapp8/cantk/wiki/UIViewPager), several [UIPage](https://github.com/drawapp8/cantk/wiki/UIPage) and one [UIPageIndicator](https://github.com/drawapp8/cantk/wiki/UIPageIndicator).
 
 
 It is a subclass of [UIElement](https://github.com/drawapp8/cantk/wiki/UIElement).
