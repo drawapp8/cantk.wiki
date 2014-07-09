@@ -1,6 +1,6 @@
 UIGridView is similar with UIGrid, but it can scroll vertically.
 
-It is a subclass of [UIElement](https://github.com/drawapp8/cantk/wiki/UIGrid).
+It is a subclass of [UIGrid](https://github.com/drawapp8/cantk/wiki/UIGrid).
 
 
 ## Screenshots
