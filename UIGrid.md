@@ -22,6 +22,8 @@ It is a subclass of [UIElement](https://github.com/drawapp8/cantk/wiki/UIElement
 
 * **[onClick](https://github.com/drawapp8/cantk/wiki/event-onclick)** 
 
+* **[onInit](https://github.com/drawapp8/cantk/wiki/event-oninit)** 
+
 ## Screenshots
 
 ***
