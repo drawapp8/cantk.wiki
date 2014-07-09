@@ -1,4 +1,4 @@
-UIPage is just a normal container. UIViewPager manages several UIPage, and only show current page to user.
+UIPage is just a normal container. Generally, a tab control is composed of one [UIViewPager](https://github.com/drawapp8/cantk/wiki/UIViewPager), several [UIPage](https://github.com/drawapp8/cantk/wiki/UIPage) and one [UIPageIndicator](https://github.com/drawapp8/cantk/wiki/UIPageIndicator).
 
 It is a subclass of [UIElement](https://github.com/drawapp8/cantk/wiki/UIElement).
 
