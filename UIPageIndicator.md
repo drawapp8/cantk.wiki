@@ -1,4 +1,4 @@
-UIPageIndicator is used to indicate/change current page of UIViewPager. It is part of tab control.
+UIPageIndicator is used to indicate/change current page of UIViewPager. Generally, a tab control is composed of one UIViewPager, several UIPage and one UIPageIndicator.
 
 It is a subclass of [UIElement](https://github.com/drawapp8/cantk/wiki/UIElement).
 
