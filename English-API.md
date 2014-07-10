@@ -40,6 +40,7 @@ Any attributes or methods not listed here maybe changed in future, access them i
 
 * [UIGridView](https://github.com/drawapp8/cantk/wiki/UIGridView)
 
+* [UIListItem](https://github.com/drawapp8/cantk/wiki/UIListItem)
 * [UIList](https://github.com/drawapp8/cantk/wiki/UIList)
 
 * [UIListView](https://github.com/drawapp8/cantk/wiki/UIListView)
