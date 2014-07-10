@@ -34,6 +34,8 @@ Any attributes or methods not listed here maybe changed in future, access them i
 
 * [UIColorButton](https://github.com/drawapp8/cantk/wiki/UIColorButton)
 
+* [UISelect](https://github.com/drawapp8/cantk/wiki/UISelect)
+
 * [UIGrid](https://github.com/drawapp8/cantk/wiki/UIGrid)
 
 * [UIGridView](https://github.com/drawapp8/cantk/wiki/UIGridView)
