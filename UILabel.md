@@ -1,4 +1,4 @@
-Label is used to show text content to user. It is a subclass of [UIElement](https://github.com/drawapp8/cantk/wiki/UIElement).
+UILabel is used to show text content to user. It is a subclass of [UIElement](https://github.com/drawapp8/cantk/wiki/UIElement).
 
 
 ## Events
