@@ -1,20 +1,22 @@
-开源HTML5 Canvas UI Toolkit（cantk)发布
+开源HTML5 APP开发神器CanTK发布
 
-CanTK 是一套基于HTML5 Canvas的GUI系统，它提供了完整有控件库，事件分发系统，窗口管理系统和不同的平台的适配。CanTK 主要是为了解决HTML5 App两个难题：
+![3](http://bcs.duapp.com/dimages/cantk/3.png)
 
-1. 开发真正的Native体验的APP。HTML的基因是文档，它的长处是呈现内容，而不是与用户交互，所以不管怎么努力，都很难开发出与Native媲美的应用。即使拿目前最优秀的HTML5 Mobile Framework(如Sencha touch和KendoUI）开发出来的App来看，与网页相比，它们确定像APP，但是与真正的APP相比，它们更像网页。
+CanTK是一套基于HTML5 Canvas的GUI系统，它提供了完整的控件库，事件分发系统，窗口管理系统和不同的平台的适配。CanTK是为解决HTML5 App开发的两个基本难题而生的：
 
-HTML难以开发APP的原因很多：
+1. **开发真正Native体验的APP。** HTML的基因是文档，它的长处是呈现内容，而不是与用户交互，所以不管怎么努力，都很难开发出与Native媲美的应用。即使拿目前最优秀的HTML5 Mobile Framework(如Sencha touch和KendoUI）开发出来的App来看: 与网页相比，它们确实像APP，但是与真正的APP相比，它们又更像网页。这就是目前HTML5 APP最尴尬的地方。
 
-* HTML的基因是文档，文档内容微小的改变都会导致界面重排，而用户在操作过程界面需要不停的给用户反馈，界面的重排让HTML5 APP的性能总是不太理想。
+HTML难以胜任APP开发的主要原因有：
+
+* HTML的基因是文档，文档内容微小的改变都会导致界面重排，而用户操作过程有反馈是现代APP最基本的要求，这些反馈都导致界面需要不断重排，消耗大量的CPU时间，所以HTML APP有了性能不佳的名声。
 
 * HTML本身并没有窗口管理机制，通常都是通过加载不同的页面来模拟不同的窗口。由于页面加载本身需要时间，HTML5 APP界面切换时通常都要启用等待动画，这也极大的影响了用户体验。
 
-* HTML控件本身的局限难于模拟APP的外观效果，HTML只提供了最基本的控件，虽然可以通过CSS来模拟一些控件，但是原生GUI库相比那就差得太远了。
+* HTML控件本身的局限让模拟Native效果变得非常困难，HTML只提供了最基本的控件，虽然可以通过CSS来模拟一些控件，但是和原生GUI库相比那就差得太远了。
 
-* HTML5用来开发APP本身也是很困难的。很多外行都会说HTML不是很简单吗? HTML是很简单，但是用它开发APP却是很难，否则Sencha touch这些库就不是卖这么贵了。
+* HTML5用来开发APP本身也是很困难的。很多外行都会说HTML不是很简单吗? HTML是很简单！但是用它开发APP却是很难的，否则Sencha touch这些库就不可能卖这么贵了。
 
-其中有些原因可以通过工具或库来解决，有些原因是基因决定的而无法解决。HTML5的出现确实为HTML APP带来了转机，但是大部分厂商都是在CSS是动脑子，所以几年之后HTML5 APP仍然不死不活。
+上面有些原因可以通过工具或库来解决，有些原因则完全无法解决的。HTML5的出现确实为HTML APP带来了转机，因为HTML5 Canvas为开发者带来了巨大的灵活性，但是大部分厂商都是在CSS是动脑子，所以几年之后HTML5 APP仍然不死不活。
 
 CanTK则是完全放弃CSS和HTML控件，在HTML5 Canvas标签上实现的一套完整的GUI系统。虽然CanTK不是第一个在Canvas上做控件的，但是CanTK却是目前唯一一个完整的GUI系统。
 
