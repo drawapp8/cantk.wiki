@@ -23,5 +23,47 @@ CanTK则是完全放弃CSS和HTML控件，在HTML5 Canvas标签上实现的一�
 
 任何一个游戏玩家都知道，游戏场景是只是游戏的一部分，稍微的复杂一点的游戏都有其它界面，比如设置，装备和商店等等。仔细观察这些界面， 我们会发现它们除了皮肤外，与普通APP的界面都没有太大不同。而HTML5游戏引擎都是基于HTML5 Canvas实现的，它们都着重于图形渲染方面，而对于GUI控件方面非常弱，而HTML控件又很难与HTML5 Canvas无缝集成来，HTML5游戏开发者不得不花大量时间去做游戏界面。
 
-CanTK就是要解放HTML5游戏开发者在UI的工作，让他们专注于游戏本身的开发，而不是UI上花费太多时间。
+CanTK就是要解放HTML5游戏开发者在UI的工作，让他们专注于游戏本身的开发，而不是UI上花费太多时间。CanTK为目前流行的HTML5游戏引擎做了适配，其中包括cocos2d-html5, egret, pixi.js, panda.js和phaser.js，以后都会增加对其它游戏引擎的支持。以下HTML5游戏引擎的大佬们对CanTK的评价：
 
+游戏引擎cocos2d-html5作者林顺的评价：
+
+> 基本覆盖常用的app功能了，online demo做的非常用心。要是图表相关的控件能绑定数值，那就是开发app的神器了。
+
+游戏引擎egret开发者的评价：
+> 看起来很赞！！
+
+游戏引擎pixi.js开发者的评价：
+
+> This is great! lovely job @xianjimli!
+
+游戏引擎phaser.js开发者的评价：
+> Very nice :) The UI builder tool loads really slow for me, but it looks great.
+
+游戏引擎panda.js开发者的评价：
+> Amazing! :D
+
+CanTK的特色：
+
+* 完全开放源码给公司和个人免费使用(Under LGPL 2.0)。
+
+* 完整的GUI系统满足APP开发的需要。
+
+* 开发真正的Native-Like的应用程序。
+
+* 比传统HTML5 APP更好的性能和体验。
+
+* 无缝集成到HTML5各种游戏引擎。
+
+* 方便扩展实现任何你想要的控件。
+
+* 提供可视化开发工具，在线开发HTML5 APP和游戏。
+
+* 支持各种Mobile平台，测试过的平台包括iOS, android, windows phone, firefox, blackberry和tizen。
+
+
+在线demo
+https://jsgames.sinaapp.com/animal-link/
+https://jsgames.sinaapp.com/puzzle-1/
+http://dapp8.sinaapp.com/calculator/
+http://dapp8.sinaapp.com/stopwatch/
+http://gamebuilder.duapp.com/apprun.php?appid=511409555747143
