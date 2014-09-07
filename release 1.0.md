@@ -71,23 +71,23 @@ CanTK解放了HTML5游戏开发者在UI的工作，让他们专注于游戏本�
 
 **在线demo**
 
-[基本控件](http://gamebuilder.duapp.com/apprun.php?appid=511409555747143)
+[基本控件:http://gamebuilder.duapp.com/apprun.php?appid=511409555747143](http://gamebuilder.duapp.com/apprun.php?appid=511409555747143)
 
-[连连看](https://jsgames.sinaapp.com/animal-link/)
+[连连看:https://jsgames.sinaapp.com/animal-link/](https://jsgames.sinaapp.com/animal-link/)
 
-[拼图游戏](https://jsgames.sinaapp.com/puzzle-1/)
+[拼图游戏:https://jsgames.sinaapp.com/puzzle-1/](https://jsgames.sinaapp.com/puzzle-1/)
 
-[计算器](http://dapp8.sinaapp.com/calculator/)
+[计算器:http://dapp8.sinaapp.com/calculator/](http://dapp8.sinaapp.com/calculator/)
 
-[秒表](http://dapp8.sinaapp.com/stopwatch/)
+[秒表:http://dapp8.sinaapp.com/stopwatch/](http://dapp8.sinaapp.com/stopwatch/)
 
 * 项目链接
 
-[源码下载](https://github.com/drawapp8/cantk) 如果您觉得有用，请加星，谢谢:)
+[源码下载:https://github.com/drawapp8/cantk](https://github.com/drawapp8/cantk) (如果您觉得有用，请加星，谢谢:))
 
-[APP开发工具](http://www.drawapp8.com/appedit.php)
+[APP开发工具:http://www.drawapp8.com/appedit.php](http://www.drawapp8.com/appedit.php)
 
-[游戏开发工具](http://gamebuilder.duapp.com/)
+[游戏开发工具:http://gamebuilder.duapp.com/](http://gamebuilder.duapp.com/)
 
 * 屏幕截图
 
