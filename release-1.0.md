@@ -64,6 +64,8 @@ CanTK解放了HTML5游戏开发者在UI的工作，让他们专注于游戏本�
 
 * 提供可视化开发工具，在线开发HTML5 APP和游戏。
 
+* 根据Layout参数自动适配不同分辨率和密度的屏幕。
+
 * 用JSON取代HTML和CSS，全部界面数据放到一个压缩的JSON文件，一次加载全部界面(数据很少，30个窗口小于40K)，界面切换瞬间完成。
 
 * 支持各种Mobile平台，测试过的平台包括iOS, android, windows phone, firefox, blackberry和tizen。
