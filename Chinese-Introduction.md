@@ -1,7 +1,3 @@
-开源HTML5 APP开发神器CanTK发布
-
-![3](http://bcs.duapp.com/dimages/cantk/3.png)
-
 CanTK是一套基于HTML5 Canvas的GUI系统，它提供了完整的控件库，事件分发系统，窗口管理系统和不同的平台的适配。CanTK是为解决HTML5 App开发的两个基本难题而生的：
 
 1. **开发真正Native体验的APP。** 
