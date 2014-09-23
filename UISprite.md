@@ -8,8 +8,8 @@ It is a subclass of [UIElement](https://github.com/drawapp8/cantk/wiki/UIElement
 
 * **[onClick](https://github.com/drawapp8/cantk/wiki/event-onclick)** 
 * **[onUpdateTransform](https://github.com/drawapp8/cantk/wiki/event-onupdatetransform)** 
-* **[onBeginContact](https://github.com/drawapp8/cantk/wiki/event-onupdatetransform)** 
-* **[onEndContact](https://github.com/drawapp8/cantk/wiki/event-onupdatetransform)** 
+* **[onBeginContact](https://github.com/drawapp8/cantk/wiki/event-onbegincontact)** 
+* **[onEndContact](https://github.com/drawapp8/cantk/wiki/event-onendcontact)** 
 * **[onPointerDown](https://github.com/drawapp8/cantk/wiki/event-onpointerdown)** 
 * **[onPointerMove](https://github.com/drawapp8/cantk/wiki/event-onpointermove)** 
 * **[onPointerUp](https://github.com/drawapp8/cantk/wiki/event-onpointerup)** 
