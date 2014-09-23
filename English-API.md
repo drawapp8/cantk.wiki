@@ -4,6 +4,8 @@ Any attributes or methods not listed here maybe changed in future, access them i
 
 ***
 
+#### Basic Controls
+
 * [UIElement](https://github.com/drawapp8/cantk/wiki/UIElement)
 
 * [UIDevice](https://github.com/drawapp8/cantk/wiki/UIDevice)
@@ -50,3 +52,21 @@ Any attributes or methods not listed here maybe changed in future, access them i
 * [UIViewPager](https://github.com/drawapp8/cantk/wiki/UIViewPager)
 
 * [UIPageIndicator](https://github.com/drawapp8/cantk/wiki/UIPageIndicator)
+
+#### Game Scene
+
+* [UIScene](https://github.com/drawapp8/cantk/wiki/UIScene)
+
+* [UISprite](https://github.com/drawapp8/cantk/wiki/UISprite)
+
+* [UISkeletonAnimation](https://github.com/drawapp8/cantk/wiki/UISkeletonAnimation)
+
+* [UITransformAnimation](https://github.com/drawapp8/cantk/wiki/UITransformAnimation)
+
+* [UIFrameAnimation](https://github.com/drawapp8/cantk/wiki/UIFrameAnimation)
+
+* [UIBitmapFontText](https://github.com/drawapp8/cantk/wiki/UIBitmapFontText)
+
+* [UIFootprint](https://github.com/drawapp8/cantk/wiki/UIFootprint)
+
+
