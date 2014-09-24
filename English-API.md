@@ -85,3 +85,5 @@ Any attributes or methods not listed here maybe changed in future, access them i
 
 * [UIMouseJoint](https://github.com/drawapp8/cantk/wiki/UIMouseJoint)
 
+* [Box2d Manual](http://www.box2d.org/manual.html)
+
