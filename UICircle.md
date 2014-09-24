@@ -6,7 +6,6 @@ It is a subclass of [UIElement](https://github.com/drawapp8/cantk/wiki/UIElement
 
 ***
 
-* **[onClick](https://github.com/drawapp8/cantk/wiki/event-onclick)** 
 * **[onBeginContact](https://github.com/drawapp8/cantk/wiki/event-onbegincontact)** 
 * **[onEndContact](https://github.com/drawapp8/cantk/wiki/event-onendcontact)** 
 * **[onMoved](https://github.com/drawapp8/cantk/wiki/event-onmoved)** 
