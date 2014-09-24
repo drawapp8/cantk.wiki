@@ -69,6 +69,19 @@ Any attributes or methods not listed here maybe changed in future, access them i
 
 * [UIFootprint](https://github.com/drawapp8/cantk/wiki/UIFootprint)
 
-#### Physics
+#### Game Physics
+
+* [UIBox](https://github.com/drawapp8/cantk/wiki/UIBox)
 
 * [UICircle](https://github.com/drawapp8/cantk/wiki/UICircle)
+
+* [UIPolygon](https://github.com/drawapp8/cantk/wiki/UIPolygon)
+
+* [UIRevoluteJoint](https://github.com/drawapp8/cantk/wiki/UIRevoluteJoint)
+
+* [UIDistanceJoint](https://github.com/drawapp8/cantk/wiki/UIDistanceJoint)
+
+* [UIPulleyJoint](https://github.com/drawapp8/cantk/wiki/UIPulleyJoint)
+
+* [UIMouseJoint](https://github.com/drawapp8/cantk/wiki/UIMouseJoint)
+
