@@ -55,8 +55,6 @@ UIElement is the base class of all UI controls.
 
 * **find(name, recursive)**  find a child by its name.
 
-* **find(name, recursive)**  find a child by its name.
-
 * **animate(config)**  animate the element.
     * *config.duration*
     * *config.xStart*
