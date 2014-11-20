@@ -19,6 +19,10 @@ UIElement is the base class of all UI controls.
 
 * **name**  The name of the element.
 
+* **visible**  true if visible to user.
+
+* **enable**   true if react to user input.
+
 * **style**  The style of the element. See [Style](https://github.com/drawapp8/cantk/wiki/style)
 
 * **scale**  The scale of the element.
@@ -39,6 +43,8 @@ UIElement is the base class of all UI controls.
 
 * **getText()**  Get the text content of the element.
 
+* **setV(x, y)**  Set linear velocity of element(only if is is body).
+
 * **setValue(value)**  Set the value of the element. For most elements, its value is its text content.
 
 * **getValue()**  Get the value of the element.
@@ -47,11 +53,36 @@ UIElement is the base class of all UI controls.
 
 * **getName()**  Get the name of the element.
 
+* **find(name, recursive)**  find a child by its name.
+
+* **find(name, recursive)**  find a child by its name.
+
+* **animate(config)**  animate the element.
+    * *config.duration*
+    * *config.xStart*
+    * *config.yStart*
+    * *config.wStart*
+    * *config.hStart*
+    * *config.xEnd*
+    * *config.yEnd*
+    * *config.wEnd*
+    * *config.hEnd*
+    * *config.opacityStart*
+    * *config.opacityEnd*
+    * *config.rotationStart*
+    * *config.rotationEnd*
+    * *config.scaleStart*
+    * *config.scaleEnd*
+    * *config.onDone*
+
 * **postRedraw(rect)**  Request the system to redraw and update UI.
   * *rect*  The rectangle that need to be updated.
 
 * **addChild(child)**  Add an element into this element as a child.
   * *child*  The element to add.
+
+* **dupChild(name)**  duplicate a child.
+  * *name*  the name of the child.
 
 * **removeChild(child)**  Remove an element from the children array.
   * *child*  The element to remove.
