@@ -8,8 +8,11 @@ It is a subclass of [UIElement](https://github.com/drawapp8/cantk/wiki/UIElement
 
 ***
 
-* **gotoAndPlay(startFrame, endFrame, repeatTimes, onDone)** Play the images in given range, after repeatTimes times, it will call onDone.
+* **gotoAndPlay(startFrame, endFrame, repeatTimes, onDone, onOneCycle)** Play the images in given range, after repeatTimes times, it will call onDone, for each cycle it will call onOneCycle.
 
+* **play(groupName, repeatTimes, onDone, onOneCycle)** Play the images of groupName, after repeatTimes times, it will call onDone, for each cycle it will call onOneCycle.
+
+* **setFrameRate(frameRate)** Set frame rate.
 
 ## Events
 
