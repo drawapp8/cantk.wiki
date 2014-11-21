@@ -45,6 +45,8 @@ UIElement is the base class of all UI controls.
 
 * **setV(x, y)**  Set linear velocity of element(only if is is body).
 
+* **setPosition(x, y)**  set the position of the element.
+
 * **setValue(value)**  Set the value of the element. For most elements, its value is its text content.
 
 * **getValue()**  Get the value of the element.
