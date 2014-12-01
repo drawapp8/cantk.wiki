@@ -1,4 +1,4 @@
-UISelect是提供多个选项给用户，让其选择其一的控件。 
+UISelect是提供多个选项给用户，让用户选择其一的控件。 
 
 它是[UIElement](https://github.com/drawapp8/cantk/wiki/UIElement%E4%B8%AD%E6%96%87%E6%8E%A5%E5%8F%A3%E6%8F%8F%E8%BF%B0)的子类。
 
