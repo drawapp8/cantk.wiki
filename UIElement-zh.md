@@ -19,62 +19,62 @@ UIElement是所有组件的基类，它通常是一个矩形区域，有一定�
 
 * **visible**  控件是否对用户可见。
 
-* **enable**   true if react to user input.
+* **enable**   控件是否接受用户事件（对于刚体来说，同时会设置刚体的Active属性）。
 
-* **style**  The style of the element. See [Style](https://github.com/drawapp8/cantk/wiki/style)
+* **style**    控件的外观属性，如果字体和填充颜色等。参考[Style](https://github.com/drawapp8/cantk/wiki/style)
 
-* **scale**  The scale of the element.
+* **scale**  控件的缩放系数。
 
-* **rotation**  The rotation of the element.
+* **rotation**  控件的旋转角度（幅度）。
 
-* **opacity**  The opacity(alpha) of the element.
+* **opacity**  控件的透明度。
 
-* **children**  The children of the element.
+* **children** 控件的子控件（数组）。 
 
-* **parentShape**  The parent of the element.
+* **parentShape**  控件的父控件。
 
-## Methods
+## 成员函数
 
 ***
 
-* **setText(text)**  Set the text content of the element.
+* **setText(text)**  设置控件的文本内容，如控件上的文字。
 
-* **getText()**  Get the text content of the element.
+* **getText()**  获取控件的文本内容，如控件上的文字。
 
-* **setV(x, y)**  Set linear velocity of element(only if is is body).
+* **setV(x, y)**  设置控件的线性速度（仅对刚体有效），x，y的取值为null/undefined时，保留原来的值。
 
-* **setPosition(x, y)**  set the position of the element.
+* **setPosition(x, y)**  设置控件的位置。
 
-* **setValue(value)**  Set the value of the element. For most elements, its value is its text content.
+* **setValue(value)**  设置控件的值，不同控件的值有不同的意义，如进度条的值时进度，按钮的值就是上面的文本。
 
-* **getValue()**  Get the value of the element.
+* **getValue()**  获取控件的值。
 
-* **setName(name)**  Set the name of the element. The name can be used to find an element by call the method findChildByName.
+* **setName(name)**  设置控件的名称（通常在属性对话框时设置就行了，运行时一般不需要修改）。
 
-* **getName()**  Get the name of the element.
+* **getName()**  获取控件的名称。
 
-* **find(name, recursive)**  find a child by its name.
+* **find(name, recursive)**  通常过名称去查找子控件，recursive为true表示递归查找。
 
-* **animate(config)**  animate the element.
-    * *config.duration*
-    * *config.xStart*
-    * *config.yStart*
-    * *config.wStart*
-    * *config.hStart*
-    * *config.xEnd*
-    * *config.yEnd*
-    * *config.wEnd*
-    * *config.hEnd*
-    * *config.opacityStart*
-    * *config.opacityEnd*
-    * *config.rotationStart*
-    * *config.rotationEnd*
-    * *config.scaleStart*
-    * *config.scaleEnd*
-    * *config.onDone*
+* **animate(config)**  让控件动起来。
+    * *config.duration* 动画持续时间，单位为毫秒。
+    * *config.xStart* 控件的X坐标起始位置。
+    * *config.yStart* 控件的Y坐标起始位置。
+    * *config.wStart* 控件的宽度起始位置。
+    * *config.hStart* 控件的高度起始位置。
+    * *config.xEnd*   控件的X坐标结束位置。
+    * *config.yEnd*   控件的Y坐标结束位置。
+    * *config.wEnd*   控件的宽度结束位置。
+    * *config.hEnd*   控件的高度结束位置。
+    * *config.opacityStart* 控件的透明度起始值。
+    * *config.opacityEnd* 控件的透明度结束值。
+    * *config.rotationStart* 控件的角度起始值。
+    * *config.rotationEnd* 控件的角度结束值。
+    * *config.scaleStart* 控件的缩放比起始值。
+    * *config.scaleEnd* 控件的缩放比结束值。
+    * *config.onDone* 动画完成时的回调函数。
 
-* **postRedraw(rect)**  Request the system to redraw and update UI.
-  * *rect*  The rectangle that need to be updated.
+* **postRedraw(rect)**  请求系统重画控件。
+  * *rect*  要求更新区域，一般为null。
 
 * **addChild(child)**  Add an element into this element as a child.
   * *child*  The element to add.
