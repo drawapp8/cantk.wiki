@@ -14,7 +14,7 @@
 
 * [UIWindow](https://github.com/drawapp8/cantk/wiki/UIWindow%E4%B8%AD%E6%96%87%E6%8E%A5%E5%8F%A3%E6%8F%8F%E8%BF%B0)
 
-* [UINormalWindow](https://github.com/drawapp8/cantk/wiki/UINormalWindow)
+* [UINormalWindow](https://github.com/drawapp8/cantk/wiki/UINormalWindow%E4%B8%AD%E6%96%87%E6%8E%A5%E5%8F%A3%E6%8F%8F%E8%BF%B0)
 
 * [UIDialog](https://github.com/drawapp8/cantk/wiki/UIDialog)
 
