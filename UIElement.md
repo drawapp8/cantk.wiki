@@ -87,6 +87,8 @@ UIElement is the base class of all UI controls.
 * **removeChild(child)**  Remove an element from the children array.
   * *child*  The element to remove.
 
+* **getWindow()**  Get the window of current element. Generally, you need get the window, and then you can find other element in the window.
+
 * **openWindow(name, onWindowClose, closeCurrent, initData)**  Open a new window.
   * *name*  The name of new window.
   * *onWindowClose*  Callback function, it will be called when new window closed.
