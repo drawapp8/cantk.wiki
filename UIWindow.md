@@ -7,9 +7,6 @@ It is a subclass of [UIElement](https://github.com/drawapp8/cantk/wiki/UIElement
 
 ***
 
-* **setAnimHint(animHint)**  Set the animation hint, The animation hint is used to determine the animation type when open and close this window.
-  * *animHint*  Animation hint, the optional values are: "fade", "scale", "popup", "htranslate", "default".
-
 ## Events
 
 ***
