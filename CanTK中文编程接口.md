@@ -30,13 +30,13 @@
 
 * [UIRadioBox](https://github.com/drawapp8/cantk/wiki/UIRadioBox%E4%B8%AD%E6%96%87%E6%8E%A5%E5%8F%A3%E6%8F%8F%E8%BF%B0)
 
-* [UIColorTile](https://github.com/drawapp8/cantk/wiki/UIColorTile)
+* [UIColorTile](https://github.com/drawapp8/cantk/wiki/UIColorTile%E4%B8%AD%E6%96%87%E6%8E%A5%E5%8F%A3%E6%8F%8F%E8%BF%B0)
 
-* [UIColorButton](https://github.com/drawapp8/cantk/wiki/UIColorButton)
+* [UIColorButton](https://github.com/drawapp8/cantk/wiki/UIColorButton%E4%B8%AD%E6%96%87%E6%8E%A5%E5%8F%A3%E6%8F%8F%E8%BF%B0)
 
-* [UISelect](https://github.com/drawapp8/cantk/wiki/UISelect)
+* [UISelect](https://github.com/drawapp8/cantk/wiki/UISelect%E4%B8%AD%E6%96%87%E6%8E%A5%E5%8F%A3%E6%8F%8F%E8%BF%B0)
 
-* [UIGrid](https://github.com/drawapp8/cantk/wiki/UIGrid)
+* [UIGrid](https://github.com/drawapp8/cantk/wiki/UIGrid%E4%B8%AD%E6%96%87%E6%8E%A5%E5%8F%A3%E6%8F%8F%E8%BF%B0)
 
 * [UIGridView](https://github.com/drawapp8/cantk/wiki/UIGridView)
 
