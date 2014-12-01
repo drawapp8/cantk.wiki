@@ -1,7 +1,5 @@
 UIFrameAnimation is frame animation, it is a set of images played in turn. like UISprite, you can set its physicas attributes: shape, density, and etc. 
 
-It supports json spritesheet created with [TexturePacker](https://www.codeandweb.com/texturepacker),  the URL must like this: http://gamebuilder.duapp.com/cantk-game/assets/spritesheet/sample.json#image1.png, the json URL and image name seperated with a '#'.
-
 It is a subclass of [UIElement](https://github.com/drawapp8/cantk/wiki/UIElement).
 
 ## Methods
