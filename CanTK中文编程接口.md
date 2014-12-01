@@ -26,7 +26,7 @@
 
 * [UIButton](https://github.com/drawapp8/cantk/wiki/UIButton%E4%B8%AD%E6%96%87%E6%8E%A5%E5%8F%A3%E6%8F%8F%E8%BF%B0)
 
-* [UICheckBox](https://github.com/drawapp8/cantk/wiki/UICheckBox)
+* [UICheckBox](https://github.com/drawapp8/cantk/wiki/UICheckBox%E4%B8%AD%E6%96%87%E6%8E%A5%E5%8F%A3%E6%8F%8F%E8%BF%B0)
 
 * [UIRadioBox](https://github.com/drawapp8/cantk/wiki/UIRadioBox)
 
