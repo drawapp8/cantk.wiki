@@ -32,6 +32,6 @@ UIDevice 就是一个在PC浏览器中的手机等设备的模拟器。在集成
 ![Running Mode](https://raw.githubusercontent.com/wiki/drawapp8/cantk/screenshots/english/uidevice-running-mode.png)
 
 
-设置模式:
+设计模式:
 
 ![Design Mode](https://raw.githubusercontent.com/wiki/drawapp8/cantk/screenshots/english/uidevice-design-mode.png)
