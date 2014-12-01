@@ -38,9 +38,10 @@
 
 * [UIGrid](https://github.com/drawapp8/cantk/wiki/UIGrid%E4%B8%AD%E6%96%87%E6%8E%A5%E5%8F%A3%E6%8F%8F%E8%BF%B0)
 
-* [UIGridView](https://github.com/drawapp8/cantk/wiki/UIGridView)
+* [UIGridView](https://github.com/drawapp8/cantk/wiki/UIGridView%E4%B8%AD%E6%96%87%E6%8E%A5%E5%8F%A3%E6%8F%8F%E8%BF%B0)
 
 * [UIListItem](https://github.com/drawapp8/cantk/wiki/UIListItem)
+
 * [UIList](https://github.com/drawapp8/cantk/wiki/UIList)
 
 * [UIListView](https://github.com/drawapp8/cantk/wiki/UIListView)
