@@ -42,9 +42,9 @@
 
 * [UIListItem](https://github.com/drawapp8/cantk/wiki/UIListItem%E4%B8%AD%E6%96%87%E6%8E%A5%E5%8F%A3%E6%8F%8F%E8%BF%B0)
 
-* [UIList](https://github.com/drawapp8/cantk/wiki/UIList-%E4%B8%AD%E6%96%87%E6%8E%A5%E5%8F%A3%E6%8F%8F%E8%BF%B0)
+* [UIList](https://github.com/drawapp8/cantk/wiki/UIList%E4%B8%AD%E6%96%87%E6%8E%A5%E5%8F%A3%E6%8F%8F%E8%BF%B0)
 
-* [UIListView](https://github.com/drawapp8/cantk/wiki/UIListView)
+* [UIListView](https://github.com/drawapp8/cantk/wiki/UIListView%E4%B8%AD%E6%96%87%E6%8E%A5%E5%8F%A3%E6%8F%8F%E8%BF%B0)
 
 * [UIPage](https://github.com/drawapp8/cantk/wiki/UIPage)
 
