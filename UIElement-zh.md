@@ -76,41 +76,41 @@ UIElement是所有组件的基类，它通常是一个矩形区域，有一定�
 * **postRedraw(rect)**  请求系统重画控件。
   * *rect*  要求更新区域，一般为null。
 
-* **addChild(child)**  Add an element into this element as a child.
-  * *child*  The element to add.
+* **addChild(child)**  向控件中增加一个子控件。
+  * *child*  子控件
 
-* **dupChild(name)**  duplicate a child.
-  * *name*  the name of the child.
+* **dupChild(name)**  复制指定名称的child，并加入到子控件中。
+  * *name*  child的名称。
 
-* **removeChild(child)**  Remove an element from the children array.
-  * *child*  The element to remove.
+* **removeChild(child)**  删除指定的child。
+  * *child*  child对象。
 
-* **openWindow(name, onWindowClose, closeCurrent, initData)**  Open a new window.
-  * *name*  The name of new window.
-  * *onWindowClose*  Callback function, it will be called when new window closed.
-  * *closeCurrent*  If close current window before open new window.
-  * *initData*  The init data for new window, you can get it in the event onOpen/onBeforeOpen Event of window.
+* **openWindow(name, onWindowClose, closeCurrent, initData)**  打开新窗口。
+  * *name*  新窗口的名称。
+  * *onWindowClose(retInfo)*  新窗口关闭时的回调函数，用来返回函数。
+  * *closeCurrent*  打开新窗口时是否关闭当前窗口。
+  * *initData*  传递给新窗口的数据, 作为参数传递给新窗口的onOpen/onBeforeOpen事件。
 
-Example:
+示例:
 
-To open the window named "win-bonus" in the onClick event handler of a button.
+在按钮的onClikc事件中打开名为"win-bonus"的窗口。
 ```
 this.openWindow("win-bonus", 
 	function (retInfo) {console.log("window closed.");});
 ```
 
-* **closeWindow(retInfo)**  Close current window.
-  * *retInfo*  The parameter will be passed to callback function of onWindowClose specified when openWindow.
+* **closeWindow(retInfo)**  关闭当前窗口。
+  * *retInfo*  这个参数用来传递给打开窗口时指定的onWindowClose回调函数。
 
-Example:
+示例:
 
-To close current window in the onClick event handler of a button.
+在按钮的onClick事件中关闭窗口。
 ```
 var retCode = 0;
 this.closeWindow(retCode);
 ```
 
-## Events
+## 事件
 ***
 
 * **[onClick](https://github.com/drawapp8/cantk/wiki/event-onclick)** 
