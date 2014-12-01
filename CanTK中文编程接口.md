@@ -56,7 +56,7 @@
 
 * [UIScene](https://github.com/drawapp8/cantk/wiki/UIScene%E4%B8%AD%E6%96%87%E6%8E%A5%E5%8F%A3%E6%8F%8F%E8%BF%B0)
 
-* [UISprite](https://github.com/drawapp8/cantk/wiki/UISprite)
+* [UISprite](https://github.com/drawapp8/cantk/wiki/UISprite%E4%B8%AD%E6%96%87%E6%8E%A5%E5%8F%A3%E6%8F%8F%E8%BF%B0)
 
 * [UISkeletonAnimation](https://github.com/drawapp8/cantk/wiki/UISkeletonAnimation)
 
