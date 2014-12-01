@@ -4,7 +4,7 @@
 
 #### 基本控件
 
-* [UIElement](https://github.com/drawapp8/cantk/wiki/UIElement)
+* [UIElement](https://github.com/drawapp8/cantk/wiki/UIElement-zh)
 
 * [UIDevice](https://github.com/drawapp8/cantk/wiki/UIDevice)
 
