@@ -1,6 +1,6 @@
 UIDevice 就是一个在PC浏览器中的手机等设备的模拟器。在集成开发环境中，它包含切换窗口的按钮，切换横屏和竖屏的按钮，预览和编辑的按钮，和一个显示屏幕。
 
-它是[UIElement](https://github.com/drawapp8/cantk/wiki/UIElement)的子类。
+它是[UIElement](https://github.com/drawapp8/cantk/wiki/UIElement%E4%B8%AD%E6%96%87%E6%8E%A5%E5%8F%A3%E6%8F%8F%E8%BF%B0)的子类。
 
 ***
 
