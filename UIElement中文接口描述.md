@@ -85,6 +85,8 @@ UIElement是所有组件的基类，它通常是一个矩形区域，有一定�
 * **removeChild(child)**  删除指定的child。
   * *child*  child对象。
 
+* **getWindow()**  获取当前控件所在的窗口。这是一个很常用的函数，你需要通过这个函数得到窗口对象，然后通过窗口的find函数去找窗口上的其它控件。
+
 * **openWindow(name, onWindowClose, closeCurrent, initData)**  打开新窗口。
   * *name*  新窗口的名称。
   * *onWindowClose(retInfo)*  新窗口关闭时的回调函数，用来返回函数。
