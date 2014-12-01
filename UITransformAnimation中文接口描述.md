@@ -1,6 +1,6 @@
 UITransformAnimation它是一张图片，通过几何变换实现动画效果。如果启用物理引擎，它可以成为刚体。
 
-它是[UISprite](https://github.com/drawapp8/cantk/wiki/UISprite)的子类。
+它是[UISprite](https://github.com/drawapp8/cantk/wiki/UISprite%E4%B8%AD%E6%96%87%E6%8E%A5%E5%8F%A3%E6%8F%8F%E8%BF%B0)的子类。
 
 ## 成员函数
 
