@@ -70,11 +70,11 @@
 
 #### 游戏物理引擎控件
 
-* [UIBox](https://github.com/drawapp8/cantk/wiki/UIBox)
+* [UIBox](https://github.com/drawapp8/cantk/wiki/UIBox%E4%B8%AD%E6%96%87%E6%8E%A5%E5%8F%A3%E6%8F%8F%E8%BF%B0)
 
-* [UICircle](https://github.com/drawapp8/cantk/wiki/UICircle)
+* [UICircle](https://github.com/drawapp8/cantk/wiki/UICircle%E4%B8%AD%E6%96%87%E6%8E%A5%E5%8F%A3%E6%8F%8F%E8%BF%B0)
 
-* [UIPolygon](https://github.com/drawapp8/cantk/wiki/UIPolygon)
+* [UIPolygon](https://github.com/drawapp8/cantk/wiki/UIPolygon%E4%B8%AD%E6%96%87%E6%8E%A5%E5%8F%A3%E6%8F%8F%E8%BF%B0)
 
 * [UIRevoluteJoint](https://github.com/drawapp8/cantk/wiki/UIRevoluteJoint)
 
