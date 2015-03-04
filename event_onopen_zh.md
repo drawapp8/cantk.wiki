@@ -14,4 +14,4 @@
  //这里initData就是openWindow的最后一个参数"It is the title"。
  console.log(initData);
 ```
-* [在线Demo](http://osgames.duapp.com/apprun.html?appid=osgames1-511425027246552)
+* [onOpen事件示例](http://osgames.duapp.com/apprun.html?appid=osgames1-511425027246552&item=onOpen)
