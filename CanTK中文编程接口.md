@@ -84,6 +84,8 @@
 
 * [UIMouseJoint](https://github.com/drawapp8/cantk/wiki/ui_mousejoint_zh)
 
+* [UIDragger](https://github.com/drawapp8/cantk/wiki/ui_dragger_zh)
+
 * [Box2d Manual](http://www.box2d.org/manual.html)
 
 ### 事件列表
@@ -93,6 +95,16 @@
 * [onBeforeOpen](https://github.com/os-games-html5/gamebuilder-doc/wiki/event_onbeforeopen_zh)
 
 * [onClose](https://github.com/os-games-html5/gamebuilder-doc/wiki/event_onclose_zh)
+
+* [onSystemInit](https://github.com/os-games-html5/gamebuilder-doc/wiki/event_onsysteminit_zh)
+
+* [onSwipeUp](https://github.com/os-games-html5/gamebuilder-doc/wiki/event_onswipeup_zh)
+
+* [onSwipeDown](https://github.com/os-games-html5/gamebuilder-doc/wiki/event_onswipedown_zh)
+
+* [onSwipeLeft](https://github.com/os-games-html5/gamebuilder-doc/wiki/event_onswipeleft_zh)
+
+* [onSwipeRight](https://github.com/os-games-html5/gamebuilder-doc/wiki/event_onswiperight_zh)
 
 * [onLoadDone](https://github.com/os-games-html5/gamebuilder-doc/wiki/event_onloaddone_zh)
 
