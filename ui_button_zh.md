@@ -13,9 +13,11 @@ UIButton在被点击后触发一个回调函数，可以表现为图片或文字
 
 ***
 
+### 示例
+* [UIButton示例](http://osgames.duapp.com/apprun.html?appid=osgames1-511425027246552&item=UIButton)
+
+***
+
 ### 屏幕截图
 
 ![1](https://raw.githubusercontent.com/wiki/drawapp8/cantk/screenshots/english/ui-button.png)
-
-### 示例
-* [UIButton示例](http://osgames.duapp.com/apprun.html?appid=osgames1-511425027246552&item=UIButton)
