@@ -12,11 +12,13 @@ UIColorButton 颜色按钮，类似于颜色块，可以表现为矩形，圆角
 
 ***
 
+### 示例
+[UIColorButton示例](http://osgames.duapp.com/apprun.html?appid=osgames1-511425027246552&item=UIColorButton)
+
+***
+
 ### 屏幕截图
 
 ![1](https://raw.githubusercontent.com/wiki/drawapp8/cantk/screenshots/english/ui-color-button.png)
 
 ***
-
-### 示例
-[UIColorButton示例](http://osgames.duapp.com/apprun.html?appid=osgames1-511425027246552&item=UIColorButton)
