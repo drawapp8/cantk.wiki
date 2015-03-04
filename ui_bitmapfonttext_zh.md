@@ -130,12 +130,13 @@ UIBitmapFontText用图片来表示文字信息的控件。先用TexturePacker生
 
 ***
 
+### 示例
+[UIBitmapFontText示例](http://osgames.duapp.com/apprun.html?appid=osgames1-511425027246552&item=UIBitmapFontText)
+
+***
+
 ## Screenshots
 
 
 ![1](https://raw.githubusercontent.com/wiki/drawapp8/cantk/screenshots/english/ui-bitmap-font-text.png)
 
-***
-
-### 示例
-[UIBitmapFontText示例](http://osgames.duapp.com/apprun.html?appid=osgames1-511425027246552&item=UIBitmapFontText)
