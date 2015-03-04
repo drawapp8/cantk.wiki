@@ -4,14 +4,14 @@
 
 -----------
 ###示例
-1. 打开窗口:
+* 打开窗口:
 ```javascript
-this.openWindow("win-test", 
+ this.openWindow("win-test", 
 	function (retCode) {console.log("window closed.");}, false, "It is the title");
 ```
-2. 处理onOpen事件:
+* 处理onOpen事件:
 ```
-//这里initData就是openWindow的最后一个参数"It is the title"。
-console.log(initData);
+ //这里initData就是openWindow的最后一个参数"It is the title"。
+ console.log(initData);
 ```
-3.[在线Demo](http://osgames.duapp.com/apprun.html?appid=osgames1-511425027246552)
+* [在线Demo](http://osgames.duapp.com/apprun.html?appid=osgames1-511425027246552)
