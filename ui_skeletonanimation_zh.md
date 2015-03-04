@@ -22,11 +22,12 @@ UISkeletonAnimation是骨骼动画，目前支持[dragonbone](https://github.com
 
 ***
 
+### 示例
+* [UISkeletonAnimation示例](http://osgames.duapp.com/apprun.html?appid=osgames1-511425027246552&item=UISkeletonAnimation)
+
+***
+
 ### 屏幕截图
 
 ![1](https://raw.githubusercontent.com/wiki/drawapp8/cantk/screenshots/english/ui-skeleton-animation.png)
 
-***
-
-### 示例
-* [UISkeletonAnimation示例](http://osgames.duapp.com/apprun.html?appid=osgames1-511425027246552&item=UISkeletonAnimation)
