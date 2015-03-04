@@ -20,4 +20,4 @@
 
 --------------
 ### 示例
-[UIStatus示例](http://osgames.duapp.com/gamebuilder.php?appid=osgames1-191423021537646)
+[UIStatus示例](http://osgames.duapp.com/apprun.html?appid=osgames1-511425027246552&item=UIStatus)
