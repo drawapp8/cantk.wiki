@@ -38,7 +38,7 @@
 
 * [UIGrid](https://github.com/drawapp8/cantk/wiki/ui_grid_zh)
 
-* [UIGridView](https://github.com/drawapp8/cantk/wiki/ui_gridvew_zh)
+* [UIGridView](https://github.com/drawapp8/cantk/wiki/ui_gridview_zh)
 
 * [UIListItem](https://github.com/drawapp8/cantk/wiki/ui_listitem_zh)
 
