@@ -4,84 +4,142 @@
 
 #### 基本控件
 
-* [UIElement](https://github.com/drawapp8/cantk/wiki/UIElement%E4%B8%AD%E6%96%87%E6%8E%A5%E5%8F%A3%E6%8F%8F%E8%BF%B0)
+* [UIElement](https://github.com/drawapp8/cantk/wiki/ui_element_zh)
 
-* [UIDevice](https://github.com/drawapp8/cantk/wiki/UIDevice%E4%B8%AD%E6%96%87%E6%8E%A5%E5%8F%A3%E6%8F%8F%E8%BF%B0)
+* [UIDevice](https://github.com/drawapp8/cantk/wiki/ui_device_zh)
 
-* [UIScreen](https://github.com/drawapp8/cantk/wiki/UIScreen%E4%B8%AD%E6%96%87%E6%8E%A5%E5%8F%A3%E6%8F%8F%E8%BF%B0)
+* [UIScreen](https://github.com/drawapp8/cantk/wiki/ui_screen_zh)
 
-* [UIWindowManager](https://github.com/drawapp8/cantk/wiki/UIWindowManager%E4%B8%AD%E6%96%87%E6%8E%A5%E5%8F%A3%E6%8F%8F%E8%BF%B0)
+* [UIWindowManager](https://github.com/drawapp8/cantk/wiki/ui_windowmanager_zh)
 
-* [UIWindow](https://github.com/drawapp8/cantk/wiki/UIWindow%E4%B8%AD%E6%96%87%E6%8E%A5%E5%8F%A3%E6%8F%8F%E8%BF%B0)
+* [UIWindow](https://github.com/drawapp8/cantk/wiki/ui_window_zh)
 
-* [UINormalWindow](https://github.com/drawapp8/cantk/wiki/UINormalWindow%E4%B8%AD%E6%96%87%E6%8E%A5%E5%8F%A3%E6%8F%8F%E8%BF%B0)
+* [UINormalWindow](https://github.com/drawapp8/cantk/wiki/ui_normalwindow_zh)
 
-* [UIDialog](https://github.com/drawapp8/cantk/wiki/UIDialog%E4%B8%AD%E6%96%87%E6%8E%A5%E5%8F%A3%E6%8F%8F%E8%BF%B0)
+* [UIDialog](https://github.com/drawapp8/cantk/wiki/ui_dialog_zh)
 
-* [UIToolbar](https://github.com/drawapp8/cantk/wiki/UIToolbar%E4%B8%AD%E6%96%87%E6%8E%A5%E5%8F%A3%E6%8F%8F%E8%BF%B0)
+* [UIToolbar](https://github.com/drawapp8/cantk/wiki/ui_toolbar_zh)
 
-* [UILabel](https://github.com/drawapp8/cantk/wiki/UILabel%E4%B8%AD%E6%96%87%E6%8E%A5%E5%8F%A3%E6%8F%8F%E8%BF%B0)
+* [UILabel](https://github.com/drawapp8/cantk/wiki/ui_label_zh)
 
-* [UIImage](https://github.com/drawapp8/cantk/wiki/UIImage%E4%B8%AD%E6%96%87%E6%8E%A5%E5%8F%A3%E6%8F%8F%E8%BF%B0)
+* [UIImage](https://github.com/drawapp8/cantk/wiki/ui_image_zh)
 
-* [UIButton](https://github.com/drawapp8/cantk/wiki/UIButton%E4%B8%AD%E6%96%87%E6%8E%A5%E5%8F%A3%E6%8F%8F%E8%BF%B0)
+* [UIButton](https://github.com/drawapp8/cantk/wiki/ui_button_zh)
 
-* [UICheckBox](https://github.com/drawapp8/cantk/wiki/UICheckBox%E4%B8%AD%E6%96%87%E6%8E%A5%E5%8F%A3%E6%8F%8F%E8%BF%B0)
+* [UICheckBox](https://github.com/drawapp8/cantk/wiki/ui_checkbox_zh)
 
-* [UIRadioBox](https://github.com/drawapp8/cantk/wiki/UIRadioBox%E4%B8%AD%E6%96%87%E6%8E%A5%E5%8F%A3%E6%8F%8F%E8%BF%B0)
+* [UIRadioBox](https://github.com/drawapp8/cantk/wiki/ui_radiobox_zh)
 
-* [UIColorTile](https://github.com/drawapp8/cantk/wiki/UIColorTile%E4%B8%AD%E6%96%87%E6%8E%A5%E5%8F%A3%E6%8F%8F%E8%BF%B0)
+* [UIColorTile](https://github.com/drawapp8/cantk/wiki/ui_colortile_zh)
 
-* [UIColorButton](https://github.com/drawapp8/cantk/wiki/UIColorButton%E4%B8%AD%E6%96%87%E6%8E%A5%E5%8F%A3%E6%8F%8F%E8%BF%B0)
+* [UIColorButton](https://github.com/drawapp8/cantk/wiki/ui_colorbutton_zh)
 
-* [UISelect](https://github.com/drawapp8/cantk/wiki/UISelect%E4%B8%AD%E6%96%87%E6%8E%A5%E5%8F%A3%E6%8F%8F%E8%BF%B0)
+* [UISelect](https://github.com/drawapp8/cantk/wiki/ui_select_zh)
 
-* [UIGrid](https://github.com/drawapp8/cantk/wiki/UIGrid%E4%B8%AD%E6%96%87%E6%8E%A5%E5%8F%A3%E6%8F%8F%E8%BF%B0)
+* [UIGrid](https://github.com/drawapp8/cantk/wiki/ui_grid_zh)
 
-* [UIGridView](https://github.com/drawapp8/cantk/wiki/UIGridView%E4%B8%AD%E6%96%87%E6%8E%A5%E5%8F%A3%E6%8F%8F%E8%BF%B0)
+* [UIGridView](https://github.com/drawapp8/cantk/wiki/ui_gridvew_zh)
 
-* [UIListItem](https://github.com/drawapp8/cantk/wiki/UIListItem%E4%B8%AD%E6%96%87%E6%8E%A5%E5%8F%A3%E6%8F%8F%E8%BF%B0)
+* [UIListItem](https://github.com/drawapp8/cantk/wiki/ui_listitem_zh)
 
-* [UIList](https://github.com/drawapp8/cantk/wiki/UIList%E4%B8%AD%E6%96%87%E6%8E%A5%E5%8F%A3%E6%8F%8F%E8%BF%B0)
+* [UIList](https://github.com/drawapp8/cantk/wiki/ui_list_zh)
 
-* [UIListView](https://github.com/drawapp8/cantk/wiki/UIListView%E4%B8%AD%E6%96%87%E6%8E%A5%E5%8F%A3%E6%8F%8F%E8%BF%B0)
+* [UIListView](https://github.com/drawapp8/cantk/wiki/ui_listview_zh)
 
-* [UIPage](https://github.com/drawapp8/cantk/wiki/UIPage%E4%B8%AD%E6%96%87%E6%8E%A5%E5%8F%A3%E6%8F%8F%E8%BF%B0)
+* [UIPage](https://github.com/drawapp8/cantk/wiki/ui_page_zh)
 
-* [UIViewPager](https://github.com/drawapp8/cantk/wiki/UIViewPager%E4%B8%AD%E6%96%87%E6%8E%A5%E5%8F%A3%E6%8F%8F%E8%BF%B0)
+* [UIViewPager](https://github.com/drawapp8/cantk/wiki/ui_viewpagerz_zh)
 
-* [UIPageIndicator](https://github.com/drawapp8/cantk/wiki/UIPageIndicator%E4%B8%AD%E6%96%87%E6%8E%A5%E5%8F%A3%E6%8F%8F%E8%BF%B0)
+* [UIPageIndicator](https://github.com/drawapp8/cantk/wiki/ui_pageindicator_zh)
 
 #### 游戏控件
 
-* [UIScene](https://github.com/drawapp8/cantk/wiki/UIScene%E4%B8%AD%E6%96%87%E6%8E%A5%E5%8F%A3%E6%8F%8F%E8%BF%B0)
+* [UIScene](https://github.com/drawapp8/cantk/wiki/ui_scene_zh)
 
-* [UISprite](https://github.com/drawapp8/cantk/wiki/UISprite%E4%B8%AD%E6%96%87%E6%8E%A5%E5%8F%A3%E6%8F%8F%E8%BF%B0)
+* [UISprite](https://github.com/drawapp8/cantk/wiki/ui_sprite_zh)
 
-* [UISkeletonAnimation](https://github.com/drawapp8/cantk/wiki/UISkeletonAnimation%E4%B8%AD%E6%96%87%E6%8E%A5%E5%8F%A3%E6%8F%8F%E8%BF%B0)
+* [UISkeletonAnimation](https://github.com/drawapp8/cantk/wiki/ui_skeletonanimation_zh)
 
-* [UITransformAnimation](https://github.com/drawapp8/cantk/wiki/UITransformAnimation中文接口描述)
+* [UITransformAnimation](https://github.com/drawapp8/cantk/wiki/ui_transformanimation_zh)
 
-* [UIFrameAnimation](https://github.com/drawapp8/cantk/wiki/UIFrameAnimation%E4%B8%AD%E6%96%87%E6%8E%A5%E5%8F%A3%E6%8F%8F%E8%BF%B0)
+* [UIFrameAnimation](https://github.com/drawapp8/cantk/wiki/ui_frameanimation_zh)
 
-* [UIBitmapFontText](https://github.com/drawapp8/cantk/wiki/UIBitmapFontText%E4%B8%AD%E6%96%87%E6%8E%A5%E5%8F%A3%E6%8F%8F%E8%BF%B0)
+* [UIBitmapFontText](https://github.com/drawapp8/cantk/wiki/ui_bitmapfonttext_zh)
 
-* [UIFootprint](https://github.com/drawapp8/cantk/wiki/UIFootprint)
+* [UIFootprint](https://github.com/drawapp8/cantk/wiki/ui_footprint_zh)
 
 #### 游戏物理引擎控件
 
-* [UIBox](https://github.com/drawapp8/cantk/wiki/UIBox%E4%B8%AD%E6%96%87%E6%8E%A5%E5%8F%A3%E6%8F%8F%E8%BF%B0)
+* [UIBox](https://github.com/drawapp8/cantk/wiki/ui_box_zh)
 
-* [UICircle](https://github.com/drawapp8/cantk/wiki/UICircle%E4%B8%AD%E6%96%87%E6%8E%A5%E5%8F%A3%E6%8F%8F%E8%BF%B0)
+* [UICircle](https://github.com/drawapp8/cantk/wiki/ui_circle_zh)
 
-* [UIPolygon](https://github.com/drawapp8/cantk/wiki/UIPolygon%E4%B8%AD%E6%96%87%E6%8E%A5%E5%8F%A3%E6%8F%8F%E8%BF%B0)
+* [UIPolygon](https://github.com/drawapp8/cantk/wiki/ui_polygon_zh)
 
-* [UIRevoluteJoint](https://github.com/drawapp8/cantk/wiki/UIRevoluteJoint)
+* [UIRevoluteJoint](https://github.com/drawapp8/cantk/wiki/ui_revolutejoint_zh)
 
-* [UIDistanceJoint](https://github.com/drawapp8/cantk/wiki/UIDistanceJoint)
+* [UIDistanceJoint](https://github.com/drawapp8/cantk/wiki/ui_distancejoint_zh)
 
-* [UIPulleyJoint](https://github.com/drawapp8/cantk/wiki/UIPulleyJoint)
+* [UIPulleyJoint](https://github.com/drawapp8/cantk/wiki/ui_pulleyjoint_zh)
 
-* [UIMouseJoint](https://github.com/drawapp8/cantk/wiki/UIMouseJoint)
+* [UIMouseJoint](https://github.com/drawapp8/cantk/wiki/ui_mousejoint_zh)
 
 * [Box2d Manual](http://www.box2d.org/manual.html)
+
+### 事件列表
+
+* [onOpen](https://github.com/os-games-html5/gamebuilder-doc/wiki/event_onopen_zh)
+
+* [onBeforeOpen](https://github.com/os-games-html5/gamebuilder-doc/wiki/event_onbeforeopen_zh)
+
+* [onClose](https://github.com/os-games-html5/gamebuilder-doc/wiki/event_onclose_zh)
+
+* [onLoadDone](https://github.com/os-games-html5/gamebuilder-doc/wiki/event_onloaddone_zh)
+
+* [onLoad](https://github.com/os-games-html5/gamebuilder-doc/wiki/event_onload_zh)
+
+* [onUnload](https://github.com/os-games-html5/gamebuilder-doc/wiki/event_onunload_zh)
+
+* [onBeginContact](https://github.com/os-games-html5/gamebuilder-doc/wiki/event_onbegincontact_zh)
+
+* [onEndContact](https://github.com/os-games-html5/gamebuilder-doc/wiki/event_onendcontact_zh)
+
+* [onChanged](https://github.com/os-games-html5/gamebuilder-doc/wiki/event_onchanged_zh)
+
+* [onChanging](https://github.com/os-games-html5/gamebuilder-doc/wiki/event_onchanging_zh)
+
+* [onClick](https://github.com/os-games-html5/gamebuilder-doc/wiki/event_onclick_zh)
+
+* [onDoubleClick](https://github.com/os-games-html5/gamebuilder-doc/wiki/event_ondoubleclick_zh)
+
+* [onFocusIn](https://github.com/os-games-html5/gamebuilder-doc/wiki/event_onfocusin_zh)
+
+* [onFocusOut](https://github.com/os-games-html5/gamebuilder-doc/wiki/event_onfocusout_zh)
+
+* [onGesture](https://github.com/os-games-html5/gamebuilder-doc/wiki/event_ongesture_zh)
+
+* [onInit](https://github.com/os-games-html5/gamebuilder-doc/wiki/event_oninit_zh)
+
+* [onKeyDown](https://github.com/os-games-html5/gamebuilder-doc/wiki/event_onkeydown_zh)
+
+* [onKeyUp](https://github.com/os-games-html5/gamebuilder-doc/wiki/event_onkeyup_zh)
+
+* [onLongPress](https://github.com/os-games-html5/gamebuilder-doc/wiki/event_onlongpress_zh)
+
+* [onMoved](https://github.com/os-games-html5/gamebuilder-doc/wiki/event_onmoved_zh)
+
+* [onPaint](https://github.com/os-games-html5/gamebuilder-doc/wiki/event_onpaint_zh)
+
+* [onPointerDown](https://github.com/os-games-html5/gamebuilder-doc/wiki/event_onpinterdown_zh)
+
+* [onPointerMove](https://github.com/os-games-html5/gamebuilder-doc/wiki/event_onpointermove_zh)
+
+* [onPointerUp](https://github.com/os-games-html5/gamebuilder-doc/wiki/event_onpointerup_zh)
+
+* [onSwitchToBack](https://github.com/os-games-html5/gamebuilder-doc/wiki/event_onswitchtoback_zh)
+
+* [onSwitchToFront](https://github.com/os-games-html5/gamebuilder-doc/wiki/event_onswitchtofront_zh)
+
+* [onTimeout](https://github.com/os-games-html5/gamebuilder-doc/wiki/event_ontimeout_zh)
+
+* [onUpdateTransform](https://github.com/os-games-html5/gamebuilder-doc/wiki/event_onupdatetransform_zh)
