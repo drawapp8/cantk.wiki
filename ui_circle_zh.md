@@ -12,4 +12,4 @@ UICircle是物理引擎中的圆形刚体。在运行时可以可见也可以不
 * **[onMoved](https://github.com/os-games-html5/gamebuilder-doc/wiki/event_onmoved_zh)** 
 
 ###示例
-* [示例](http://osgames.duapp.com/apprun.html?appid=osgames1-511425027246552&item=UICircle)
+* [UICircle示例](http://osgames.duapp.com/apprun.html?appid=osgames1-511425027246552&item=UICircle)
