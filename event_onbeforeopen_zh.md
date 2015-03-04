@@ -17,3 +17,5 @@ this.openWindow("win-test",
 ``` javascript
 console.log(initData);
 ```
+
+[在线demo](http://osgames.duapp.com/apprun.html?appid=osgames1-511425027246552)
