@@ -90,68 +90,68 @@
 
 ### 事件列表
 
-* [onOpen](https://github.com/os-games-html5/gamebuilder-doc/wiki/event_onopen_zh)
+* [onOpen](https://github.com/drawapp8/cantk/wiki/event_onopen_zh)
 
-* [onBeforeOpen](https://github.com/os-games-html5/gamebuilder-doc/wiki/event_onbeforeopen_zh)
+* [onBeforeOpen](https://github.com/drawapp8/cantk/wiki/event_onbeforeopen_zh)
 
-* [onClose](https://github.com/os-games-html5/gamebuilder-doc/wiki/event_onclose_zh)
+* [onClose](https://github.com/drawapp8/cantk/wiki/event_onclose_zh)
 
-* [onSystemInit](https://github.com/os-games-html5/gamebuilder-doc/wiki/event_onsysteminit_zh)
+* [onSystemInit](https://github.com/drawapp8/cantk/wiki/event_onsysteminit_zh)
 
-* [onSwipeUp](https://github.com/os-games-html5/gamebuilder-doc/wiki/event_onswipeup_zh)
+* [onSwipeUp](https://github.com/drawapp8/cantk/wiki/event_onswipeup_zh)
 
-* [onSwipeDown](https://github.com/os-games-html5/gamebuilder-doc/wiki/event_onswipedown_zh)
+* [onSwipeDown](https://github.com/drawapp8/cantk/wiki/event_onswipedown_zh)
 
-* [onSwipeLeft](https://github.com/os-games-html5/gamebuilder-doc/wiki/event_onswipeleft_zh)
+* [onSwipeLeft](https://github.com/drawapp8/cantk/wiki/event_onswipeleft_zh)
 
-* [onSwipeRight](https://github.com/os-games-html5/gamebuilder-doc/wiki/event_onswiperight_zh)
+* [onSwipeRight](https://github.com/drawapp8/cantk/wiki/event_onswiperight_zh)
 
-* [onLoadDone](https://github.com/os-games-html5/gamebuilder-doc/wiki/event_onloaddone_zh)
+* [onLoadDone](https://github.com/drawapp8/cantk/wiki/event_onloaddone_zh)
 
-* [onLoad](https://github.com/os-games-html5/gamebuilder-doc/wiki/event_onload_zh)
+* [onLoad](https://github.com/drawapp8/cantk/wiki/event_onload_zh)
 
-* [onUnload](https://github.com/os-games-html5/gamebuilder-doc/wiki/event_onunload_zh)
+* [onUnload](https://github.com/drawapp8/cantk/wiki/event_onunload_zh)
 
-* [onBeginContact](https://github.com/os-games-html5/gamebuilder-doc/wiki/event_onbegincontact_zh)
+* [onBeginContact](https://github.com/drawapp8/cantk/wiki/event_onbegincontact_zh)
 
-* [onEndContact](https://github.com/os-games-html5/gamebuilder-doc/wiki/event_onendcontact_zh)
+* [onEndContact](https://github.com/drawapp8/cantk/wiki/event_onendcontact_zh)
 
-* [onChanged](https://github.com/os-games-html5/gamebuilder-doc/wiki/event_onchanged_zh)
+* [onChanged](https://github.com/drawapp8/cantk/wiki/event_onchanged_zh)
 
-* [onChanging](https://github.com/os-games-html5/gamebuilder-doc/wiki/event_onchanging_zh)
+* [onChanging](https://github.com/drawapp8/cantk/wiki/event_onchanging_zh)
 
-* [onClick](https://github.com/os-games-html5/gamebuilder-doc/wiki/event_onclick_zh)
+* [onClick](https://github.com/drawapp8/cantk/wiki/event_onclick_zh)
 
-* [onDoubleClick](https://github.com/os-games-html5/gamebuilder-doc/wiki/event_ondoubleclick_zh)
+* [onDoubleClick](https://github.com/drawapp8/cantk/wiki/event_ondoubleclick_zh)
 
-* [onFocusIn](https://github.com/os-games-html5/gamebuilder-doc/wiki/event_onfocusin_zh)
+* [onFocusIn](https://github.com/drawapp8/cantk/wiki/event_onfocusin_zh)
 
-* [onFocusOut](https://github.com/os-games-html5/gamebuilder-doc/wiki/event_onfocusout_zh)
+* [onFocusOut](https://github.com/drawapp8/cantk/wiki/event_onfocusout_zh)
 
-* [onGesture](https://github.com/os-games-html5/gamebuilder-doc/wiki/event_ongesture_zh)
+* [onGesture](https://github.com/drawapp8/cantk/wiki/event_ongesture_zh)
 
-* [onInit](https://github.com/os-games-html5/gamebuilder-doc/wiki/event_oninit_zh)
+* [onInit](https://github.com/drawapp8/cantk/wiki/event_oninit_zh)
 
-* [onKeyDown](https://github.com/os-games-html5/gamebuilder-doc/wiki/event_onkeydown_zh)
+* [onKeyDown](https://github.com/drawapp8/cantk/wiki/event_onkeydown_zh)
 
-* [onKeyUp](https://github.com/os-games-html5/gamebuilder-doc/wiki/event_onkeyup_zh)
+* [onKeyUp](https://github.com/drawapp8/cantk/wiki/event_onkeyup_zh)
 
-* [onLongPress](https://github.com/os-games-html5/gamebuilder-doc/wiki/event_onlongpress_zh)
+* [onLongPress](https://github.com/drawapp8/cantk/wiki/event_onlongpress_zh)
 
-* [onMoved](https://github.com/os-games-html5/gamebuilder-doc/wiki/event_onmoved_zh)
+* [onMoved](https://github.com/drawapp8/cantk/wiki/event_onmoved_zh)
 
-* [onPaint](https://github.com/os-games-html5/gamebuilder-doc/wiki/event_onpaint_zh)
+* [onPaint](https://github.com/drawapp8/cantk/wiki/event_onpaint_zh)
 
-* [onPointerDown](https://github.com/os-games-html5/gamebuilder-doc/wiki/event_onpinterdown_zh)
+* [onPointerDown](https://github.com/drawapp8/cantk/wiki/event_onpinterdown_zh)
 
-* [onPointerMove](https://github.com/os-games-html5/gamebuilder-doc/wiki/event_onpointermove_zh)
+* [onPointerMove](https://github.com/drawapp8/cantk/wiki/event_onpointermove_zh)
 
-* [onPointerUp](https://github.com/os-games-html5/gamebuilder-doc/wiki/event_onpointerup_zh)
+* [onPointerUp](https://github.com/drawapp8/cantk/wiki/event_onpointerup_zh)
 
-* [onSwitchToBack](https://github.com/os-games-html5/gamebuilder-doc/wiki/event_onswitchtoback_zh)
+* [onSwitchToBack](https://github.com/drawapp8/cantk/wiki/event_onswitchtoback_zh)
 
-* [onSwitchToFront](https://github.com/os-games-html5/gamebuilder-doc/wiki/event_onswitchtofront_zh)
+* [onSwitchToFront](https://github.com/drawapp8/cantk/wiki/event_onswitchtofront_zh)
 
-* [onTimeout](https://github.com/os-games-html5/gamebuilder-doc/wiki/event_ontimeout_zh)
+* [onTimeout](https://github.com/drawapp8/cantk/wiki/event_ontimeout_zh)
 
-* [onUpdateTransform](https://github.com/os-games-html5/gamebuilder-doc/wiki/event_onupdatetransform_zh)
+* [onUpdateTransform](https://github.com/drawapp8/cantk/wiki/event_onupdatetransform_zh)
