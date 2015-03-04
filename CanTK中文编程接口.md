@@ -20,6 +20,8 @@
 
 * [UIToolbar](https://github.com/drawapp8/cantk/wiki/ui_toolbar_zh)
 
+* [UIStatus](https://github.com/drawapp8/cantk/wiki/ui_status_zh)
+
 * [UILabel](https://github.com/drawapp8/cantk/wiki/ui_label_zh)
 
 * [UIImage](https://github.com/drawapp8/cantk/wiki/ui_image_zh)
