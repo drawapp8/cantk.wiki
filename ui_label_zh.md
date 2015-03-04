@@ -16,6 +16,8 @@ UILabel 通常用来显示文字内容。
 ### 示例
 [UILabel示例](http://osgames.duapp.com/apprun.html?appid=osgames1-511425027246552&item=UILabel)
 
+***
+
 ### Screenshots
 
 ![1](https://raw.githubusercontent.com/wiki/drawapp8/cantk/screenshots/english/ui-label.png)
