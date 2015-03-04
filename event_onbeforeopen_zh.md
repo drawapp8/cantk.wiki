@@ -18,4 +18,4 @@ this.openWindow("win-test",
 console.log(initData);
 ```
 
-[在线demo](http://osgames.duapp.com/apprun.html?appid=osgames1-511425027246552)
+[onBeforeOpen示例](http://osgames.duapp.com/apprun.html?appid=osgames1-511425027246552&item=onBeforeOpen)
