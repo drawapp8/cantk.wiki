@@ -83,9 +83,9 @@ CanTK解放了HTML5游戏开发者在UI的工作，让他们专注于游戏本�
 
 [源码下载:https://github.com/drawapp8/cantk](https://github.com/drawapp8/cantk) (如果您觉得有用，请加星，谢谢:))
 
-[APP开发工具:http://www.drawapp8.com/appedit.php](http://www.drawapp8.com/appedit.php)
+[APP开发工具:http://gamebuilder.duapp.com/appbuilder.php](http://gamebuilder.duapp.com/appbuilder.php)
 
-[游戏开发工具:http://gamebuilder.duapp.com/](http://gamebuilder.duapp.com/)
+[游戏开发工具:http://gamebuilder.duapp.com/gamebuilder.php](http://gamebuilder.duapp.com/gamebuilder.php)
 
 * 屏幕截图
 
