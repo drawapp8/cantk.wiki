@@ -33,16 +33,28 @@ Features
 
 6. Game engine integration, cocos2d, panda.js, phaser.js, pixi.js, etc.
 
-7. Easy to use, you can create application with 画APP吧(www.drawapp8.com) by drag & drop.
+7. Easy to use, you can create application with [Gamebuilder](http://gamebuilder.duapp.com/gamebuilder.php)/[AppBuilder](http://gamebuilder.duapp.com/appbuilder.php) by drag & drop.
 
 8. Easy to extension, there are several ways to extend existed controls to get different appearance or function.
 
 9. Support the main stream mobile platform, iOS, android, windows phone, firefox, blackberry, tizen, etc.
 
+Online Design Tools
+==============================================
+
+#### To develop HTML5 Apps Click Here [App Builder](http://gamebuilder.duapp.com/appbuilder.php)
+
+#### To develop HTML5 Games Click Here [Game Builder](http://gamebuilder.duapp.com/gamebuilder.php)
+
+
 Documentation
 ==============================================
 
-[Application Programming Interface](https://github.com/drawapp8/cantk/wiki/English-API)
+* 1.[Application Programming Interface](https://github.com/drawapp8/cantk/wiki/English-API)
+* 2.[中文介绍](https://github.com/drawapp8/cantk/wiki/Chinese-Introduction)
+* 3.[中文文档](https://github.com/drawapp8/cantk/wiki/CanTK%E4%B8%AD%E6%96%87%E7%BC%96%E7%A8%8B%E6%8E%A5%E5%8F%A3)
+* 4.QQ HTML游戏群: 223466431
+
 
 Screenshots
 ==============================================
