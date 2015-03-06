@@ -69,23 +69,23 @@ CanTK解放了HTML5游戏开发者在UI的工作，让他们专注于游戏本�
 
 **在线demo**
 
-[基本控件:http://gamebuilder.duapp.com/apprun.php?appid=511409555747143](http://gamebuilder.duapp.com/apprun.php?appid=511409555747143)
+[基本控件](http://gamebuilder.duapp.com/apprun.html?appid=osgames1-511409555747143)
 
-[连连看:https://jsgames.sinaapp.com/animal-link/](https://jsgames.sinaapp.com/animal-link/)
+[连连看](http://gamebuilder.duapp.com/apprun.html?appid=osgames1-221409736869876)
 
-[拼图游戏:https://jsgames.sinaapp.com/puzzle-1/](https://jsgames.sinaapp.com/puzzle-1/)
+[拼图游戏](http://gamebuilder.duapp.com/apprun.html?appid=osgames1-481409736777397)
 
-[计算器:http://dapp8.sinaapp.com/calculator/](http://dapp8.sinaapp.com/calculator/)
+[计算器](http://gamebuilder.duapp.com/apprun.html?appid=osgames1-791409736957531)
 
-[秒表:http://dapp8.sinaapp.com/stopwatch/](http://dapp8.sinaapp.com/stopwatch/)
+[捕鱼达人](http://gamebuilder.duapp.com/apprun.html?appid=osgames1-721416992188798)
 
 * 项目链接
 
-[源码下载:https://github.com/drawapp8/cantk](https://github.com/drawapp8/cantk) (如果您觉得有用，请加星，谢谢:))
+[源码下载](https://github.com/drawapp8/cantk) (如果您觉得有用，请加星，谢谢:))
 
-[APP开发工具:http://gamebuilder.duapp.com/appbuilder.php](http://gamebuilder.duapp.com/appbuilder.php)
+[APP开发工具](http://gamebuilder.duapp.com/appbuilder.php)
 
-[游戏开发工具:http://gamebuilder.duapp.com/gamebuilder.php](http://gamebuilder.duapp.com/gamebuilder.php)
+[游戏开发工具](http://gamebuilder.duapp.com/gamebuilder.php)
 
 * 屏幕截图
 
