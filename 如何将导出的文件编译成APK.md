@@ -1,5 +1,7 @@
 #### Linux下phonegap编译APK
 
+下面以一个UDPDemo为例，介绍Linux下phonegap编译APK的全过程
+
 **1.加入android sdk的PATH**
 ```
 export PATH=$PATH:/work/android-sdk-linux/tools
@@ -18,8 +20,8 @@ npm install -g plugman
 
 **4.创建项目并编译**
 ```
-phonegap create my-app
-cd my-app
+phonegap create UDPDemo "com.tangide.udpdemo" "UDP Demo"
+cd UDPDemo
 phonegap run android
 ```
 
@@ -30,8 +32,12 @@ plugman search udp
 
 **6.安装需要的插件(可选，下面安装udp插件)**
 ```
-phonegap plugin add org.chromium.sockets.udp
+phonegap plugin add in.girish.datagram
 ```
+
+**7.导出用appbuilder开发的工程，并放到**
+
 
 附：
 [Phonegap Plugins](http://plugins.cordova.io)
+[Phonegap Command Line](http://cordova.apache.org/docs/en/edge/guide_cli_index.md.html#The%20Command-line%20Interface)
