@@ -39,8 +39,14 @@ plugman search udp
 phonegap plugin add in.girish.datagram
 ```
 
-**7.导出用appbuilder开发的工程，并放到**
-
+**7.导出用appbuilder开发的工程，放到www目录下然后编译**
+```
+cd www/
+rm * -rf
+unzip /home/lixianjing/下载/osgames1.zip
+cd -
+phonegap build android -d
+```
 
 附：
 [Phonegap Plugins](http://plugins.cordova.io)
