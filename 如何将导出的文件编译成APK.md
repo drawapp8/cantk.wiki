@@ -2,6 +2,10 @@
 
 下面以一个UDPDemo为例，介绍Linux下phonegap编译APK的全过程
 
+**0.安装必要的软件包**
+
+ant npm java android-sdk
+
 **1.加入android sdk的PATH**
 ```
 export PATH=$PATH:/work/android-sdk-linux/tools
@@ -22,7 +26,7 @@ npm install -g plugman
 ```
 phonegap create UDPDemo "com.tangide.udpdemo" "UDP Demo"
 cd UDPDemo
-phonegap run android
+phonegap build android -d
 ```
 
 **5.查找需要的插件(可选，下面查找udp插件)**
