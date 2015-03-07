@@ -23,5 +23,15 @@ cd my-app
 phonegap run android
 ```
 
+**5.查找需要的插件(可选，下面查找udp插件)**
+```
+plugman search udp
+```
+
+**6.安装需要的插件(可选，下面安装udp插件)**
+```
+phonegap plugin add org.chromium.sockets.udp
+```
+
 附：
 [Phonegap Plugins](http://plugins.cordova.io)
