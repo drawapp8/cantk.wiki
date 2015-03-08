@@ -48,6 +48,11 @@ cd -
 phonegap build android -d
 ```
 
+注：phonegap版本4.2.0-0.24.2，build时会在插件js前面再加一层包装，导致无法调用。如果无法调用，对比一下插件编译前后两个文件：
+```
+./platforms/android/assets/www/plugins/in.girish.datagram/www/datagram.js
+./plugins/in.girish.datagram/www/datagram.js
+```
 附：
 [Phonegap Plugins](http://plugins.cordova.io)
 [Phonegap Command Line](http://cordova.apache.org/docs/en/edge/guide_cli_index.md.html#The%20Command-line%20Interface)
