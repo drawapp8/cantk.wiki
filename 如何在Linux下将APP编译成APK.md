@@ -39,7 +39,7 @@ plugman search udp
 phonegap plugin add in.girish.datagram
 ```
 
-**7.导出用appbuilder开发的工程，放到www目录下然后编译**
+**7.导出用appbuilder开发的工程，解压www目录下然后编译**
 ```
 cd www/
 rm * -rf
@@ -48,11 +48,7 @@ cd -
 phonegap build android -d
 ```
 
-注：phonegap版本4.2.0-0.24.2，build时会在插件js前面再加一层包装，导致无法调用。如果无法调用，对比一下插件编译前后两个文件,如果有问题请做适当修改：
-```
-./platforms/android/assets/www/plugins/in.girish.datagram/www/datagram.js
-./plugins/in.girish.datagram/www/datagram.js
-```
+注：老版本phonegap要求插件自己调用cordova.define，新版本phonegap会自动加上这个定义。所以新版本phonegap使用老版本的插件就会存在问题，导致重复定义而无法使用，需要手动删除这个定义。
 
 **参考资料：**
 [Phonegap Plugins](http://plugins.cordova.io)
