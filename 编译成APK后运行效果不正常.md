@@ -1,4 +1,4 @@
-通常时phonegap没有启用meta viewport造成的。有下面几种方法解决：
+通常是phonegap没有启用meta viewport造成的。有下面几种方法解决：
 
 1.使用固定宽度/固定高度/固定分辨率。
 
