@@ -1,1 +1,1 @@
-http://www.tangide.com
+http://www.tangide.com/gamebuilder.php
