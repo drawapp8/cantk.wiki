@@ -43,6 +43,8 @@
 
 * **setEnable(enable)** enable/disable控件。disable的控件不接受用户事件，如果控件是刚体，会处于不活跃状态。
 
+* **setVisible(visible)** 显示/隐藏控件。
+
 * **setValue(value)** 设置控件的值，不同控件的值有不同的意义，如进度条的值时进度，按钮的值就是上面的文本。
 
 * **setValueOf(name, value)** 设置子控件的值。
@@ -52,8 +54,6 @@
 * **getValueOf(name)** 获取子控件的值。
 
 * **setName(name)** 设置控件的名称（通常在属性对话框时设置就行了，运行时一般不需要修改）。
-
-* **getName()** 获取控件的名称。
 
 * **find(name, recursive)** 通常过名称去查找子控件，recursive为true表示递归查找。
 
