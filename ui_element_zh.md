@@ -45,6 +45,8 @@
 
 * **setValue(value)** 设置控件的值，不同控件的值有不同的意义，如进度条的值时进度，按钮的值就是上面的文本。
 
+* **setValueOf(name, value)** 设置子控件的值。
+
 * **getValue()** 获取控件的值。
 
 * **getValueOf(name)** 获取子控件的值。
