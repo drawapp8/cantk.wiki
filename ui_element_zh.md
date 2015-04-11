@@ -85,7 +85,9 @@
 
  + **name** child的名称。
 
-* **removeChild(child)** 删除指定的child。
+* **removeChild(child, destroyIt)** 删除指定的child，如果destroyIt为真，同时销毁它。
+
+* **remove(destroyIt)** 删除自己，如果destroyIt为真，同时销毁它。
 
  + **child** child对象。
 
