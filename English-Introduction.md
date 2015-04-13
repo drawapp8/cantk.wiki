@@ -10,7 +10,7 @@ CanTK is a tool kit(GUI) for HTML5 canvas, it implements a full GUI system on HT
 
 #### To Develop Real Native Like Applications.
 
-HTML5 is not good at mobile applications development. The gene of HTML is documention. It is powerful to show text, images, videos to users. But it is very weak at user interaction. HTML5 web application is little like native application when compared with web pages, but it is more like web pages when compared with native application.
+HTML5 is not good at mobile applications development. The gene of HTML is documentation. It is powerful to show text, images, videos to users. But it is very weak at user interaction. HTML5 web application is little like native application when compared with web pages, but it is more like web pages when compared with native application.
 
 CanTK draw all controls on HTML5 canvas element, so it is very easy to implement native applications look and feel.
 
@@ -27,7 +27,7 @@ Features
 
 3. Real native like appearance.
 
-4. Better performance than tranditional HTML5 Applications.
+4. Better performance than traditional HTML5 Applications.
 
 5. Window animation.
 
