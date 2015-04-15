@@ -68,6 +68,8 @@
 
 * [UIBitmapFontText](https://github.com/drawapp8/cantk/wiki/ui_bitmapfonttext_zh)
 
+* [UIParticles](https://github.com/drawapp8/cantk/wiki/ui_particles_zh)
+
 * [UIFootprint](https://github.com/drawapp8/cantk/wiki/ui_footprint_zh)
 
 #### 游戏物理引擎控件
