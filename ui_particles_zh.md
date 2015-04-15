@@ -26,4 +26,6 @@ UIParticles 粒子产生器。
 * **emit(once)** 发射粒子。
   + **once** 是否只发射一次。
 
-
+```
+this.find("ui-particles").emit(true);
+```
