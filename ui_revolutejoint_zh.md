@@ -5,6 +5,12 @@ UIRevoluteJoint表示转动关节。你可以将刚体A和刚体B铆定在一起
 
 了解更多信息请参考Box2D文档[RevoluteJoint](http://bacon2d.com/docs/qml-bacon2d-revolutejoint.html)
 
+------------
+### 方法
+* **setMotorSpeed(motorSpeed)** 设置马达的速度。
+  + **motorSpeed** 速度。单位为幅度，正数顺时针转，负数逆时针转。
+
+* **getMotorSpeed()** 获取马达的速度。
 
 ### 示例
 * [UIRevoluteJoint](http://osgames.duapp.com/apprun.html?appid=osgames1-511425027246552&item=UIRevoluteJoint)
