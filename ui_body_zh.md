@@ -34,8 +34,8 @@ UIBody是物理引擎中的刚体，它是方块刚体，圆形刚体和多边�
 
 * **getDensity()** 获取刚体的密度。
 
-* **setDensity(density)** 作用一个力矩到刚体上。
- + **density** 设置刚体的密度。
+* **setDensity(density)** 设置刚体的密度。
+ + **density** 刚体的密度。
 
 * **applyTorque(torque)** 作用一个力矩到刚体上。
  + **torque** 力矩。
