@@ -15,27 +15,32 @@ UIBody是物理引擎中的刚体，它是方块刚体，圆形刚体和多边�
 
 ### 函数
 
-* **setV(x, y)** 设置控件的线性速度，x，y的取值为null/undefined时，保留原来的值。
+* **setV(x, y)** 设置刚体的线性速度，x，y的取值为null/undefined时，保留原来的值。
  + **x** 水平方向上的速度，向右为正，向左为负。
  + **y** 垂直方向上的速度，向下为正，向上为负。
 
-* **setVOf(name, x, y)** 设置子控件的线性速度，x，y的取值为null/undefined时，保留原来的值。
+* **setVOf(name, x, y)** 设置子刚体的线性速度，x，y的取值为null/undefined时，保留原来的值。
  + **name** 子控件的名称。
  + **x** 水平方向上的速度，向右为正，向左为负。
  + **y** 垂直方向上的速度，向下为正，向上为负。
 
-* **addV(dx, dy)** 增加控件的线性速度。
+* **addV(dx, dy)** 增加刚体的线性速度。
  + **dx** 水平方向上的速度增量。
  + **dy** 垂直方向上的速度增量。
 
-* **getV()** 获取控件的线性速度。
+* **getV()** 获取刚体的线性速度。
 
-* **getMass()** 获取控件的质量。
+* **getMass()** 获取刚体件的质量。
+
+* **getDensity()** 获取刚体的密度。
+
+* **setDensity(density)** 作用一个力矩到刚体上。
+ + **density** 设置刚体的密度。
 
 * **applyTorque(torque)** 作用一个力矩到刚体上。
  + **torque** 力矩。
 
-* **applyForce(forceX, forceY, x, y) ** 作用一个力到刚体上。
+* **applyForce(forceX, forceY, x, y)** 作用一个力到刚体上。
  + **forceX** 水平方向的力。
  + **forceY** 垂直方向的力。
  + **x** 力的作用点。
