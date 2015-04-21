@@ -74,6 +74,8 @@
 
 #### 游戏物理引擎控件
 
+* [UIBody](https://github.com/drawapp8/cantk/wiki/ui_body_zh)
+
 * [UIBox](https://github.com/drawapp8/cantk/wiki/ui_box_zh)
 
 * [UICircle](https://github.com/drawapp8/cantk/wiki/ui_circle_zh)
