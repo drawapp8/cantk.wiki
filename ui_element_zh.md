@@ -111,6 +111,18 @@
 
  + **retInfo** 这个参数用来传递给打开窗口时指定的onWindowClose回调函数。
 
+* **setFillColor(color)** 设置控件的填充颜色。
+
+* **setLineColor(color)** 设置控件的线条颜色。
+
+* **setTextColor(color)** 设置控件的文本颜色。
+
+* **getFillColor()** 获取控件的填充颜色。
+
+* **getLineColor()** 获取控件的线条颜色。
+
+* **getTextColor()** 获取控件的文本颜色。
+
 ------------
 
 ### 事件
