@@ -57,7 +57,7 @@
 
 * **find(name, recursive)** 通常过名称去查找子控件，recursive为true表示递归查找。
 
-* **animate(config)** 让控件动起来。
+* **animate(config, onDone, onStep)** 让控件动起来。
 
  + **config.duration** 动画持续时间，单位为毫秒。
  + **config.xStart** 控件的X坐标起始位置。
@@ -78,6 +78,10 @@
  + **config.scaleYEnd** 控件的Y轴缩放比结束值。
  + **config.interpolator** 控件动画插值器，目前支持三种：'linear'(匀速)、'bounce'(反弹)、'accelerate'（加速）、'accelerate-decelerate'（先加速后减速），可以分别简写为：'l'、'b'、'a'、'ad'。
  + **config.onDone** 动画完成时的回调函数。
+ + **onDone** 动画完成时的回调函数。
+ + **onStep** 动画完成一步时的回调函数。返回false自动停止动画。
+
+* **relayout()** 重新布局控件。
 
 * **postRedraw(rect)** 请求系统重画控件。
 
@@ -123,11 +127,11 @@
 
 * **getTextColor()** 获取控件的文本颜色。
 
-* **setImage(type, src) ** 设置控件的图片。
+* **setImage(type, src)** 设置控件的图片。
 
  + **type** UIElement.IMAGE_DEFAULT: 缺省背景图片。
 
-* **getImageSrcByType(type) ** 获取控件的图片。
+* **getImageSrcByType(type)** 获取控件的图片。
 
 ------------
 
