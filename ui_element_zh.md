@@ -123,6 +123,12 @@
 
 * **getTextColor()** 获取控件的文本颜色。
 
+* **setImage(type, src) ** 设置控件的图片。
+
+ + **type** UIElement.IMAGE_DEFAULT: 缺省背景图片。
+
+* **getImageSrcByType(type) ** 获取控件的图片。
+
 ------------
 
 ### 事件
