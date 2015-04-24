@@ -51,6 +51,9 @@ UIBody是物理引擎中的刚体，它是方块刚体，圆形刚体和多边�
 this.getWindow().setAutoClearForce(false);
 ```
 
+* **setGroupIndex(groupIndex)** 设置刚体的分组，用于控制刚体之间的碰撞。具有相同负数分组的刚体之间不会碰撞。
+ + **groupIndex** 刚体的分组。
+
 ***
 
 ### 示例
