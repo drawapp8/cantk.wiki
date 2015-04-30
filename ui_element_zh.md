@@ -91,9 +91,11 @@
 
  + **child** 子控件
 
-* **dupChild(name)** 复制指定名称的child，并加入到子控件中。
+* **dupChild(name, zIndex)** 复制指定名称的child，并加入到子控件中。
 
  + **name** child的名称。
+
+ + **zIndex** 位置序数。
 
 * **removeChild(child, destroyIt)** 删除指定的child，如果destroyIt为真，同时销毁它。
  + **child** child对象。
