@@ -37,6 +37,9 @@ UIBody是物理引擎中的刚体，它是方块刚体，圆形刚体和多边�
 * **setDensity(density)** 设置刚体的密度。
  + **density** 刚体的密度。
 
+* **setSensor(isSensor)** 设置刚体的是否为感应器。
+ + **isSensor** 是否为感应器。
+
 * **applyTorque(torque)** 作用一个力矩到刚体上。
  + **torque** 力矩。
 
