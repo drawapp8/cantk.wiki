@@ -16,6 +16,30 @@ UIGrid是一个网格型的容器，里面的子控件按行列排列。
 
 * **getCols()**  获取列数。
 
+* **getChildByRowCol(row, col)**  获取指定行列位置的子元素。
+  * *row*   行序数(从0开始)。
+  * *col*   列序数(从0开始)。
+
+* **getChildRow(child)**  获取子元素的行序数(从0开始)。
+  * *child*  子元素。
+
+* **getChildCol(child)**  获取子元素的列序数(从0开始)。
+  * *child*  子元素。
+
+* **getIndexOfChild(child)**  获取子元素的位置序数(从0开始)。
+  * *child*  子元素。
+
+* **getChild(index)**  通过位置序数(从0开始)获取子元素。
+  * *index*  子元素的位置序数。
+
+* **exchangeTwoChildren(child1Index, child2Index, enableAnimation)**  交换两个子元素。
+  * *child1Index*  子元素1的位置序数。
+  * *child2Index*  子元素2的位置序数。
+  * *enableAnimation*  是否开启动画效果。
+
+注：
+
+
 ***
 
 ### 事件
