@@ -150,7 +150,7 @@
 
 * [onPaint](https://github.com/drawapp8/cantk/wiki/event_onpaint_zh)
 
-* [onPointerDown](https://github.com/drawapp8/cantk/wiki/event_onpinterdown_zh)
+* [onPointerDown](https://github.com/drawapp8/cantk/wiki/event_onpointerdown_zh)
 
 * [onPointerMove](https://github.com/drawapp8/cantk/wiki/event_onpointermove_zh)
 
