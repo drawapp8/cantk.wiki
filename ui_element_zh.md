@@ -138,7 +138,7 @@
 ------------
 
 ### 事件
-* **onClick**
+* **[onClick](https://github.com/drawapp8/cantk/wiki/event_onclick_zh)**
 
 ### 示例
 
