@@ -54,6 +54,8 @@
 
 * [UIPageIndicator](https://github.com/drawapp8/cantk/wiki/ui_pageindicator_zh)
 
+* [UICanvas](https://github.com/drawapp8/cantk/wiki/ui_canvas_zh)
+
 #### 游戏控件
 
 * [UIScene](https://github.com/drawapp8/cantk/wiki/ui_scene_zh)
