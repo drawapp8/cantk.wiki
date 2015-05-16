@@ -1,4 +1,4 @@
-UICanvas提供一张画布给开发者，开发者在onPaint事件中进行绘制，onPaint事件的参数canvas2dCtx是[HTML5 Canvas 2d context](http://www.w3.org/TR/2dcontext/)。
+UICanvas提供一张画布给开发者，开发者在onPaint事件中进行绘制，onPaint事件的参数canvas2dCtx是[HTML5 Canvas 2d context](http://www.w3.org/TR/2dcontext/)。API使用请参考：http://www.html5canvastutorials.com/tutorials/html5-canvas-element/
 
 它是[UIElement](https://github.com/os-games-html5/gamebuilder-doc/wiki/ui_element_zh)的子类。
 
