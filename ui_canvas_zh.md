@@ -7,14 +7,14 @@ UICanvas提供一张画布给开发者，开发者在onPaint事件中进行绘�
 ### Events
 
 * **[onPaint](https://github.com/drawapp8/cantk/wiki/event_onpaint_zh)** 
-* **[onClick](https://github.com/os-games-html5/gamebuilder-doc/wiki/event_onclick_zh)** 
-* **[onPointerDown](https://github.com/os-games-html5/gamebuilder-doc/wiki/event_onpointerdown_zh)** 
-* **[onPointerMove](https://github.com/os-games-html5/gamebuilder-doc/wiki/event_onpointermove_zh)** 
-* **[onPointerUp](https://github.com/os-games-html5/gamebuilder-doc/wiki/event_onpointerup_zh)** 
-* **[onKeyDown](https://github.com/os-games-html5/gamebuilder-doc/wiki/event_onkeydown_zh)** 
-* **[onKeyUp](https://github.com/os-games-html5/gamebuilder-doc/wiki/event_onkeyup_zh)** 
-* **[onLongPress](https://github.com/os-games-html5/gamebuilder-doc/wiki/event_onlongpress_zh)** 
-* **[onDoubleClick](https://github.com/os-games-html5/gamebuilder-doc/wiki/event_ondoubleclick_zh)** 
+* **[onClick](https://github.com/drawapp8/cantk/wiki/event_onclick_zh)** 
+* **[onPointerDown](https://github.com/drawapp8/cantk/wiki/event_onpointerdown_zh)** 
+* **[onPointerMove](https://github.com/drawapp8/cantk/wiki/event_onpointermove_zh)** 
+* **[onPointerUp]https://github.com/drawapp8/cantk/wiki/event_onpointerup_zh)** 
+* **[onKeyDown](https://github.com/drawapp8/cantk/wiki/event_onkeydown_zh)** 
+* **[onKeyUp](https://github.com/drawapp8/cantk/wiki/event_onkeyup_zh)** 
+* **[onLongPress](https://github.com/drawapp8/cantk/wiki/event_onlongpress_zh)** 
+* **[onDoubleClick](https://github.com/drawapp8/cantk/wiki/event_ondoubleclick_zh)** 
 
 ### 示例
 
