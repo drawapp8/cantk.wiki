@@ -1,5 +1,7 @@
 UICanvas提供一张画布给开发者，开发者在onPaint事件中进行绘制，onPaint事件的参数canvas2dCtx是[HTML5 Canvas 2d context](http://www.w3.org/TR/2dcontext/)。API使用请参考：http://www.html5canvastutorials.com/tutorials/html5-canvas-element/
 
+注意：UICanvas其实与其它控件共享一个画布，只是把画布的接口暴露出来，所以每次窗口重绘时，里面的内容都被清除，需要重新绘制。
+
 它是[UIElement](https://github.com/os-games-html5/gamebuilder-doc/wiki/ui_element_zh)的子类。
 
 ***
