@@ -1,2 +1,1 @@
-清除Chrome浏览器的appcache: 
-[chrome://appcache-internals/](chrome://appcache-internals/)
+清除Chrome浏览器的appcache,请打开网址: **chrome://appcache-internals**
