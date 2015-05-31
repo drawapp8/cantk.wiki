@@ -97,12 +97,14 @@
 
  + **zIndex** 位置序数。
 
-* **removeChild(child, destroyIt)** 删除指定的child，如果destroyIt为真，同时销毁它。
+* **removeChild(child, destroyIt, sync)** 删除指定的child，如果destroyIt为真，同时销毁它。
  + **child** child对象。
  + **destroyIt** 是否同时销毁child对象。
+ + **sync** 是否同步执行，缺省异步执行。
 
-* **remove(destroyIt)** 删除自己，如果destroyIt为真，同时销毁它。
+* **remove(destroyIt, sync)** 删除自己，如果destroyIt为真，同时销毁它。
  + **destroyIt** 是否同时销毁自己。
+ + **sync** 是否同步执行，缺省异步执行。
 
 * **getWindow()** 获取当前控件所在的窗口。这是一个很常用的函数，你需要通过这个函数得到窗口对象，然后通过窗口的find函数去找窗口上的其它控件。
 
