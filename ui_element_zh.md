@@ -64,7 +64,7 @@
 ```
     var targetElement = this.findChildByPoint(point, true, function(child) {
         //Skip dragger self
-        return el !== dragger;
+        return child !== dragger;
     });
 ```
 
