@@ -57,6 +57,17 @@
 
 * **find(name, recursive)** 通常过名称去查找子控件，recursive为true表示递归查找。
 
+* **find(name, recursive)** 通常过名称去查找子控件，recursive为true表示递归查找。
+
+* **findChildByPoint(point, recursive, checkFunc)** 通常过点的位置去查找子控件，recursive为true表示递归查找。
+ + **checkFunc(child)** 回调函数(可选)。用于跳过某些特定的控件，返回false表示跳过此控件继续查找。
+```
+    var targetElement = this.findChildByPoint(point, true, function(child) {
+        //Skip dragger self
+        return el !== dragger;
+    });
+```
+
 * **animate(config, onDone, onStep)** 让控件动起来。
 
  + **config.duration** 动画持续时间，单位为毫秒。
