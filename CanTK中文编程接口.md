@@ -56,6 +56,8 @@
 
 * [UICanvas](https://github.com/drawapp8/cantk/wiki/ui_canvas_zh)
 
+* [UIMenu](https://github.com/drawapp8/cantk/wiki/ui_menu_zh)
+
 #### 游戏控件
 
 * [UIScene](https://github.com/drawapp8/cantk/wiki/ui_scene_zh)
