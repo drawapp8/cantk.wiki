@@ -9,6 +9,9 @@ UIMenu是菜单。菜单缺省时是隐藏的，只在特定情况才显示出�
 它是[UIElement](https://github.com/os-games-html5/gamebuilder-doc/wiki/ui_element_zh)的子类。
 
 ***
+### 示例
+* [在线演示](http://www.tangide.com/apprun.html?appid=previewupyunosgames1-871433319413046)
+* [在线编辑](http://www.tangide.com/gamebuilder.php?appid=previewupyunosgames1-871433319413046)
 
 ### 事件
 
