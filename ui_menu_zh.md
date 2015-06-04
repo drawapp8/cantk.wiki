@@ -6,6 +6,8 @@ UIMenu是菜单。菜单缺省时是隐藏的，只在特定情况才显示出�
 
 对于自定义动画：显示动画名称必须是"show",隐藏动画名称必须是"hide"。
 
+通过setVisible显示或隐藏菜单。
+
 它是[UIElement](https://github.com/os-games-html5/gamebuilder-doc/wiki/ui_element_zh)的子类。
 
 ***
