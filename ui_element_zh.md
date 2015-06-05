@@ -91,6 +91,7 @@
  + **config.onDone** 动画完成时的回调函数。
  + **onDone** 动画完成时的回调函数。
  + **onStep** 动画完成一步时的回调函数。返回false自动停止动画。
+   + onStep原型:onStep(element, timePercent, config)，其中，element:播放动画的控件，timePercent:动画播放时间百分比，取值0~1，config:动画的配置
 
 * **relayout()** 重新布局控件。
 
