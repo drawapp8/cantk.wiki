@@ -151,6 +151,21 @@
 
 * **getImageSrcByType(type)** 获取控件的图片。
 
+* **getImageSrcByType(type)** 获取控件的图片。
+
+* **pickImage(onDone)** 从当前系统中选择一张图片，返回file对象和DataURL。
+
+ + **onDone(file, dataURL)** 选图成功后的回调函数。
+示例：
+```
+var image = this.getWindow().find("image");
+
+this.pickImage(function(name, url) {
+    image.setValue(url);
+    image.postRedraw();
+})
+```
+
 ------------
 
 ### 事件
