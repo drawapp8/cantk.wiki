@@ -7,6 +7,9 @@ UIWindow是普通窗口和对话框的基类。普通窗口覆盖整个窗口管
 
 ### 成员函数
 
+* **setAnimHint(animHint)** 设置窗口入场/出场动画。
+ + **animHint** 动画类型："fade"：淡入淡出,"scale"：缩放,"popup"：弹出,"htranslate"：水平平移,"vtranslate"：垂直平移。
+
 ***
 
 ### 事件
