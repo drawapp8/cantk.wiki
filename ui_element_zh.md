@@ -99,6 +99,9 @@
    + onStep原型:onStep(element, timePercent, config)，其中，element:播放动画的控件，timePercent:动画播放时间百分比，取值0~1，config:动画的配置
  + **actionWhenBusy** 动画正在进行时，处理本次请求的方法：“replace”:表示替换当前动画，"append":追加到当前动画后面播放。
 
+* **stopAnimation(callOnDone)** 停止animate开启的动画。
+ + **callOnDone** 是否调用动画结束的回调函数。
+
 * **relayout()** 重新布局控件。
 
 * **postRedraw(rect)** 请求系统重画控件。
