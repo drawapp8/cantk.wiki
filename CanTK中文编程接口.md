@@ -62,7 +62,7 @@
 
 * [UIFlash](https://github.com/drawapp8/cantk/wiki/ui_flash_zh)
 
-* [UIVedio](https://github.com/drawapp8/cantk/wiki/ui_vedio_zh)
+* [UIVideo](https://github.com/drawapp8/cantk/wiki/ui_video_zh)
 
 #### 游戏控件
 
