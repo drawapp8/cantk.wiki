@@ -7,13 +7,10 @@ UIRevoluteJoint表示转动关节。你可以将刚体A和刚体B铆定在一起
 
 ------------
 ### 方法
-* **setMotorSpeed(motorSpeed)** 设置马达的速度。
+* **setMotorSpeed(motorSpeed)** 设置马达的速度,setValue等同于setMotorSpeed（只有在启用马达时有效）。
   + **motorSpeed** 速度。单位为幅度，正数顺时针转，负数逆时针转。
 
 ```
 this.find("ui-motor-joint").setMotorSpeed(6);
 ```
-* **getMotorSpeed()** 获取马达的速度。
-
-### 示例
-* [UIRevoluteJoint](http://osgames.duapp.com/apprun.html?appid=osgames1-511425027246552&item=UIRevoluteJoint)
+* **getMotorSpeed()** 获取马达的速度，,getValue等同于getMotorSpeed（只有在启用马达时有效）。
