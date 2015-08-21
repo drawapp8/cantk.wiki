@@ -11,6 +11,6 @@ UIRevoluteJoint表示转动关节。你可以将刚体A和刚体B铆定在一起
   + **motorSpeed** 速度。单位为幅度，正数顺时针转，负数逆时针转。
 
 ```
-this.find("ui-motor-joint").setMotorSpeed(6);
+this.getWindow().find("ui-motor-joint").setMotorSpeed(6);
 ```
 * **getMotorSpeed()** 获取马达的速度，,getValue等同于getMotorSpeed（只有在启用马达时有效）。
