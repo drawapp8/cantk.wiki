@@ -173,6 +173,14 @@ this.pickImage(function(name, url) {
 })
 ```
 
+* **setTimeScale(timeScale, fadeDuration)** 设置时间缩放系数，让游戏时间变快或变慢。
+ + **timeScale** 时间缩放系数，0暂停，(0-1)变慢，1正常，大于1表示变快。
+ + **fadeDuration** 渐变时间(单位为毫秒，可选)。
+
+```
+this.setTimeScale(0.1);
+```
+
 ------------
 
 ### 事件
