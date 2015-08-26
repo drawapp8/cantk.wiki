@@ -7,7 +7,7 @@ UIShaker 振动器。在启用时让所在的父控件(通常时场景)按指定
 
 ### 成员函数
 
-* **setEnable(enable)** 启用振动。
+* **setEnable(enable)** 启用振动。注：振动完成后自动进入禁用状态。
 
 * **setAmplitudeX(value)** 设置水平方向上的振幅。
 
