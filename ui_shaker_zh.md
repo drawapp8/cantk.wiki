@@ -9,9 +9,9 @@ UIShaker 振动器。在启用时让所在的父控件(通常时场景)按指定
 
 * **setEnable(enable)** 启用振动。注：振动完成后自动进入禁用状态。
 
-* **setAmplitudeX(value)** 设置水平方向上的振幅。
+* **setAmplitudeX(value)** 设置水平方向上的振幅，value为正向先向下动，为负向先向上动。
 
-* **setAmplitudeY(value)** 设置垂直方向上的振幅。
+* **setAmplitudeY(value)** 设置垂直方向上的振幅，value为正向先向右动，为负向先向左动。
 
 * **setDuration(value)** 设置振动持续的时间。
 
