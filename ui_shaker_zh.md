@@ -1,0 +1,20 @@
+### 描述
+UIShaker 振动器。在启用时让所在的父控件(通常时场景)按指定参数振动。
+
+它是[UIElement](https://github.com/os-games-html5/gamebuilder-doc/wiki/ui_element_zh)的子类。
+
+***
+
+### 成员函数
+
+* *setEnable()** 启用振动。
+
+* **setAmplitudeX(value)** 设置水平方向上的振幅。
+
+* **setAmplitudeY(value)** 设置垂直方向上的振幅。
+
+* **setDuration(value)** 设置振动持续的时间。
+
+* **setTimes(value)** 设置振动往返的次数。
+
+
