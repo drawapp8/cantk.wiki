@@ -82,6 +82,8 @@
 
 * [UIFootprint](https://github.com/drawapp8/cantk/wiki/ui_footprint_zh)
 
+* [UIShaker](https://github.com/drawapp8/cantk/wiki/ui_shaker_zh)
+
 #### 游戏物理引擎控件
 
 * [UIBody](https://github.com/drawapp8/cantk/wiki/ui_body_zh)
