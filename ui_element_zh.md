@@ -99,6 +99,7 @@
    + onStep原型:onStep(element, timePercent, config)，其中，element:播放动画的控件，timePercent:动画播放时间百分比，取值0~1，config:动画的配置
  + **actionWhenBusy** 动画正在进行时，处理本次请求的方法：“replace”:表示替换当前动画，"append":追加到当前动画后面播放。
 
+示例：
 ```
 var me = this;
 var win = this.getWindow();
