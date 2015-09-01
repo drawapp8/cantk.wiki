@@ -70,8 +70,6 @@
 
 * **find(name, recursive)** 通常过名称去查找子控件，recursive为true表示递归查找。
 
-* **find(name, recursive)** 通常过名称去查找子控件，recursive为true表示递归查找。
-
 * **findChildByPoint(point, recursive, checkFunc)** 通常过点的位置去查找子控件，recursive为true表示递归查找。
  + **checkFunc(child)** 回调函数(可选)。用于跳过某些特定的控件，返回false表示跳过此控件继续查找。
 ```
@@ -211,8 +209,6 @@ this.setTimeScale(0.1);
 * **playSoundMusic(name, onDone)** 播放音乐。
  + **name** 音乐的文件名(不带路径)。
  + **onDone** 播放完成后的回调函数。
-
-
 
 ------------
 
