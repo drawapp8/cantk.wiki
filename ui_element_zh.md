@@ -47,10 +47,16 @@
 
 * **setValue(value, notify, animation)** 设置控件的值，不同控件的值有不同的意义，如进度条的值时进度，按钮的值就是上面的文本。
  + **value** 新的值。
- + **notify** 是否出发onChanged事件。
+ + **notify** 是否触发onChanged事件。
  + **animation** 是否启用动画(只能用于数值的值)。
 
+* **addValue(delta, notify, animation)** 在当前的数值上加上一个增量(只能用于数值的值)。
+ + **delta** 增量，可以为负数。
+ + **notify** 是否触发onChanged事件。
+ + **animation** 是否启用动画。
+
 * **setValueOf(name, value)** 设置子控件的值。
+ + **value** 新的值。
 
 * **getValue()** 获取控件的值。
 
