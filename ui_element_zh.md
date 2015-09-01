@@ -198,6 +198,22 @@ this.pickImage(function(name, url) {
 this.setTimeScale(0.1);
 ```
 
+* **setSoundEffectVolume(volume)** 设置音效的音量。
+ + **volume** 音量，范围0到1。
+
+* **setSoundMusicVolume(volume)** 设置音乐的音量。
+ + **volume** 音量，范围0到1。
+
+* **playSoundEffect(name, onDone)** 播放音效。
+ + **name** 音效的文件名(不带路径)。
+ + **onDone** 播放完成后的回调函数。
+
+* **playSoundMusic(name, onDone)** 播放音乐。
+ + **name** 音乐的文件名(不带路径)。
+ + **onDone** 播放完成后的回调函数。
+
+
+
 ------------
 
 ### 事件
