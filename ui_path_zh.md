@@ -7,7 +7,7 @@ UIPath 控制物体按照指定的路径运动。目前路径支持直线，抛�
 
 ### 成员函数
 
-* **addLine(duration, interpolator, p1, p2) ** 增加一条直线到路径中。
+* **addLine(duration, interpolator, p1, p2)** 增加一条直线到路径中。
 
 * **addArc(duration, interpolator, origin, r, sAngle, eAngle)** 增加一条弧线到路径中。
 
@@ -19,22 +19,22 @@ UIPath 控制物体按照指定的路径运动。目前路径支持直线，抛�
 
 * **addQuad(duration, interpolator, p1, p2, p3)** 增加一条二次贝塞尔曲线到路径中。
 
-* **getDuration() ** 获取路径的需要的总时间。
+* **getDuration()** 获取路径的需要的总时间。
 
-* **getEndPoint() ** 获取路径的的终点(可以用作后续路径的起点)。
+* **getEndPoint()** 获取路径的的终点(可以用作后续路径的起点)。
 
-* **getPosition(elapsedTime) ** 获取指定时刻对应路径上的位置。
+* **getPosition(elapsedTime)** 获取指定时刻对应路径上的位置。
 
-* **getDirection(elapsedTime) ** 获取指定时刻对应路径上的方向(0-2PI)。
+* **getDirection(elapsedTime)** 获取指定时刻对应路径上的方向(0-2PI)。
 
-* **resetPath() ** 重置路径。
+* **resetPath()** 重置路径。
 
 * **addObj(shape, onStep, onDone, delayTime, noRotation)** 增加一个对象，让它沿路径运动。
 
-* **removeObj(shape) ** 从路径中移除一个对象。
+* **removeObj(shape)** 从路径中移除一个对象。
 
-* **restart() ** 重新开始。
+* **restart()** 重新开始。
 
-* **pause() ** 暂停运动。
+* **pause()** 暂停运动。
 
-* **resume() ** 恢复运动。
+* **resume()** 恢复运动。
