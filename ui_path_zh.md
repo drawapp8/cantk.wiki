@@ -1,0 +1,40 @@
+### 描述
+UIPath 控制物体按照指定的路径运动。目前路径支持直线，抛物线，二次和三次贝塞尔曲线，sin/cos函数和圆弧曲线。可以指定运动的速度(由duration控制)和加速度(由interpolator决定)。
+
+它是[UIElement](https://github.com/os-games-html5/gamebuilder-doc/wiki/ui_element_zh)的子类。
+
+***
+
+### 成员函数
+
+* **addLine(duration, interpolator, p1, p2) ** 增加一条直线到路径中。
+
+* **addArc(duration, interpolator, origin, r, sAngle, eAngle)** 增加一条弧线到路径中。
+
+* **addPara(duration, interpolator, p, a, v)** 增加一条抛物线到路径中。
+
+* **addSin(duration, interpolator, p, waveLenth, v, amplitude, phaseOffset)** 增加一条sin/cos曲线到路径中。
+
+* **addBezier(duration, interpolator, p1, p2, p3, p4)** 增加一条三次贝塞尔曲线到路径中。
+
+* **addQuad(duration, interpolator, p1, p2, p3)** 增加一条二次贝塞尔曲线到路径中。
+
+* **getDuration() ** 获取路径的需要的总时间。
+
+* **getEndPoint() ** 获取路径的的终点(可以用作后续路径的起点)。
+
+* **getPosition(elapsedTime) ** 获取指定时刻对应路径上的位置。
+
+* **getDirection(elapsedTime) ** 获取指定时刻对应路径上的方向(0-2PI)。
+
+* **resetPath() ** 重置路径。
+
+* **addObj(shape, onStep, onDone, delayTime, noRotation)** 增加一个对象，让它沿路径运动。
+
+* **removeObj(shape) ** 从路径中移除一个对象。
+
+* **restart() ** 重新开始。
+
+* **pause() ** 暂停运动。
+
+* **resume() ** 恢复运动。
