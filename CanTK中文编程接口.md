@@ -86,6 +86,8 @@
 
 * [UITimer](https://github.com/drawapp8/cantk/wiki/ui_timer_zh)
 
+* [UIPath](https://github.com/drawapp8/cantk/wiki/ui_path_zh)
+
 #### 游戏物理引擎控件
 
 * [UIBody](https://github.com/drawapp8/cantk/wiki/ui_body_zh)
