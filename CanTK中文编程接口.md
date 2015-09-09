@@ -90,6 +90,8 @@
 
 * [UISettings](https://github.com/drawapp8/cantk/wiki/ui_settings_zh)
 
+* [UITile](https://github.com/drawapp8/cantk/wiki/ui_tile_zh)
+
 #### 游戏物理引擎控件
 
 * [UIBody](https://github.com/drawapp8/cantk/wiki/ui_body_zh)
