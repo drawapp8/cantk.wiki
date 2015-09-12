@@ -8,8 +8,10 @@ UIPath 控制物体按照指定的路径运动。目前路径支持直线，抛�
 ### 成员函数
 
 * **addLine(duration, interpolator, p1, p2)** 增加一条直线到路径中。
-    _p1_ 起点
-    _p2_ 终点
+ + **duration** 经过此路径上的时间。
+ + **interpolator** 插值算法，实现加速/加速/匀速等效果，请参考[插值算法](https://github.com/drawapp8/cantk/wiki/interpolator_zh)。
+ + **p1** 起点。
+ + **p2** 终点。
 
 * **addArc(duration, interpolator, origin, r, sAngle, eAngle)** 增加一条弧线到路径中。
 
