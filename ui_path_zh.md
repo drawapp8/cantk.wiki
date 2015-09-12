@@ -1,6 +1,8 @@
 ### 描述
 UIPath 控制物体按照指定的路径运动。目前路径支持直线，抛物线，二次和三次贝塞尔曲线，sin/cos函数和圆弧曲线。可以指定运动的速度(由duration控制)和加速度(由interpolator决定)。
 
+使用时先放一个UIPath对象到场景中，然后在onInit事件里增加路径，在任何时间都可以向UIPath增加对象或删除对象。
+
 它是[UIElement](https://github.com/os-games-html5/gamebuilder-doc/wiki/ui_element_zh)的子类。
 
 注意：
@@ -83,3 +85,22 @@ UIPath 控制物体按照指定的路径运动。目前路径支持直线，抛�
 * **pause()** 暂停运动。
 
 * **resume()** 恢复运动。
+
+示例：
+```
+var win = this.getWindow();
+var interpolator = null;
+
+//1.Add Path First
+this.addPara(1500, interpolator, {x:0, y:0}, {x:0, y:600}, {x:300, y:0});
+
+this.addArc(2000, interpolator, {x:win.w>>1, y:win.h>>1}, 200, 0, Math.PI * 2);
+this.addLine(1000, interpolator, {x:0, y:0}, {x:win.w, y:win.h});
+this.addSin(4000, interpolator, {x:0, y:300}, 240, 120, 120, 0);
+this.addBezier(1000, interpolator, {x:0, y:600}, {x:100, y:600}, {x:400, y:500}, {x:480, y:10});
+this.addQuad(1000, interpolator, {x:0, y:400}, {x:400, y:400}, {x:400, y:0});
+
+//2.Add Obj that run along path.
+this.addObj(win.find("tree"));
+this.addObj(win.find("boy"), null, null, 2000, true);
+```
