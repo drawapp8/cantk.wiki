@@ -1,7 +1,17 @@
 ### 描述
 UITile 是瓦片游戏地图控件，只需要放一个UITile到场景中，地图自动与场景关联。UITile支持由[Map Editor Tiled](http://www.mapeditor.org/)制作的地图。场景中有多个地图时，可以通过UITile的setEnable函数，或用场景的setMap来设置场景当前的地图。
 
-注意：在新建地图时请选择CSV格式作为tile layer format，保存时使用JSON格式保存，图片与数据放在同一目录下。
+注意：
+
+* 1.在新建地图时请选择CSV格式作为tile layer format，保存时使用JSON格式保存，图片与数据放在同一目录下。
+* 2.启用物理引擎的方法：在tiled中新建立一个图层，给图层加几个自定义的属性。physics为true表示启用物理引擎，friction表示刚体的摩擦力系数，restitution表示刚体的弹力系数。
+
+
+{
+             "physics":true,
+             "friction":0.5
+            },
+
 
 它是[UIElement](https://github.com/os-games-html5/gamebuilder-doc/wiki/ui_element_zh)的子类。
 
