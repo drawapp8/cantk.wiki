@@ -25,3 +25,4 @@ UIWeiXin是微信设置控件，配置成功后可以调用微信[JSAPI](http://
 
 
 
+使用自己的配置文件URL请参考：https://github.com/drawapp8/GameWiki/wiki/Wechat-JSSDK-wiki
