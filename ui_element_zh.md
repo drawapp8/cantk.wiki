@@ -210,6 +210,23 @@ this.setTimeScale(0.1);
  + **name** 音乐的文件名(不带路径)。
  + **onDone** 播放完成后的回调函数。
 
+* **getAppInfo()** 获取APP相关信息，返回类似下面的结构。
+```
+{
+  "appid":"com.tangide.demo",
+  "appversion":"1.0.0",
+  "appname":"Demo",
+  "appdesc":"Demo",
+  "gapversion":"1.0",
+  "screenscale":"fix-width",
+  "orientation":"portrait",
+  "developer":"Unkown <unkown@tangide.com>",
+  "appIcon":"/drawapp8/images/appicons/96.png",
+  "screenShot1":"",
+  "screenShot2":"",
+  "screenShot3":""
+}
+```
 ------------
 
 ### 事件
