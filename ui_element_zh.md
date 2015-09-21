@@ -167,7 +167,7 @@ win.find("ui-sprite-general").animate(config);
 
 * **getTextColor()** 获取控件的文本颜色。
 
-* **setImage(type, src)** 设置控件的图片。
+* **setImage(type, src)** 设置控件的图片。[图片URL的格式]（https://github.com/drawapp8/cantk/wiki/%E5%9B%BE%E7%89%87URL%E7%9A%84%E6%A0%BC%E5%BC%8F)
 
  + **type** UIElement.IMAGE_DEFAULT: 缺省背景图片。
 
