@@ -50,6 +50,8 @@
 
 * [UIPage](https://github.com/drawapp8/cantk/wiki/ui_page_zh)
 
+* [UIProgressBar](https://github.com/drawapp8/cantk/wiki/ui_progressbar_zh)
+
 * [UIViewPager](https://github.com/drawapp8/cantk/wiki/ui_viewpager_zh)
 
 * [UIPageIndicator](https://github.com/drawapp8/cantk/wiki/ui_pageindicator_zh)
