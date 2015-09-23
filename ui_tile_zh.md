@@ -18,6 +18,12 @@ UITile 是瓦片游戏地图控件，只需要放一个UITile到场景中，地�
 
 * **getMapHeight()** 获取地图的高度。
 
+* **setClipRegion(rects)** 只显示指定区域的地图。有的游戏中只显示玩家视力范围类的地图，这时可以用本函数实现。
+```
+var tile = win.find("ui-tile-general");
+tile.setClipRegion([{x:40, y:50, w:100, h:200},{x:200, y:200, w:100, h:200}]);
+```
+
 * **getLayerNr()** 获取地图的层数。
 
 * **getLayerByIndex(index)** 获取地图的层数据。layer.info里是tiled生成的原始数据，如：
