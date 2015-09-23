@@ -9,17 +9,7 @@ onChanged和onChanging事件。
 
 * 3.宽度约等于高度时为环状进度条。
 
-* **父类：** [UIElement](https://github.com/drawapp8/cantk/wiki/UIElement%E4%B8%AD%E6%96%87%E6%8E%A5%E5%8F%A3%E6%8F%8F%E8%BF%B0)
-* **已知直接子类：** 无
-
----------------
-### 属性
-* **value** 进度值
-
----------------
-### 方法
-* **setValue(value, notNotify)**  设置当前进度值，如果是UISlider并且notNotify为true的话，会触发onChanged和onChanging事件
-* **getValue()** 获取当前进度值
+* **父类：** [UIElement](https://github.com/drawapp8/cantk/wiki/ui_element_zh)
 
 ----------------
 ### 事件
