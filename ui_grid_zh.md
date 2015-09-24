@@ -37,8 +37,10 @@ UIGrid是一个网格型的容器，里面的子控件按行列排列。
   * *child2Index*  子元素2的位置序数。
   * *enableAnimation*  是否开启动画效果。
 
-* **setCheckable(checkable)**  设置是否允许勾选子项。注意：请设置Grid的图片用途里**勾选时的指示图标**
+* **setCheckable(checkable)**  设置是否允许勾选子项。
   * *checkable*  true允许勾选子项,false不允许勾选子项。
+
+注意：请在Grid的图片用途里设置**勾选时的指示图标** 否者不会出现勾选效果！！！
 
 * **setChildChecked (index, checked)**  设置子项的勾选状态。
   * *index*  子项的位置序数。
