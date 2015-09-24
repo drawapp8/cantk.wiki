@@ -37,6 +37,16 @@ UIGrid是一个网格型的容器，里面的子控件按行列排列。
   * *child2Index*  子元素2的位置序数。
   * *enableAnimation*  是否开启动画效果。
 
+* **setCheckable(checkable)**  设置是否允许勾选子项。
+  * *checkable*  true允许勾选子项,false不允许勾选子项。
+
+* **setChildChecked (index, checked)**  设置子项的勾选状态。
+  * *index*  子项的位置序数。
+  * *checked*  true勾选子项,false不勾选子项。
+
+* **isChildChecked = function(index) **  获取子项的勾选状态。
+  * *index*  子项的位置序数。
+
 * **triggerDeleteMode()**  进入/退出删除模式。删除模式有点类似iOS上，长按应用图标，图标进入单摆运动，同时显示一个X，此时点击图标，删除对应的子项。
 
 注：
