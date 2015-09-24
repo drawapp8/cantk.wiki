@@ -116,6 +116,11 @@
 
 * [Box2d Manual](http://www.box2d.org/manual.html)
 
+#### 其它
+
+* [UIWeiXin](https://github.com/drawapp8/cantk/wiki/ui_weixin_zh)
+
+
 ### 事件列表
 
 * [onOpen](https://github.com/drawapp8/cantk/wiki/event_onopen_zh)
