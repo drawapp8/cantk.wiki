@@ -47,6 +47,11 @@ UIGrid是一个网格型的容器，里面的子控件按行列排列。
 * **isChildChecked(index)**  获取子项的勾选状态。
   * *index*  子项的位置序数。
 
+```
+this.setCheckable(true);
+this.setChildChecked(1, true);
+this.setChildChecked(3, true);
+```
 * **triggerDeleteMode()**  进入/退出删除模式。删除模式有点类似iOS上，长按应用图标，图标进入单摆运动，同时显示一个X，此时点击图标，删除对应的子项。
 
 注：
