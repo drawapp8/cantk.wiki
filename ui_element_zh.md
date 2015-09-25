@@ -227,6 +227,10 @@ this.setTimeScale(0.1);
   "screenShot3":""
 }
 ```
+
+* **getChild(index)** 获取指定序数的子控件。
+ + **index** 子控件的序数。
+
 ------------
 
 ### 事件
