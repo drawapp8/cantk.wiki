@@ -1,0 +1,41 @@
+### 概述
+UISkeleton 是骨骼动画，目前支持[DragonBones](https://github.com/DragonBones)和[Spine](https://github.com/EsotericSoftware/spine-runtimes)两种格式。
+
+它是[UIElement](https://github.com/os-games-html5/gamebuilder-doc/wiki/ui_element_zh)的子类。
+
+***
+### 属性
+
+* **skeletonJsonURL** 描述骨骼的JSON URL。
+
+* **textureJsonURL** 描述骨骼纹理的JSON URL。注意：DragonBones使用自己的格式，直接导出即可。Spine需要使用与Texture Packer的Json Hash兼容格式(不支持旋转)。
+
+* **textureURL** 骨骼纹理的URL。
+
+### 成员函数。
+
+* **play(animationName, repeatTimes, onDone, onOneCycle, useFadeIn)** 播放指定名称动画。
+ + **animationName** 动作名称。
+ + **repeatTimes** 播放次数。
+ + **onDone** 完成时的回调。
+ + **onOneCycle** 每次动作完成时的回调。
+ + **useFadeIn** 是否启用fade in。
+
+* **pause()** 暂停。
+
+* **resume()** 恢复。
+
+* **reload()** 重新载入。
+
+* **setAnimationScale(animationScale)** 设置缩放比例。
+
+***
+
+### 事件
+
+* **[onClick](https://github.com/os-games-html5/gamebuilder-doc/wiki/event_onclick_zh)** 
+* **[onUpdateTransform](https://github.com/os-games-html5/gamebuilder-doc/wiki/event_onupdatetransform_zh)** 
+* **[onDoubleClick](https://github.com/os-games-html5/gamebuilder-doc/wiki/event_ondoubleclick_zh)** 
+* **[onLoadDone](https://github.com/os-games-html5/gamebuilder-doc/wiki/event_onloaddone_zh)**
+
+***
