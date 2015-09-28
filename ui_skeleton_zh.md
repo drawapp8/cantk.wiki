@@ -35,7 +35,7 @@ UISkeleton 是骨骼动画，目前支持[DragonBones](https://github.com/Dragon
 
 * **[onClick](https://github.com/drawapp8/cantk/wiki/event_onclick_zh)** 
 * **[onUpdateTransform](https://github.com/drawapp8/cantk/wiki/event_onupdatetransform_zh)** 
-* **[onDoubleClick](https://github.com/drawapp8/cantk/wiki/event_ondoubleclick)** 
-* **[onLoadDone](https://github.com/drawapp8/cantk/wiki/event_onloaddone)**
+* **[onDoubleClick](https://github.com/drawapp8/cantk/wiki/event_ondoubleclick_zh)** 
+* **[onLoadDone](https://github.com/drawapp8/cantk/wiki/event_onloaddone_zh)**
 
 ***
