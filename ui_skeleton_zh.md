@@ -33,9 +33,9 @@ UISkeleton 是骨骼动画，目前支持[DragonBones](https://github.com/Dragon
 
 ### 事件
 
-* **[onClick](https://github.com/os-games-html5/gamebuilder-doc/wiki/event_onclick_zh)** 
-* **[onUpdateTransform](https://github.com/os-games-html5/gamebuilder-doc/wiki/event_onupdatetransform_zh)** 
-* **[onDoubleClick](https://github.com/os-games-html5/gamebuilder-doc/wiki/event_ondoubleclick_zh)** 
-* **[onLoadDone](https://github.com/os-games-html5/gamebuilder-doc/wiki/event_onloaddone_zh)**
+* **[onClick](https://github.com/drawapp8/cantk/wiki/event-onclick)** 
+* **[onUpdateTransform](https://github.com/drawapp8/cantk/wiki/event-onupdatetransform)** 
+* **[onDoubleClick](https://github.com/drawapp8/cantk/wiki/event-ondoubleclick)** 
+* **[onLoadDone](https://github.com/drawapp8/cantk/wiki/event-onloaddone)**
 
 ***
