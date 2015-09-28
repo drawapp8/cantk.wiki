@@ -72,7 +72,9 @@
 
 * [UISprite](https://github.com/drawapp8/cantk/wiki/ui_sprite_zh)
 
-* [UISkeletonAnimation](https://github.com/drawapp8/cantk/wiki/ui_skeletonanimation_zh)
+* [UIDragonBones](https://github.com/drawapp8/cantk/wiki/ui_dragonbones_zh)
+
+* [UISpine](https://github.com/drawapp8/cantk/wiki/ui_spine_zh)
 
 * [UITransformAnimation](https://github.com/drawapp8/cantk/wiki/ui_transformanimation_zh)
 
