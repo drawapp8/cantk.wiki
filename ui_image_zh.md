@@ -6,8 +6,8 @@ UIImage用来显示一张图片。UIImage可以设置多张图片，但只有一
 
 ### Events
 
-* **[onClick](https://github.com/drawapp8/cantk/wiki/ui_element_zh/event_onclick_zh)** 
-* **[onUpdateTransform](https://github.com/drawapp8/cantk/wiki/ui_element_zh/event_onupdatetransform_zh)** 
+* **[onClick](https://github.com/drawapp8/cantk/wiki/event_onclick_zh)** 
+* **[onUpdateTransform](https://github.com/drawapp8/cantk/wiki/event_onupdatetransform_zh)** 
 
 ***
 
