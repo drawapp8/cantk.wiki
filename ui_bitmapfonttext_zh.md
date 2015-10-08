@@ -1,7 +1,7 @@
 ### 概述
 UIBitmapFontText用图片来表示文字信息的控件。先用TexturePacker生成JSON hash格式的JSON，把里面的图片名称改用单个字符表示。
 
-它是[UIElement](https://github.com/os-games-html5/gamebuilder-doc/wiki/ui_element_zh)的子类。
+它是[UIElement](https://github.com/drawapp8/cantk/wiki/ui_element_zh)的子类。
 
 文件示例：
 ```javascript
