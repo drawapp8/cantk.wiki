@@ -1,13 +1,13 @@
 UIImage用来显示一张图片。UIImage可以设置多张图片，但只有一张是当前显示的图片，其它图片是备用图片(目前为15张，可以增加)。可以用setValue设置备用图片为当前显示的图片。
 
-它是[UIElement](https://github.com/os-games-html5/gamebuilder-doc/wiki/ui_element_zh)的子类。
+它是[UIElement](https://github.com/drawapp8/cantk/wiki/ui_element_zh)的子类。
 
 ***
 
 ### Events
 
-* **[onClick](https://github.com/os-games-html5/gamebuilder-doc/wiki/event_onclick_zh)** 
-* **[onUpdateTransform](https://github.com/os-games-html5/gamebuilder-doc/wiki/event_onupdatetransform_zh)** 
+* **[onClick](https://github.com/drawapp8/cantk/wiki/ui_element_zh/event_onclick_zh)** 
+* **[onUpdateTransform](https://github.com/drawapp8/cantk/wiki/ui_element_zh/event_onupdatetransform_zh)** 
 
 ***
 
