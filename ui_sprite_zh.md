@@ -1,7 +1,7 @@
 ### 概述
 UISprite和UIImage类似，都是一张图片，不过UISprite可以启用物理引擎，成为变成一个刚体。
 
-它是[UIElement](https://github.com/os-games-html5/gamebuilder-doc/wiki/ui_element_zh)的对象。
+它是[UIElement](https://github.com/drawapp8/cantk/wiki/ui_element_zh)的对象。
 
 ***
 
