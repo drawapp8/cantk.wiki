@@ -3,7 +3,7 @@ UIPath 控制物体按照指定的路径运动。目前路径支持直线，抛�
 
 使用时先放一个UIPath对象到场景中，然后在onInit事件里增加路径，在任何时间都可以向UIPath增加对象或删除对象。
 
-它是[UIElement](https://github.com/os-games-html5/gamebuilder-doc/wiki/ui_element_zh)的子类。
+它是[UIElement](https://github.com/drawapp8/cantk/wiki/ui_element_zh)的子类。
 
 注意：
 * 1.文档中时长的单位为毫秒，速度单位为像素/秒，加速单位为像素/秒^2，角度单位为幅度。
