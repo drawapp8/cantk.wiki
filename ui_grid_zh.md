@@ -1,6 +1,6 @@
 UIGrid是一个网格型的容器，里面的子控件按行列排列。 
 
-它是[UIElement](https://github.com/os-games-html5/gamebuilder-doc/wiki/ui_element_zh)的子类。
+它是[UIElement](https://github.com/drawapp8/cantk/wiki/ui_element_zh)的子类。
 
 ***
 
@@ -64,9 +64,9 @@ this.setChildChecked(3, true);
 ### 事件
 
 
-* **[onClick](https://github.com/os-games-html5/gamebuilder-doc/wiki/event_onclick_zh)** 
+* **[onClick](https://github.com/drawapp8/cantk/wiki/event_onclick_zh)** 
 
-* **[onInit](https://github.com/os-games-html5/gamebuilder-doc/wiki/event_oninit_zh)** 
+* **[onInit](https://github.com/drawapp8/cantk/wiki/event_oninit_zh)** 
 
 ***
 
