@@ -1,18 +1,13 @@
 ### 描述
 UIPage代表TAB控件里的一个页面。
 
-它是[UIElement](https://github.com/os-games-html5/gamebuilder-doc/wiki/ui_element_zh)的子类。
+它是[UIElement](https://github.com/drawapp8/cantk/wiki/ui_element_zh)的子类。
 
 ***
 
 ### 事件
 
 * **[onClick](https://github.com/drawapp8/cantk/wiki/event-onclick)** 
-
-***
-
-### 示例
-* [UIPage示例](http://osgames.duapp.com/apprun.html?appid=osgames1-511425027246552&item=UIPage)
 
 ***
 
