@@ -1,6 +1,6 @@
 ### 概述
-**UIStatus**用来表示的状态进度，通常作为子控件用来表示父控件的状态，比如怪物的血量，主角生命值。UIStatus与[UIProgressBar](https://github.com/os-games-html5/gamebuilder-doc/wiki/UIProgressBar%E4%B8%AD%E6%96%87%E6%8E%A5%E5%8F%A3%E6%8F%8F%E8%BF%B0)类似，但是前者用多与游戏，后者多用于应用。
-* **父类：** [UIElement](https://github.com/drawapp8/cantk/wiki/UIElement%E4%B8%AD%E6%96%87%E6%8E%A5%E5%8F%A3%E6%8F%8F%E8%BF%B0)
+**UIStatus**用来表示的状态进度，通常作为子控件用来表示父控件的状态，比如怪物的血量，主角生命值。UIStatus与[UIProgressBar](https://github.com/drawapp8/cantk/wiki/ui_progressbar_zh)类似，但是前者用多与游戏，后者多用于应用。
+* **父类：** [UIElement](https://github.com/drawapp8/cantk/wiki/ui_element_zh)
 * **已知直接子类：** 无
 
 --------------
