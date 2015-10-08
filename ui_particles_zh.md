@@ -1,7 +1,7 @@
 ### 描述
 UIParticles 粒子产生器。
 
-它是[UIElement](https://github.com/os-games-html5/gamebuilder-doc/wiki/ui_element_zh)的子类。
+它是[UIElement](https://github.com/drawapp8/cantk/wiki/ui_element_zh)的子类。
 
 ***
 
