@@ -11,10 +11,6 @@ UISprite和UIImage类似，都是一张图片，不过UISprite可以启用物理
 * **[onUpdateTransform](https://github.com/drawapp8/cantk/wiki/event_onupdatetransform_zh)** 
 * **[onDoubleClick](https://github.com/drawapp8/cantk/wiki/event_ondoubleclick_zh)** 
 
-***
-
-###示例
-[UISprite示例](http://osgames.duapp.com/apprun.html?appid=osgames1-511425027246552&item=UISprite)
 
 ***
 
