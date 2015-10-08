@@ -1,7 +1,7 @@
 ### 描述
 UIScene其实是一个窗口，只是为开发游戏增加了物理引擎和虚拟屏幕的支持。
 
-它是[UINormalWindow](https://github.com/os-games-html5/gamebuilder-doc/wiki/ui_normalwindow_zh)的子类。
+它是[UINormalWindow](https://github.com/drawapp8/cantk/wiki/ui_normalwindow_zh)的子类。
 
 ***
 
