@@ -1,13 +1,13 @@
 ### 概述
 UIViewPager是TAB控件中的页面(UIPage)管理器。
 
-它是[UIElement](https://github.com/os-games-html5/gamebuilder-doc/wiki/ui_element_zh)的子类。
+它是[UIElement](https://github.com/drawapp8/cantk/wiki/ui_element_zh)的子类。
 
 ***
 
 ### 事件
 
-* **[onClick](https://github.com/os-games-html5/gamebuilder-doc/wiki/event_onclick_zh)** 
+* **[onClick](https://github.com/drawapp8/cantk/wiki/event_onclick_zh)** 
 
 ***
 
