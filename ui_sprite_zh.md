@@ -7,9 +7,9 @@ UISprite和UIImage类似，都是一张图片，不过UISprite可以启用物理
 
 ### 事件
 
-* **[onClick](https://github.com/os-games-html5/gamebuilder-doc/wiki/event_onclick_zh)** 
-* **[onUpdateTransform](https://github.com/os-games-html5/gamebuilder-doc/wiki/event_onupdatetransform_zh)** 
-* **[onDoubleClick](https://github.com/os-games-html5/gamebuilder-doc/wiki/event_ondoubleclick_zh)** 
+* **[onClick](https://github.com/drawapp8/cantk/wiki/event_onclick_zh)** 
+* **[onUpdateTransform](https://github.com/drawapp8/cantk/wiki/event_onupdatetransform_zh)** 
+* **[onDoubleClick](https://github.com/drawapp8/cantk/wiki/event_ondoubleclick_zh)** 
 
 ***
 
