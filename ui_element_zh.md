@@ -144,12 +144,13 @@ win.find("ui-sprite-general").animate(config);
 
 * **getWindow()** 获取当前控件所在的窗口。这是一个很常用的函数，你需要通过这个函数得到窗口对象，然后通过窗口的find函数去找窗口上的其它控件。
 
-* **openWindow(name, onWindowClose, closeCurrent, initData)** 打开新窗口。
+* **openWindow(name, onWindowClose, closeCurrent, initData, options)** 打开新窗口。
 
  + **name** 新窗口的名称。
  + **onWindowClose(retInfo)** 新窗口关闭时的回调函数，用来返回函数。
  + **closeCurrent** 打开新窗口时是否关闭当前窗口。
  + **initData** 传递给新窗口的数据, 作为参数传递给新窗口的onOpen/onBeforeOpen事件。
+ + **options** 其它参数。options.closeOldIfOpened 如果目标窗口已经打开，关闭它并重新打开。options.openNewIfOpened 如果目标窗口已经打开，打开新一个新窗口打开。
 
 * **closeWindow(retInfo)** 关闭当前窗口。
 
