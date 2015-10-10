@@ -6,5 +6,7 @@
 * Ctrl+c: 拷贝当前控件。
 * Ctrl+x: 剪切当前控件。
 * Ctrl+v: 粘贴到当前控件。
+* Ctrl+z: Undo。
+* Ctrl+y: Redo。
 * F1打开当前控件的API文档。
 * Shitf+事件名的首字母打开对应的事件的代码编辑器。
