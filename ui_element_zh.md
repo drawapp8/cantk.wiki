@@ -39,6 +39,8 @@
 
 * **setPosition(x, y)** 设置控件的位置。
 
+* **getPositionInWindow()** 返回控件在窗口里的位置。
+
 * **setRotation(angle)** 设置控件的旋转角度。
 
 * **setEnable(enable)** enable/disable控件。disable的控件不接受用户事件，如果控件是刚体，会处于不活跃状态。
