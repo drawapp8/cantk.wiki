@@ -6,6 +6,26 @@ UIButton在被点击后触发一个回调函数，可以表现为图片或文字
 
 ***
 
+### 图片
+* UIElement.IMAGE_NORMAL 正常时的图片。
+* UIElement.IMAGE_ACTIVE 按下时的图片。
+* UIElement.IMAGE_FOCUSED 得到焦点时的图片。
+* UIElement.IMAGE_DISABLE 禁用时的图片。
+* "option_image_0" 备用图片0
+* "option_image_1" 备用图片1
+* "option_image_2" 备用图片2
+* "option_image_3" 备用图片3
+...
+* "option_image_14" 备用图片14
+示例：切换正常时的图片
+```
+    this.setImage(UIElement.IMAGE_NORMAL, this.getImageByType("option_image_0"));
+```
+或
+```
+    this.setImage(UIElement.IMAGE_NORMAL, 0);
+```
+
 ### 事件
 
 * **[onClick](https://github.com/drawapp8/cantk/wiki/event_onclick_zh)** 
