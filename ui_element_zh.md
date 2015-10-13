@@ -170,9 +170,10 @@ win.find("ui-sprite-general").animate(config);
 
 * **getTextColor()** 获取控件的文本颜色。
 
-* **setImage(type, src)** 设置控件的图片。[图片URL的格式](https://github.com/drawapp8/cantk/wiki/%E5%9B%BE%E7%89%87URL%E7%9A%84%E6%A0%BC%E5%BC%8F)
-
- + **type** UIElement.IMAGE_DEFAULT: 缺省背景图片。
+* **setImage(type, src)** 设置控件的图片。[图片URL的格式] (https://github.com/drawapp8/cantk/wiki/%E5%9B%BE%E7%89%87URL%E7%9A%84%E6%A0%BC%E5%BC%8F)
+具体用法请参考[如何在程序中修改控件的图片](https://github.com/drawapp8/cantk/wiki/%E5%A6%82%E4%BD%95%E5%9C%A8%E7%A8%8B%E5%BA%8F%E4%B8%AD%E4%BF%AE%E6%94%B9%E6%8E%A7%E4%BB%B6%E7%9A%84%E5%9B%BE%E7%89%87)
+ + **type** UIElement.IMAGE_DEFAULT: 缺省背景图片。不同的控件支持的type不一样，请参控具体的控件文档。
+ + **src** 可以是图片的URL，Image对象，WImage对象或备用图片的索引。
 
 * **getImageSrcByType(type)** 获取控件的图片。
 
