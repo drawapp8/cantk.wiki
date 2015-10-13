@@ -175,9 +175,9 @@ win.find("ui-sprite-general").animate(config);
  + **type** UIElement.IMAGE_DEFAULT: 缺省背景图片。不同的控件支持的type不一样，请参控具体的控件文档。
  + **src** 可以是图片的URL，Image对象，WImage对象或备用图片的索引。
 
-* **getImageSrcByType(type)** 获取控件的图片。
+* **getImageByType(type)** 获取控件的图片(WImage)。
 
-* **getImageSrcByType(type)** 获取控件的图片。
+* **getImageSrcByType(type)** 获取控件的图片的URL。
 
 * **pickImage(onDone)** 从当前系统中选择一张图片，返回file对象和DataURL。
 
