@@ -18,7 +18,9 @@ UIButton在被点击后触发一个回调函数，可以表现为图片或文字
 ...
 * "option_image_14" 备用图片14
 
-示例：切换正常时的图片
+参考[如何在程序中修改控件的图片](https://github.com/drawapp8/cantk/wiki/%E5%A6%82%E4%BD%95%E5%9C%A8%E7%A8%8B%E5%BA%8F%E4%B8%AD%E4%BF%AE%E6%94%B9%E6%8E%A7%E4%BB%B6%E7%9A%84%E5%9B%BE%E7%89%87)
+
+示例：
 ```
 this.setImage(UIElement.IMAGE_NORMAL, this.getImageByType("option_image_0"));
 this.setImage(UIElement.IMAGE_FOCUSED, this.getImageByType("option_image_0"));
