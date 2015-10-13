@@ -47,6 +47,10 @@
 
 * **setVisible(visible)** 显示/隐藏控件。
 
+* **setZIndex(z)** 设置控件在父控件中的位置序数。
+
+* **getZIndex()** 获取控件在父控件中的位置序数。
+
 * **setValue(value, notify, animation)** 设置控件的值，不同控件的值有不同的意义，如进度条的值时进度，按钮的值就是上面的文本。
  + **value** 新的值。
  + **notify** 是否触发onChanged事件。
