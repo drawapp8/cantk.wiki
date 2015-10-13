@@ -116,6 +116,15 @@ var win = this.getWindow();
 var config = {xStart:0, xEnd:300};
 win.find("ui-sprite-general").animate(config);
 ```
+
+连续播放多个动画：
+```
+var config1 = {xStart:100, yStart:100, xEnd:200, yEnd:200, duration:1000, interpolator:"linear"};
+var config2 = {xStart:200, yStart:200, xEnd:100, yEnd:600, duration:1000, interpolator:"linear"};
+config1.next = config2;
+this.animate(config1);
+```
+
 * **stopAnimation(callOnDone)** 停止animate开启的动画。
  + **callOnDone** 是否调用动画结束的回调函数。
 
