@@ -62,6 +62,7 @@
  + **animation** 是否启用动画。
 
 * **setValueOf(name, value)** 设置子控件的值。
+ + **name** 子控件的名称。
  + **value** 新的值。
 
 * **getValue()** 获取控件的值。
