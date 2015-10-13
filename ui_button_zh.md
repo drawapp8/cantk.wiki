@@ -21,10 +21,12 @@ UIButton在被点击后触发一个回调函数，可以表现为图片或文字
 示例：切换正常时的图片
 ```
 this.setImage(UIElement.IMAGE_NORMAL, this.getImageByType("option_image_0"));
+this.setImage(UIElement.IMAGE_FOCUSED, this.getImageByType("option_image_0"));
 ```
 或
 ```
 this.setImage(UIElement.IMAGE_NORMAL, 0);
+this.setImage(UIElement.IMAGE_FOCUSED, 0);
 ```
 
 ### 事件
