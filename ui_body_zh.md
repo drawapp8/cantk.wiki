@@ -7,9 +7,9 @@ UIBody是物理引擎中的刚体，它是方块刚体，圆形刚体和多边�
 
 ### 事件
 
-* **[onBeginContact](https://github.com/os-games-html5/gamebuilder-doc/wiki/event_onbegincontat_zh)** 
-* **[onEndContact](https://github.com/os-games-html5/gamebuilder-doc/wiki/event_onendcontact_zh)** 
-* **[onMoved](https://github.com/os-games-html5/gamebuilder-doc/wiki/event_onmoved_zh)** 
+* **[onBeginContact](https://github.com/drawapp8/cantk/wiki/event_onbegincontact_zh)** 
+* **[onEndContact](https://github.com/drawapp8/cantk/wiki/event_onendcontact_zh)** 
+* **[onMoved](https://github.com/drawapp8/cantk/wiki/event_onmoved_zh)** 
 
 ***
 
