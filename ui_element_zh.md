@@ -269,5 +269,3 @@ this.openWindow("win-bonus",
 var retCode = 0;
 this.closeWindow(retCode);
 ```
-
-一个调用animate方法产生动画的例子：[UIElementAnimateDemo](http://osgames.duapp.com/gamebuilder.php?appid=osgames1-141423205367067)
