@@ -160,7 +160,7 @@ this.animate(config1);
 
 * **getWindow()** 获取当前控件所在的窗口。这是一个很常用的函数，你需要通过这个函数得到窗口对象，然后通过窗口的find函数去找窗口上的其它控件。
 
-* **openWindow(name, onWindowClose, closeCurrent, initData, options)** 打开新窗口。
+* **openWindow(name, onWindowClose, closeCurrent, initData, options)** 打开新窗口。窗口目前有三种：[普通窗口](https://github.com/drawapp8/cantk/wiki/ui_normalwindow_zh)，[游戏场景](https://github.com/drawapp8/cantk/wiki/ui_scene_zh)和[对话框](https://github.com/drawapp8/cantk/wiki/ui_dialog_zh)。
 
  + **name** 新窗口的名称。
  + **onWindowClose(retInfo)** 新窗口关闭时的回调函数，用来返回函数。
