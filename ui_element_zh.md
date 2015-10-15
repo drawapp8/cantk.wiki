@@ -170,6 +170,8 @@ this.animate(config1);
  + **initData** 传递给新窗口的数据, 作为参数传递给新窗口的onOpen/onBeforeOpen事件。
  + **options** 其它参数。options.closeOldIfOpened 如果目标窗口已经打开，关闭它并重新打开。options.openNewIfOpened 如果目标窗口已经打开，打开新一个新窗口打开。
 
+* **openScene(name, initData)** 打开游戏场景。本函数只是对openWindow的包装，打开新游戏场景时会关闭当前场景，再次打开当前场景相当于重置游戏。
+
 * **closeWindow(retInfo)** 关闭当前窗口。
 
  + **retInfo** 这个参数用来传递给打开窗口时指定的onWindowClose回调函数。
