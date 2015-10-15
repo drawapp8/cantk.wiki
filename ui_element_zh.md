@@ -39,6 +39,8 @@
 
 * **setPosition(x, y)** 设置控件的位置。
 
+* **setSize(w, h)** 设置控件的大小。
+
 * **getPositionInWindow()** 返回控件在窗口里的位置。
 
 * **setRotation(angle)** 设置控件的旋转角度。
