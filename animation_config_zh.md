@@ -1,4 +1,4 @@
-动画选项参数：
+函数animate的参数config可以是预定义动画的名字，也可以是下面的结构：
 
  + **config.duration** 动画持续时间，单位为毫秒。
  + **config.xStart** 控件的X坐标起始位置。
@@ -20,4 +20,3 @@
  + **config.interpolator** 控件动画插值器，目前支持三种：'linear'(匀速)、'bounce'(反弹)、'accelerate'（加速）、'accelerate-decelerate'（先加速后减速），可以分别简写为：'l'、'b'、'a'、'ad'。
  + **config.onDone(name)** 动画完成时的回调函数，如果参数onDone不为空，优先使用参数的onDone。
  + **config.actionWhenBusy** 动画正在进行时，处理本次请求的方法：“replace”:表示替换当前动画，"append":追加到当前动画后面播放。
-
