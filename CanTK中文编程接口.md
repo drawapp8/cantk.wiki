@@ -190,3 +190,5 @@
 * [onTimeout](https://github.com/drawapp8/cantk/wiki/event_ontimeout_zh)
 
 * [onUpdateTransform](https://github.com/drawapp8/cantk/wiki/event_onupdatetransform_zh)
+
+* [onBirthed](https://github.com/drawapp8/cantk/wiki/event_onbirthed_zh)
