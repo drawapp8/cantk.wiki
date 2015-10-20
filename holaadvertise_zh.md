@@ -1,4 +1,4 @@
-欧拉广告组件，通过setEnable激活广告：
+欧拉广告组件，通过setEnable激活/关闭广告：
 
 ```
 var me = this;
