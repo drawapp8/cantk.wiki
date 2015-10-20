@@ -1,4 +1,4 @@
-分享按钮。需要在onClick事件中填写分享信息：
+分享按钮。使用时需要先放入**微信分享提示对话框(ui-dialog-weixin-share-general)**和**分享对话框(ui-dialog-share-general)**，需要在onClick事件中填写分享信息：
 ```
 var shareInfo = {}; 
 var appInfo = this.getAppInfo();
