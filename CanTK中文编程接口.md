@@ -96,6 +96,8 @@
 
 * [UITile](https://github.com/drawapp8/cantk/wiki/ui_tile_zh)
 
+* [UIGSensor](https://github.com/drawapp8/cantk/wiki/ui_gsensor_zh)
+
 #### 游戏物理引擎控件
 
 * [UIBody](https://github.com/drawapp8/cantk/wiki/ui_body_zh)
