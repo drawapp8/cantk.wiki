@@ -233,6 +233,13 @@ this.setTimeScale(0.1);
 * **getChild(index)** 获取指定序数的子控件。
  + **index** 子控件的序数。
 
+* **setClipRect(x, y, w, h)** 设置控件的矩形裁剪区域。如果想进行任意性状裁剪请参考：[任意性状裁剪](https://github.com/drawapp8/cantk/wiki/任意性状裁剪)。
+
+* **setClipCircle(x, y, r)**  设置控件的圆形裁剪区域。如果想进行任意性状裁剪请参考：[任意性状裁剪](https://github.com/drawapp8/cantk/wiki/任意性状裁剪)。
+
+* **getChild(index)** 获取指定序数的子控件。
+ + **index** 子控件的序数。
+
 ------------
 
 ### 事件
