@@ -31,6 +31,12 @@ UISkeleton 是骨骼动画，目前支持[DragonBones](https://github.com/Dragon
 
 * **getAnimationDuration(animaName)** 获取指定动作的时长。
 
+* **setSkin(skinName)** 设置皮肤的名称。
+
+* **getSkin()** 获取当前皮肤的名称。
+
+* **getSkins()** 获取全部皮肤的名称，返回一个数组。
+
 ***
 
 ### 事件
