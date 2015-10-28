@@ -1,5 +1,5 @@
 函数animate的参数config可以是预定义动画的名字，也可以是下面的结构：
-
+ + **config.delay** 延迟播放时间，单位为毫秒。
  + **config.duration** 动画持续时间，单位为毫秒。
  + **config.xStart** 控件的X坐标起始位置。
  + **config.yStart** 控件的Y坐标起始位置。
