@@ -15,7 +15,7 @@
  - slide:  滚动一次
  - alternate: 在控件范围内来回滚动
 
-**如果配置了`loop`属性，滚动次数以`loop`为准。**
+> **如果配置了`loop`属性，滚动次数以`loop`为准。**
 
 ---
 
@@ -29,5 +29,48 @@
 + 4. 每次滚动的最小时间间隔(scrolldelay)
 单位：`ms`, 两次滚动的间隔必须大于该配置。在移动步长相等的情况下，`scrolldelay`越小，移动的越快。
 
+---
+
 + 5. 最小移动步长(scrollamount)
-单位：`px`, 具体指的是`scrolldelay`
+单位：`px`, 具体指的是单位时间(scrolldelay)下滚动的距离。
+
+
+---
+
+**API**
++ 1. play(播放动画)
+``` javascript
+uiMarQuee.play({direction: 'down', hehavior: 'scroll', loop: 2}, function onDone() {
+    console.debug('onDone');
+}, function onStep() {
+    console.debug('onStep');
+    return true;
+});
+```
+
++ 2. restart(重新播放)
+``` javascript
+var win = this.getWindow();
+var uiMarQuee = win.find("ui-marquee-general");
+uiMarQuee.restart();
+```
+
++ 3. pause(暂停播放)
+``` javascript
+var win = this.getWindow();
+var uiMarQuee = win.find("ui-marquee-general");
+uiMarQuee.pause();
+```
+
++ 4. resume(恢复播放)
+``` javascript
+var win = this.getWindow();
+var uiMarQuee = win.find("ui-marquee-general");
+uiMarQuee.resume();
+```
+___
+
+live demo:
+[MarQueeDemo](http://www.tangide.com/apprun.html?appid=previewwechat%E6%9E%97%E6%99%A8-391446429666621)
+
+
