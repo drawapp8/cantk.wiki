@@ -26,7 +26,7 @@
  + **config.onDone(name)** 动画完成时的回调函数，如果参数onDone不为空，优先使用参数的onDone。
  + **config.actionWhenBusy** 动画正在进行时，处理本次请求的方法：“replace”:表示替换当前动画，"append":追加到当前动画后面播放。
 
-如果需要从一个状态变化到另外一个状态，请用Start/End方式，如果从当前的状态变化到另外一个状态，直接指定它的值就行了。如：
+示例：
 
 让控件从x=100，移动到x=300：
 ```
@@ -36,3 +36,14 @@ this.animate({xStart:100, xEnd:300});
 ```
 this.animate({x:300});
 ```
+
+让控件在x=100和300之间往返运动：
+```
+var toLeft ={xStart:100, xEnd:300};
+var toRight = {xEnd:100, xStart:300}
+toLeft.next = toRight;
+toRight.next = toLeft;
+this.animate(toLeft);
+```
+
+如果需要从一个状态变化到另外一个状态，请用Start/End方式，如果从当前的状态变化到另外一个状态，直接指定它的值就行了。
