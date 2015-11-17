@@ -112,6 +112,17 @@ config1.next = config2;
 this.animate(config1);
 ```
 
+完成时播放另外一个动画：
+```
+var me = this;
+var win = this.getWindow();
+var tree = win.find("tree");
+var config = {xStart:100, xEnd:300};
+config.onDone = function() {
+    this.animate({xEnd:config.xStart, xStart:config.xEnd});
+}
+tree.animate(config);
+```
 * **stopAnimation(callOnDone)** 停止animate开启的动画。
  + **callOnDone** 是否调用动画结束的回调函数。
 
