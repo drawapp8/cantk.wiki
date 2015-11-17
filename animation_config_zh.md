@@ -10,9 +10,9 @@
  + **config.opacityStart** 控件的透明度起始值。
  + **config.opacity** 控件的透明度结束值。
  + **config.opacityEnd** 控件的透明度结束值。
- + **config.rotationStart** 控件的角度起始值。
- + **config.rotation** 控件的角度结束值。
- + **config.rotationEnd** 控件的角度结束值。
+ + **config.rotationStart** 控件的角度起始值(单位为幅度)。
+ + **config.rotation** 控件的角度结束值(单位为幅度)。
+ + **config.rotationEnd** 控件的角度结束值(单位为幅度)。
  + **config.scaleXStart** 控件的X轴缩放比起始值。
  + **config.scaleX** 控件的X轴缩放比结束值。
  + **config.scaleXEnd** 控件的X轴缩放比结束值。
