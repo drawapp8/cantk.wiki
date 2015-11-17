@@ -7,9 +7,9 @@
  + **config.xEnd** 控件的X坐标结束位置。
  + **config.y** 控件的Y坐标结束位置。
  + **config.yEnd** 控件的Y坐标结束位置。
- + **config.opacityStart** 控件的透明度起始值。
- + **config.opacity** 控件的透明度结束值。
- + **config.opacityEnd** 控件的透明度结束值。
+ + **config.opacityStart** 控件的透明度起始值(取值0-1)。
+ + **config.opacity** 控件的透明度结束值(取值0-1)。
+ + **config.opacityEnd** 控件的透明度结束值(取值0-1)。
  + **config.rotationStart** 控件的角度起始值(单位为幅度)。
  + **config.rotation** 控件的角度结束值(单位为幅度)。
  + **config.rotationEnd** 控件的角度结束值(单位为幅度)。
