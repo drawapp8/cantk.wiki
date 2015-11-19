@@ -7,8 +7,9 @@
 **发射粒子**
 
 once: 
-true-  发射一次
-false- 循环发射
+
++ true:  发射一次
++ false: 循环发射
 ``` javascript
 UIParticlesX.prototype.emit = function(once) {
 //...
