@@ -77,6 +77,8 @@
  + **x** x轴点,取值范围0-1，缺省0.5，即中心点。
  + **y** y轴点,取值范围0-1，缺省0.5，即中心点。
 
+* **forEach(function(child) {})** 遍历所有子控件。
+
 * **find(name, recursive)** 通常过名称去查找子控件，recursive为true表示递归查找。
 
 * **findChildByPoint(point, recursive, checkFunc)** 通常过点的位置去查找子控件，recursive为true表示递归查找。
