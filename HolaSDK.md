@@ -1,0 +1,46 @@
+Hola SDK
+------------
+
+### 统计API
+* **HolaSDK.gameRestarted()** 重玩时调用此函数。
+
+* **HolaSDK.gameOver(score, level, duration)** 游戏结束时调用此函数。
+
+* **HolaSDK.gameExited()** 游戏退出时调用此函数。
+
+* **HolaSDK.ping(score, level, duration)** 更新游戏信息。
+
+### 事件API
+
+* **HolaSDK.whenPaused(callback)** 注册暂停事件的回调函数。
+
+* **HolaSDK.whenResumed(callback)** 注册恢复事件的回调函数。
+
+### 广告API(一般使用广告控件即可)
+
+* **HolaSDK.showAd(placementID, placementType, impressionTime, closable)** 显示广告。
+
+* **HolaSDK.closeAd()** 关闭广告。
+
+### 分享API(一般使用分享控件即可)
+
+* **HolaSDK.share(title, description, link, icon)** 分享。
+
+### 弹幕API(一般使用弹幕控件即可)
+
+* **HolaSDK.sendBarrage(score, level, duration)** 发送弹幕。
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
