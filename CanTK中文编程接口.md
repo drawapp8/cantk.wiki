@@ -122,6 +122,8 @@
 
 #### 其它
 
+* [Hola SDK](https://github.com/drawapp8/cantk/wiki/HolaSDK)
+
 * [UIWeiXin](https://github.com/drawapp8/cantk/wiki/ui_weixin_zh)
 
 
