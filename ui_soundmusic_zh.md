@@ -11,6 +11,7 @@
 ### 方法
 * **play(name)** 播放名为name的音频文件。所有基于[UIElement](https://github.com/drawapp8/cantk/wiki/UIElement%E4%B8%AD%E6%96%87%E6%8E%A5%E5%8F%A3%E6%8F%8F%E8%BF%B0)的类都可以调用playSoundMusic(name)方法播放音乐，这里的play是对它的封装。
 * **stop(name)** 停止播放名为name的音频文件，此方法的参数name不必与play方法的参数name对应。
+* **isPlaying** 判断是否正在播放背景音乐。
 
 -----------
 ### 事件
