@@ -7,7 +7,9 @@ UIBitmapFontText用图片来表示文字信息的控件。
 ***
 
 ### 图片
-* UIElement.IMAGE_NORMAL 正常时的图片。
+* UIElement.IMAGE_NORMAL 正常时的背景图片。
+* UIElement.IMAGE_NORMAL_FG 正常时的图片。
+
 * "option_image_0" 备用图片0
 * "option_image_1" 备用图片1
 * "option_image_2" 备用图片2
