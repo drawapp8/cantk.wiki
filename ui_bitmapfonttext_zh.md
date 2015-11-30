@@ -1,142 +1,31 @@
 ### 概述
-UIBitmapFontText用图片来表示文字信息的控件。先用TexturePacker生成JSON hash格式的JSON，把里面的图片名称改用单个字符表示。
+UIBitmapFontText用图片来表示文字信息的控件。
 
 它是[UIElement](https://github.com/drawapp8/cantk/wiki/ui_element_zh)的子类。
 
-文件示例：
-```javascript
-{"frames": {
 
-"0":
-{
-	"frame": {"x":2,"y":2,"w":32,"h":41},
-	"rotated": false,
-	"trimmed": false,
-	"spriteSourceSize": {"x":0,"y":0,"w":32,"h":41},
-	"sourceSize": {"w":32,"h":41},
-	"pivot": {"x":0.5,"y":0.5}
-},
-"1":
-{
-	"frame": {"x":36,"y":2,"w":32,"h":41},
-	"rotated": false,
-	"trimmed": false,
-	"spriteSourceSize": {"x":0,"y":0,"w":32,"h":41},
-	"sourceSize": {"w":32,"h":41},
-	"pivot": {"x":0.5,"y":0.5}
-},
-"m":
-{
-	"frame": {"x":70,"y":2,"w":32,"h":41},
-	"rotated": false,
-	"trimmed": false,
-	"spriteSourceSize": {"x":0,"y":0,"w":32,"h":41},
-	"sourceSize": {"w":32,"h":41},
-	"pivot": {"x":0.5,"y":0.5}
-},
-"2":
-{
-	"frame": {"x":2,"y":45,"w":32,"h":41},
-	"rotated": false,
-	"trimmed": false,
-	"spriteSourceSize": {"x":0,"y":0,"w":32,"h":41},
-	"sourceSize": {"w":32,"h":41},
-	"pivot": {"x":0.5,"y":0.5}
-},
-"3":
-{
-	"frame": {"x":36,"y":45,"w":32,"h":41},
-	"rotated": false,
-	"trimmed": false,
-	"spriteSourceSize": {"x":0,"y":0,"w":32,"h":41},
-	"sourceSize": {"w":32,"h":41},
-	"pivot": {"x":0.5,"y":0.5}
-},
-"4":
-{
-	"frame": {"x":70,"y":45,"w":32,"h":41},
-	"rotated": false,
-	"trimmed": false,
-	"spriteSourceSize": {"x":0,"y":0,"w":32,"h":41},
-	"sourceSize": {"w":32,"h":41},
-	"pivot": {"x":0.5,"y":0.5}
-},
-"5":
-{
-	"frame": {"x":2,"y":88,"w":32,"h":41},
-	"rotated": false,
-	"trimmed": false,
-	"spriteSourceSize": {"x":0,"y":0,"w":32,"h":41},
-	"sourceSize": {"w":32,"h":41},
-	"pivot": {"x":0.5,"y":0.5}
-},
-"6":
-{
-	"frame": {"x":36,"y":88,"w":32,"h":41},
-	"rotated": false,
-	"trimmed": false,
-	"spriteSourceSize": {"x":0,"y":0,"w":32,"h":41},
-	"sourceSize": {"w":32,"h":41},
-	"pivot": {"x":0.5,"y":0.5}
-},
-"7":
-{
-	"frame": {"x":70,"y":88,"w":32,"h":41},
-	"rotated": false,
-	"trimmed": false,
-	"spriteSourceSize": {"x":0,"y":0,"w":32,"h":41},
-	"sourceSize": {"w":32,"h":41},
-	"pivot": {"x":0.5,"y":0.5}
-},
-"8":
-{
-	"frame": {"x":2,"y":131,"w":32,"h":41},
-	"rotated": false,
-	"trimmed": false,
-	"spriteSourceSize": {"x":0,"y":0,"w":32,"h":41},
-	"sourceSize": {"w":32,"h":41},
-	"pivot": {"x":0.5,"y":0.5}
-},
-"9":
-{
-	"frame": {"x":36,"y":131,"w":32,"h":41},
-	"rotated": false,
-	"trimmed": false,
-	"spriteSourceSize": {"x":0,"y":0,"w":32,"h":41},
-	"sourceSize": {"w":32,"h":41},
-	"pivot": {"x":0.5,"y":0.5}
-},
-"-":
-{
-	"frame": {"x":70,"y":131,"w":32,"h":41},
-	"rotated": false,
-	"trimmed": false,
-	"spriteSourceSize": {"x":0,"y":0,"w":32,"h":41},
-	"sourceSize": {"w":32,"h":41},
-	"pivot": {"x":0.5,"y":0.5}
-}
-},
-"meta": {
-	"app": "http://www.codeandweb.com/texturepacker",
-	"version": "1.0",
-	"image": "digits.png",
-	"format": "RGBA8888",
-	"size": {"w":128,"h":256},
-	"scale": "1",
-	"smartupdate": "$TexturePacker:SmartUpdate:06753790ee884ada054491f666ef881a:86b4e74be3d6d1c63d269f57e566917b:033b907575d6c9e03ca7456ba6766d50$"
-}
-}
+***
+
+### 图片
+* UIElement.IMAGE_NORMAL 正常时的图片。
+* "option_image_0" 备用图片0
+* "option_image_1" 备用图片1
+* "option_image_2" 备用图片2
+* "option_image_3" 备用图片3
+
+注：备用图片在IDE的图片属性页的图片用途里显示为"图片_X"
+
+参考[如何在程序中修改控件的图片](https://github.com/drawapp8/cantk/wiki/%E5%A6%82%E4%BD%95%E5%9C%A8%E7%A8%8B%E5%BA%8F%E4%B8%AD%E4%BF%AE%E6%94%B9%E6%8E%A7%E4%BB%B6%E7%9A%84%E5%9B%BE%E7%89%87)
+
+示例(把备用图片0设置为NORMAL状态的图片)：
+```
+this.setImage(UIElement.IMAGE_NORMAL, 0);
 ```
 
+
+### 事件
+
+* **[onClick](https://github.com/drawapp8/cantk/wiki/event_onclick_zh)** 
+* **[onUpdateTransform](https://github.com/drawapp8/cantk/wiki/event_onupdatetransform_zh)** 
+
 ***
-
-### 示例
-[UIBitmapFontText示例](http://osgames.duapp.com/apprun.html?appid=osgames1-511425027246552&item=UIBitmapFontText)
-
-***
-
-## Screenshots
-
-
-![1](https://raw.githubusercontent.com/wiki/drawapp8/cantk/screenshots/english/ui-bitmap-font-text.png)
-
