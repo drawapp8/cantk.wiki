@@ -1,5 +1,6 @@
 Hola SDK
 ------------
+**注：时间单位为毫秒。**
 
 ### 统计API
 * **HolaSDK.gameRestarted()** 重玩时调用此函数。
