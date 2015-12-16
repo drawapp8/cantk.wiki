@@ -53,6 +53,12 @@
 
 * **getZIndex()** 获取控件在父控件中的位置序数。
 
+* **setAnchor(x,y)** 设置控件的锚点（x：范围0-1，y：范围0-1，x指横向锚点，y指纵向锚点）。
+
+* **setAnchor(y)** 设置控件的纵向锚点（y：范围0-1，y指纵向锚点）。
+
+* **setAnchorX(x)** 设置控件的横向锚点（x：范围0-1，x指横向锚点）。
+
 * **setValue(value, notify, animation)** 设置控件的值，不同控件的值有不同的意义，如进度条的值时进度，按钮的值就是上面的文本。
  + **value** 新的值。
  + **notify** 是否触发onChanged事件。
@@ -260,7 +266,24 @@ this.setTimeScale(0.1);
 * **getSoundEnable()** 获取声音的状态(开启或禁用)。
 
 
-
+* **paintSelfOnly()** 在控件上绘制图
+示例：
+var bg = win.find("bg");
+bg.paintSelfOnly = function(ctx){
+    ctx.lineWidth = 1; 
+    ctx.beginPath();
+    for(var i=1;i<24;i++){
+        ctx.moveTo(i *20, 0); 
+        ctx.lineTo(i *20,bg.height); 
+    }
+    
+    for(var i=0;i<43;i++){
+        ctx.moveTo(0, 3 + i *20); 
+        ctx.lineTo(bg.width,3 + i *20); 
+    }
+    ctx.strokeStyle = 'rgba(119,136,153,0.5)'; 
+    ctx.stroke(); 
+}
 ------------
 
 ### 事件
