@@ -268,6 +268,7 @@ this.setTimeScale(0.1);
 
 * **paintSelfOnly()** 在控件上绘制图
 示例：
+```
 var bg = win.find("bg");
 bg.paintSelfOnly = function(ctx){
     ctx.lineWidth = 1; 
@@ -284,6 +285,7 @@ bg.paintSelfOnly = function(ctx){
     ctx.strokeStyle = 'rgba(119,136,153,0.5)'; 
     ctx.stroke(); 
 }
+```
 ------------
 
 ### 事件
