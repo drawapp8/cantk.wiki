@@ -6,6 +6,13 @@ UICheckBox 是多选按钮。
 
 ***
 
+## 方法
+
+ * **setValue(value)** 设置是否选中
+ * **getValue()** 获取选中状态
+
+***
+
 ## 事件
 
 * **[onClick](https://github.com/drawapp8/cantk/wiki/event_onclick_zh)** 
