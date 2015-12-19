@@ -93,7 +93,7 @@
 ```
 
 * **animate(config, onDone, onStep, actionWhenBusy)** 让控件动起来。
- + **config** [动画参数](https://github.com/drawapp8/cantk/wiki/animation_config_zh)[动画示例](https://github.com/drawapp8/cantk/wiki/animation_demo_zh)
+ + **config** [动画参数](https://github.com/drawapp8/cantk/wiki/animation_config_zh)，[动画示例](https://github.com/drawapp8/cantk/wiki/animation_demo_zh)
  + **onDone(name)** 动画完成时的回调函数, 对每一个config调用一次。
  + **onStep** 动画完成一步时的回调函数。返回false自动停止动画。
    + onStep原型:onStep(element, timePercent, config)，其中，element:播放动画的控件，timePercent:动画播放时间百分比，取值0~1，config:动画的配置
