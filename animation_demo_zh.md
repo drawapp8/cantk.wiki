@@ -1,5 +1,5 @@
 
-示例：
+简单示例：
 ```
 var me = this;
 var win = this.getWindow();
