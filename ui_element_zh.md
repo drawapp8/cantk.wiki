@@ -93,40 +93,11 @@
 ```
 
 * **animate(config, onDone, onStep, actionWhenBusy)** 让控件动起来。
- + **config** [动画参数](https://github.com/drawapp8/cantk/wiki/animation_config_zh)
+ + **config** [动画参数](https://github.com/drawapp8/cantk/wiki/animation_config_zh)[动画示例](https://github.com/drawapp8/cantk/wiki/animation_demo_zh)
  + **onDone(name)** 动画完成时的回调函数, 对每一个config调用一次。
  + **onStep** 动画完成一步时的回调函数。返回false自动停止动画。
    + onStep原型:onStep(element, timePercent, config)，其中，element:播放动画的控件，timePercent:动画播放时间百分比，取值0~1，config:动画的配置
  + **actionWhenBusy** 动画正在进行时，处理本次请求的方法：“replace”:表示替换当前动画，"append":追加到当前动画后面播放。
-
-示例：
-```
-var me = this;
-var win = this.getWindow();
-
-var config = {xStart:0, xEnd:300};
-win.find("ui-sprite-general").animate(config);
-```
-
-连续播放多个动画：
-```
-var config1 = {xStart:100, yStart:100, xEnd:200, yEnd:200, duration:1000, interpolator:"linear"};
-var config2 = {xStart:200, yStart:200, xEnd:100, yEnd:600, duration:1000, interpolator:"linear"};
-config1.next = config2;
-this.animate(config1);
-```
-
-完成时播放另外一个动画：
-```
-var me = this;
-var win = this.getWindow();
-var tree = win.find("tree");
-var config = {xStart:100, xEnd:300};
-config.onDone = function() {
-    this.animate({xEnd:config.xStart, xStart:config.xEnd});
-}
-tree.animate(config);
-```
 * **stopAnimation(callOnDone)** 停止animate开启的动画。
  + **callOnDone** 是否调用动画结束的回调函数。
 
