@@ -136,9 +136,11 @@ tree.animate(config);
 
  + *rect** 要求更新区域，一般为null。
 
-* **addChild(child)** 向控件中增加一个子控件。
+* **addChildWithJson(json, index)** 向控件中增加一个子控件。示例[动态创建组件](https://github.com/drawapp8/cantk/wiki/动态创建组件)。
 
- + **child** 子控件
+ + **json** 子控件的JSON数据。
+
+ + **zIndex** 位置序数。
 
 * **dupChild(name, zIndex)** 复制指定名称的child，并加入到子控件中。
 
