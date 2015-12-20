@@ -59,6 +59,12 @@
 
 * **setAnchorX(x)** 设置控件的横向锚点（x：范围0-1，x指横向锚点）。
 
+* **setScale(x,y)** 设置控件的纵横向比例。（x：x指横向比例，y:指纵向比例）。
+
+* **setScaleX(x)** 设置控件的横向比例。（x：x指横向比例）。
+
+* **setScaleY(y)** 设置控件的纵向比例。（y:指纵向比例）。
+
 * **setValue(value, notify, animation)** 设置控件的值，不同控件的值有不同的意义，如进度条的值时进度，按钮的值就是上面的文本。
  + **value** 新的值。
  + **notify** 是否触发onChanged事件。
