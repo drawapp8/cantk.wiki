@@ -1,5 +1,5 @@
 ### 概述
-UISprite和UIImage类似，都是一张图片，不过UISprite可以启用物理引擎，成为变成一个刚体。
+UISprite和UIImage类似，都是一张图片，可以将其拖入一个刚体中作为刚体的子控件，从而使其表现为一个刚体。
 
 它是[UIElement](https://github.com/drawapp8/cantk/wiki/ui_element_zh)的对象。
 
