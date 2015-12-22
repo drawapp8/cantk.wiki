@@ -100,6 +100,8 @@
     });
 ```
 
+* **isAnimating()** 是否在播放animate动画。
+
 * **animate(config, onDone, onStep, actionWhenBusy)** 让控件动起来。
  + **config** [动画参数](https://github.com/drawapp8/cantk/wiki/animation_config_zh)，[动画示例](https://github.com/drawapp8/cantk/wiki/animation_demo_zh)
  + **onDone(name)** 动画完成时的回调函数, 对每一个config调用一次。
