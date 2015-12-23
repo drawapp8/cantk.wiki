@@ -16,7 +16,7 @@ win.setValueOf("ui-label-general", value);
 
 ## 事件
 
-* **[onClick](https://github.com/os-games-html5/gamebuilder-doc/wiki/event_onclick_zh)** 
-* **[onChanged](https://github.com/os-games-html5/gamebuilder-doc/wiki/event_onchanged_zh)** 
-* **[onInit](https://github.com/os-games-html5/gamebuilder-doc/wiki/event_oninit_zh)** 
+* **[onClick](https://github.com/drawapp8/cantk/wiki/event_onclick_zh)** 
+* **[onChanged](https://github.com/drawapp8/cantk/wiki/event_onchanged_zh)** 
+* **[onInit](https://github.com/drawapp8/cantk/wiki/event_oninit_zh)** 
 
