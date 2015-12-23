@@ -21,18 +21,3 @@ UIDevice 就是一个在PC浏览器中的手机等设备的模拟器。在集成
 
 * *setDirection(direction)* 设置设备的方向，一般不需要。
   * *direction* 可选值有UIDevice.LANDSCAPE和UIDevice.PORTRAIT。
-
-* *snapIt()* 对当前窗口截屏。
-
-***
-
-### 截屏效果图
-
-运行模式:
-
-![Running Mode](https://raw.githubusercontent.com/wiki/drawapp8/cantk/screenshots/english/uidevice-running-mode.png)
-
-
-设计模式:
-
-![Design Mode](https://raw.githubusercontent.com/wiki/drawapp8/cantk/screenshots/english/uidevice-design-mode.png)
