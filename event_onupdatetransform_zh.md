@@ -15,5 +15,3 @@ this.style.textColor = this.pointerDown ? "Gold" : "Black";
 * opacitiy
 * style
 
-### 示例
-* [onUpdateTransform示例](http://osgames.duapp.com/apprun.html?appid=osgames1-511425027246552&item=onUpdateTransform)
