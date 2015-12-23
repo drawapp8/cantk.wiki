@@ -16,7 +16,3 @@ onChanged和onChanging事件。
 * **onChanging(value)** 进度值正在变化
 * **onChanged(value)** 进度值调整完成
 
-----------------
-### 示例
-* [UIProgressBar示例](http://osgames.duapp.com/apprun.html?appid=osgames1-511425027246552&item=UIProgressBar)
-* [UISlider示例](http://osgames.duapp.com/apprun.html?appid=osgames1-511425027246552&item=UISlider)
