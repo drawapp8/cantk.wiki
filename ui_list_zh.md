@@ -11,14 +11,3 @@ UIList是一个按行管理其子控件[UIListItem](https://github.com/os-games-
 
 * **[onInit](https://github.com/drawapp8/cantk/wiki/event-oninit)** 
 
-***
-
-### 示例
-[UIList示例](http://osgames.duapp.com/apprun.html?appid=osgames1-511425027246552&item=UIList)
-
-***
-
-### 屏幕截图
-
-![1](https://raw.githubusercontent.com/wiki/drawapp8/cantk/screenshots/english/ui-list.png)
-
