@@ -68,10 +68,3 @@ this.setChildChecked(3, true);
 
 * **[onInit](https://github.com/drawapp8/cantk/wiki/event_oninit_zh)** 
 
-***
-
-## 屏幕截图
-
-![1](https://raw.githubusercontent.com/wiki/drawapp8/cantk/screenshots/english/ui-grid.png)
-
-![2](https://raw.githubusercontent.com/wiki/drawapp8/cantk/screenshots/english/ui-grid-1.png)
