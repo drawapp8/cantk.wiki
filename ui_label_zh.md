@@ -11,8 +11,3 @@ UILabel 通常用来显示文字内容。
 * **[onChanged](https://github.com/drawapp8/cantk/wiki/event_onchanged_zh)** 
 * **[onUpdateTransform](https://github.com/drawapp8/cantk/wiki/event_onupdatetransform_zh)** 
 
-***
-
-### Screenshots
-
-![1](https://raw.githubusercontent.com/wiki/drawapp8/cantk/screenshots/english/ui-label.png)
