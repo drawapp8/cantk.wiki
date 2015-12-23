@@ -10,8 +10,3 @@ UIColorTile是一个颜色块，可以是矩形，圆角矩形或圆形。
 * **[onClick](https://github.com/drawapp8/cantk/wiki/event_onclick_zh)** 
 * **[onUpdateTransform](https://github.com/drawapp8/cantk/wiki/event_onupdatetransform_zh)** 
 
-***
-
-### 屏幕截图
-
-![1](https://raw.githubusercontent.com/wiki/drawapp8/cantk/screenshots/english/ui-color-tile.png)
