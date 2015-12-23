@@ -9,14 +9,3 @@ UIViewPager是TAB控件中的页面(UIPage)管理器。
 
 * **[onClick](https://github.com/drawapp8/cantk/wiki/event_onclick_zh)** 
 
-***
-
-###示例
-* [UIViewPager示例](http://osgames.duapp.com/apprun.html?appid=osgames1-511425027246552&item=UIViewPager)
-
-***
-
-### 屏幕截图
-
-![1](https://raw.githubusercontent.com/wiki/drawapp8/cantk/screenshots/english/ui-tab1.png)
-![1](https://raw.githubusercontent.com/wiki/drawapp8/cantk/screenshots/english/ui-tab2.png)
