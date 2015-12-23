@@ -3,5 +3,3 @@ UIPulleyJoint 用于创建理想化的滑轮。滑轮与地面以及彼此相连
 
 它是UIElement的子类。
 
-###示例
-* [UIPulleyJoint](http://osgames.duapp.com/apprun.html?appid=osgames1-511425027246552&item=UIPulleyJoint)
