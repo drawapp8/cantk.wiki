@@ -19,8 +19,3 @@ UICheckBox 是多选按钮。
 * **[onChanged](https://github.com/drawapp8/cantk/wiki/event_onchanged_zh)** 
 * **[onUpdateTransform](https://github.com/drawapp8/cantk/wiki/event_onupdatetransform_zh)** 
 
-***
-
-## 屏幕截图
-
-![1](https://raw.githubusercontent.com/wiki/drawapp8/cantk/screenshots/english/ui-checkbox.png)
