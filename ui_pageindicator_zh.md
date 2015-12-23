@@ -7,4 +7,4 @@ UIPageIndicator是标签控件（[UIViewPager](https://github.com/drawapp8/cantk
 
 ### 事件
 
-* **[onClick](https://github.com/drawapp8/cantk/wiki/event-onclick)** 
+* **[onClick](https://github.com/drawapp8/cantk/wiki/event_onclick_zh)** 
