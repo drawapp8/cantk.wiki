@@ -8,19 +8,19 @@ UIMenu是菜单。菜单缺省时是隐藏的，只在特定情况才显示出�
 
 通过setVisible显示或隐藏菜单。
 
-它是[UIElement](https://github.com/os-games-html5/gamebuilder-doc/wiki/ui_element_zh)的子类。
+它是[UIElement](https://github.com/drawapp8/cantk/wiki/ui_element_zh)的子类。
+
+***
+### 事件
+
+* **[onClick](https://github.com/drawapp8/cantk/wiki/event_onclick_zh)** 
+* **[onUpdateTransform](https://github.com/drawapp8/cantk/wiki/event_onupdatetransform_zh)** 
+
+注意：一般不需要处理菜单的事件，处理菜单项的事件就行了。
 
 ***
 ### 示例
 * [在线演示](http://www.tangide.com/apprun.html?appid=previewupyunosgames1-871433319413046)
 * [在线编辑](http://www.tangide.com/gamebuilder.php?appid=previewupyunosgames1-871433319413046)
 
-### 事件
-
-* **[onClick](https://github.com/os-games-html5/gamebuilder-doc/wiki/event_onclick_zh)** 
-* **[onUpdateTransform](https://github.com/os-games-html5/gamebuilder-doc/wiki/event_onupdatetransform_zh)** 
-
-注意：一般不需要处理菜单的事件，处理菜单项的事件就行了。
-
-***
 
