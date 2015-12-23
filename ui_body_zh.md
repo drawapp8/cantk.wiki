@@ -57,7 +57,3 @@ this.getWindow().setAutoClearForce(false);
 * **setGroupIndex(groupIndex)** 设置刚体的分组，用于控制刚体之间的碰撞。具有相同负数分组的刚体之间不会碰撞。
  + **groupIndex** 刚体的分组。
 
-***
-
-### 示例
-* [UIBox示例](http://osgames.duapp.com/apprun.html?appid=osgames1-511425027246552&item=UIBox)
