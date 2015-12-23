@@ -1,5 +1,5 @@
 ### 描述
-UIPageIndicator是TAB控件中的标签。
+UIPageIndicator是标签控件（[UIViewPager](https://github.com/drawapp8/cantk/wiki/ui_viewpager_zh)）中的页面指示器。
 
 它是[UIElement](https://github.com/drawapp8/cantk/wiki/ui_element_zh)的子类。
 
@@ -8,11 +8,3 @@ UIPageIndicator是TAB控件中的标签。
 ### 事件
 
 * **[onClick](https://github.com/drawapp8/cantk/wiki/event-onclick)** 
-
-*** 
-
-### 屏幕截图
-
-![1](https://raw.githubusercontent.com/wiki/drawapp8/cantk/screenshots/english/ui-page-indicator.png)
-![1](https://raw.githubusercontent.com/wiki/drawapp8/cantk/screenshots/english/ui-tab1.png)
-![1](https://raw.githubusercontent.com/wiki/drawapp8/cantk/screenshots/english/ui-tab2.png)
