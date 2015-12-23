@@ -20,14 +20,3 @@ win.setValueOf("ui-label-general", value);
 * **[onChanged](https://github.com/os-games-html5/gamebuilder-doc/wiki/event_onchanged_zh)** 
 * **[onInit](https://github.com/os-games-html5/gamebuilder-doc/wiki/event_oninit_zh)** 
 
-***
-
-### 示例
-[UISelect示例](http://osgames.duapp.com/apprun.html?appid=osgames1-511425027246552&item=UISelect)
-
-***
-
-## 屏幕截图
-
-![1](https://raw.githubusercontent.com/wiki/drawapp8/cantk/screenshots/english/ui-selecter.png)
-
