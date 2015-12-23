@@ -38,8 +38,3 @@ this.setImage(UIElement.IMAGE_FOCUSED, this.getImageByType("option_image_0"));
 * **[onClick](https://github.com/drawapp8/cantk/wiki/event_onclick_zh)** 
 * **[onUpdateTransform](https://github.com/drawapp8/cantk/wiki/event_onupdatetransform_zh)** 
 
-***
-
-### 屏幕截图
-
-![1](https://raw.githubusercontent.com/wiki/drawapp8/cantk/screenshots/english/ui-button.png)
