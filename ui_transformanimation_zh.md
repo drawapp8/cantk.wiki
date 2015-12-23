@@ -23,10 +23,3 @@ UITransformAnimation它是一张图片，通过几何变换实现动画效果。
 * **[onPointerMove](https://github.com/drawapp8/cantk/wiki/event_onpointermove_zh)** 
 * **[onPointerUp](https://github.com/drawapp8/cantk/wiki/event_onpointerup_zh)** 
 * **[onDoubleClick](https://github.com/drawapp8/cantk/wiki/event_ondoubleclick_zh)** 
-
-***
-
-
-### 屏幕截图
-
-![1](https://raw.githubusercontent.com/wiki/drawapp8/cantk/screenshots/english/ui-transform-animation.png)
