@@ -7,5 +7,5 @@ UIPage代表TAB控件里的一个页面。
 
 ### 事件
 
-* **[onClick](https://github.com/drawapp8/cantk/wiki/event-onclick)** 
+* **[onClick](https://github.com/drawapp8/cantk/wiki/event_onclick_zh)** 
 
