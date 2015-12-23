@@ -115,7 +115,7 @@
 
 * **postRedraw(rect)** 请求系统重画控件。
 
- + *rect** 要求更新区域，一般为null。
+ + *rect* 要求更新区域，一般为null。
 
 * **addChildWithJson(json, index)** 向控件中增加一个子控件。示例[动态创建组件](https://github.com/drawapp8/cantk/wiki/dynamic_create_component_zh)。
 
