@@ -4,4 +4,4 @@
 
 2.曲线拟合算法(通过一些点得到一条光滑的或直线曲线)。[cardinal-spline](https://github.com/gdenisov/cardinal-spline-js)
 
-3.js版本状态机（个人感觉github上性能最全的）。https://github.com/jakesgordon/javascript-state-machine
+3.js版本状态机（个人感觉github上接口最全的）。https://github.com/jakesgordon/javascript-state-machine
