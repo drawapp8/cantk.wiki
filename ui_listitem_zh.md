@@ -7,6 +7,6 @@ UIListItem是一个简单的容器，它是[UIList](https://github.com/drawapp8/
 
 ### 事件
 
-* **[onClick](https://github.com/os-games-html5/gamebuilder-doc/wiki/event_onclick_zh)** 
+* **[onClick](https://github.com/drawapp8/cantk/wiki/event_onclick_zh)** 
 
-* **[onLongPress](https://github.com/os-games-html5/gamebuilder-doc/wiki/event_onlongpress_zh)** 
+* **[onLongPress](https://github.com/drawapp8/cantk/wiki/event_onlongpress_zh)** 
