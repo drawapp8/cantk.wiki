@@ -6,8 +6,6 @@ UIRadioBox是单选按钮，同一组中只允许一个被选中。
 
 ## 事件
 
-***
-
 * **[onClick](https://github.com/drawapp8/cantk/wiki/event-onclick)** 
 * **[onChanged](https://github.com/drawapp8/cantk/wiki/event-onchanged)** 
 * **[onUpdateTransform](https://github.com/drawapp8/cantk/wiki/event-onupdatetransform)** 
