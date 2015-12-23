@@ -1,5 +1,5 @@
 ### 概述
-UIViewPager是TAB控件中的页面(UIPage)管理器。
+UIViewPager是页面([UIPage](https://github.com/drawapp8/cantk/wiki/ui_page_zh))管理器。
 
 它是[UIElement](https://github.com/drawapp8/cantk/wiki/ui_element_zh)的子类。
 
