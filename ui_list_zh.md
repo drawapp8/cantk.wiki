@@ -7,7 +7,7 @@ UIList是一个按行管理其子控件[UIListItem](https://github.com/drawapp8/
 
 ### 事件
 
-* **[onClick](https://github.com/drawapp8/cantk/wiki/event-onclick)** 
+* **[onClick](https://github.com/drawapp8/cantk/wiki/event_onclick_zh)** 
 
-* **[onInit](https://github.com/drawapp8/cantk/wiki/event-oninit)** 
+* **[onInit](https://github.com/drawapp8/cantk/wiki/event_oninit_zh)** 
 
