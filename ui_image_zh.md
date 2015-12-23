@@ -38,6 +38,3 @@ this.setValue(0);
 console.log(this.getValue());
 
 ```
-
-### 示例
-[UIImage示例](http://osgames.duapp.com/apprun.html?appid=osgames1-511425027246552&item=UIImage)
