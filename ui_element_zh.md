@@ -49,6 +49,8 @@
 
 * **setVisible(visible)** 显示/隐藏控件。
 
+* **getVisible()** 获取控件是否可见,返回true/false。
+
 * **setZIndex(z)** 设置控件在父控件中的位置序数。
 
 * **getZIndex()** 获取控件在父控件中的位置序数。
@@ -60,6 +62,8 @@
 * **setAnchorX(x)** 设置控件的横向锚点（x：范围0-1，x指横向锚点）。
 
 * **setPivot(x, y)** 设置控件的轴点，即旋转的基准点。
+
+* **getPivot()** 获取控件轴点。
 
 * **setScale(x,y)** 设置控件的纵横向比例。（x：x指横向比例，y:指纵向比例）。
 
