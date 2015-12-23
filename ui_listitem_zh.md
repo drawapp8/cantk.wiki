@@ -10,15 +10,3 @@ UIListItem是一个简单的容器，它是[UIList](https://github.com/drawapp8/
 * **[onClick](https://github.com/os-games-html5/gamebuilder-doc/wiki/event_onclick_zh)** 
 
 * **[onLongPress](https://github.com/os-games-html5/gamebuilder-doc/wiki/event_onlongpress_zh)** 
-
-***
-
-### 屏幕截图
-
-![1](https://raw.githubusercontent.com/wiki/drawapp8/cantk/screenshots/english/ui-list.png)
-
-![1](https://raw.githubusercontent.com/wiki/drawapp8/cantk/screenshots/english/ui-list-view1.png)
-
-
-### 示例
-* [UIListItem示例](http://osgames.duapp.com/apprun.html?appid=osgames1-511425027246552&item=UIListItem)
