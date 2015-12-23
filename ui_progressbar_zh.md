@@ -11,6 +11,17 @@ onChanged和onChanging事件。
 
 * **父类：** [UIElement](https://github.com/drawapp8/cantk/wiki/ui_element_zh)
 
+----------
+
+### 方法
+* **setValue(value, notify, animation)** 设置进度条的进度。value：进度值(0~100)。notify：是否触发onChanging和onChanged事件，animation:是否动画显示进度条的变化。
+
+* **setPercent(value, notify, animation)** 同setValue。
+
+* **getValue()** 获取进度值。
+
+* **getPercent()** 同getValue。
+
 ----------------
 ### 事件
 * **onChanging(value)** 进度值正在变化
