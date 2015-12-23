@@ -18,6 +18,3 @@
 * **onBecomeFull()** 状态值变为100时触发
 * **onChanged(value)**  状态值被改变时触发
 
---------------
-### 示例
-[UIStatus示例](http://osgames.duapp.com/apprun.html?appid=osgames1-511425027246552&item=UIStatus)
