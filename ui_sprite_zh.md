@@ -10,10 +10,3 @@ UISprite和UIImage类似，都是一张图片，可以将其拖入一个刚体�
 * **[onClick](https://github.com/drawapp8/cantk/wiki/event_onclick_zh)** 
 * **[onUpdateTransform](https://github.com/drawapp8/cantk/wiki/event_onupdatetransform_zh)** 
 * **[onDoubleClick](https://github.com/drawapp8/cantk/wiki/event_ondoubleclick_zh)** 
-
-
-***
-
-## 屏幕截图
-
-![1](https://raw.githubusercontent.com/wiki/drawapp8/cantk/screenshots/english/ui-sprite.png)
