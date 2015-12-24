@@ -71,6 +71,10 @@
 
 * **setScaleY(y)** 设置控件的纵向比例。（y:指纵向比例）。
 
+* **setOpacity(opacity)** 设置控件的透明度。(opacity:透明度，取值0~1)。
+
+* **getOpacity()** 获取控件透明度。
+
 * **setValue(value, notify, animation)** 设置控件的值，不同控件的值有不同的意义，如进度条的值时进度，按钮的值就是上面的文本。
  + **value** 新的值。
  + **notify** 是否触发onChanged事件。
