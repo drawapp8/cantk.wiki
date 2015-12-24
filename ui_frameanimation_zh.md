@@ -32,8 +32,25 @@ UIFrameAnimation它是多张图片轮流显示，以形成动画效果。图片�
 * **[onDoubleClick](https://github.com/drawapp8/cantk/wiki/event-ondoubleclick)** 
 * **[onMoved](https://github.com/drawapp8/cantk/wiki/event-onmoved)** 
 
-## 屏幕截图
+-----------
 
-***
+###示例
 
-![1](https://raw.githubusercontent.com/wiki/drawapp8/cantk/screenshots/english/ui-frame-animation.png)
+```javascript
+var me = this;
+var win = this.getWindow();
+
+//播放分组动画
+win.find("ui-frame-animation2-general").play("fire_1",  4, function() {
+    console.log("play animation done");
+}, function() {
+    console.log("play one time done");
+});
+
+//播放指定帧
+win.find("ui-frame-animation-general").gotoAndPlay(0, 5, 4, function() {
+    console.log("play animation done");
+}, function() {
+    console.log("play one time done");
+});
+```
