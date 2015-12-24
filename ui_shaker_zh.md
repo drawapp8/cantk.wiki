@@ -17,4 +17,16 @@ UIShaker 振动器。在启用时让所在的父控件(通常是场景)按指定
 
 * **setTimes(value)** 设置振动往返的次数。
 
+### 示例
 
+```javascript
+var me = this;
+var win = this.getWindow();
+
+var shaker = win.find("ui-shaker-general");
+shaker.setAmplitudeX(10);
+shaker.setAmplitudeY(10);
+shaker.setDuration(300);
+shaker.setTimes(5);
+shaker.setEnable(true);
+```
