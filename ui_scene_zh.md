@@ -42,5 +42,15 @@ UIScene其实是一个窗口，只是为开发游戏增加了物理引擎和虚�
   + ***yMin* [0-1] 角色的y < this.h * yMin时向上移动。
   + ***yMax* [0-1] 角色的y > this.h * yMax时向下移动。
 
+```javascript
+//默认的情况下，xMin, xMax, yMin, yMax都是0.5，可以改变为其他值
+this.getWindow().setCameraFollowParams(0.2, 0.8, 0.2, 0.8);
+```
 * **setTipsImage(index)** 设置提示图片的编号。提示图片通常用于显示游戏玩法之类信息。 
   + ***index* 提示图片的编号，通常是1到5，0表示不显示。
+
+----------
+
+###参考链接
+
+* [如何在窗口间传递参数](https://github.com/drawapp8/cantk/wiki/%E5%A6%82%E4%BD%95%E4%BC%A0%E9%80%92%E5%8F%82%E6%95%B0%E7%BB%99%E6%96%B0%E7%AA%97%E5%8F%A3)
