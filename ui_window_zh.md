@@ -36,3 +36,8 @@ UIWindow是普通窗口和对话框的基类。普通窗口覆盖整个窗口管
 * [onKeyUp](https://github.com/drawapp8/cantk/wiki/event_onkeyup_zh)
 
 * [onGesture](https://github.com/drawapp8/cantk/wiki/event_ongesture_zh)
+
+
+###参考链接
+
+* [如何在窗口间传递参数](https://github.com/drawapp8/cantk/wiki/%E5%A6%82%E4%BD%95%E4%BC%A0%E9%80%92%E5%8F%82%E6%95%B0%E7%BB%99%E6%96%B0%E7%AA%97%E5%8F%A3)
