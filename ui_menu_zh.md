@@ -6,9 +6,13 @@ UIMenu是菜单。菜单缺省时是隐藏的，只在特定情况才显示出�
 
 对于自定义动画：显示动画名称必须是"show",隐藏动画名称必须是"hide"。
 
-通过setVisible显示或隐藏菜单。
-
 它是[UIElement](https://github.com/drawapp8/cantk/wiki/ui_element_zh)的子类。
+
+
+### 方法
+* **show()** 显示菜单
+* **hide()** 隐藏菜单
+* **setVisible(visible)** visible为true，相当于调用show(), visible为false，相当于调用hide()。
 
 ***
 ### 事件
@@ -20,7 +24,10 @@ UIMenu是菜单。菜单缺省时是隐藏的，只在特定情况才显示出�
 
 ***
 ### 示例
-* [在线演示](http://www.tangide.com/apprun.html?appid=previewupyunosgames1-871433319413046)
-* [在线编辑](http://www.tangide.com/gamebuilder.php?appid=previewupyunosgames1-871433319413046)
-
+```javascript
+var me = this;
+var win = this.getWindow();
+//显示菜单
+win.find("ui-menu-1").show();
+```
 
