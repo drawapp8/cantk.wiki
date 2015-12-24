@@ -14,8 +14,10 @@ UIHTML主要用于嵌入视频。运行时可以通过setValue设置视频的URL
 
 * **setLoop(value)** 设置是否循环播放。
 
-示例：
-```
+------------
+
+###示例：
+```javascript
 var me = this;
 var win = this.getWindow();
 
