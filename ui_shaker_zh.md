@@ -1,5 +1,5 @@
 ### 描述
-UIShaker 振动器。在启用时让所在的父控件(通常时场景)按指定参数振动。
+UIShaker 振动器。在启用时让所在的父控件(通常是场景)按指定参数振动。
 
 它是[UIElement](https://github.com/drawapp8/cantk/wiki/ui_element_zh)的子类。
 
