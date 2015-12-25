@@ -11,3 +11,7 @@ UISettings 将游戏的设置独立出来，在IDE中提供一个可视化的界
 
 * **setSetting (name, value)** 设置name设置对应的值。
 
+-----------------
+###参考资料
+[如何使用UISettings配置游戏参数](https://github.com/drawapp8/cantk/wiki/%E5%A6%82%E4%BD%95%E4%BD%BF%E7%94%A8UISettings%E9%85%8D%E7%BD%AE%E6%B8%B8%E6%88%8F%E5%8F%82%E6%95%B0)
+
