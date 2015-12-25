@@ -86,7 +86,9 @@ UIPath 控制物体按照指定的路径运动。目前路径支持直线，抛�
 
 * **resume()** 恢复运动。
 
-示例：
+------------
+###示例：
+
 ```javascript
 var win = this.getWindow();
 var interpolator = null;

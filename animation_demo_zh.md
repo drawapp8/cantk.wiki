@@ -27,3 +27,7 @@ config.onDone = function() {
 }
 tree.animate(config);
 ```
+
+------------
+###参考文档
+[如何配置animate参数](https://github.com/drawapp8/cantk/wiki/animation_config_zh)

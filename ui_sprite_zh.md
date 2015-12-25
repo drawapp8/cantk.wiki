@@ -10,3 +10,12 @@ UISprite和[UIImage](https://github.com/drawapp8/cantk/wiki/ui_image_zh)类似�
 * **[onClick](https://github.com/drawapp8/cantk/wiki/event_onclick_zh)** 
 * **[onUpdateTransform](https://github.com/drawapp8/cantk/wiki/event_onupdatetransform_zh)** 
 * **[onDoubleClick](https://github.com/drawapp8/cantk/wiki/event_ondoubleclick_zh)** 
+
+--------------
+
+###参考文档
+如何当精灵动起来
+
+1.[使用animate](https://github.com/drawapp8/cantk/wiki/animation_demo_zh)
+
+2.[使用UIPath](https://github.com/drawapp8/cantk/wiki/ui_path_zh)
