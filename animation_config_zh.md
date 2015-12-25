@@ -47,3 +47,7 @@ this.animate(toLeft);
 ```
 
 如果需要从一个状态变化到另外一个状态，请用Start/End方式，如果从当前的状态变化到另外一个状态，直接指定它的值就行了。
+
+----------
+###示例
+[如何使用animate](https://github.com/drawapp8/cantk/wiki/animation_demo_zh)
