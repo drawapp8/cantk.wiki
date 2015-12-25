@@ -29,7 +29,7 @@ UIColorButton 颜色按钮，类似于颜色块，可以表现为矩形，圆角
 var me = this;
 var win = this.getWindow();
 
-var colorTile = win.find("ui-color-tile-general").setVisible(true);
+var colorTile = win.find("ui-color-tile-general");
 colorTile.style.fillColor = "rgba(255, 0, 0, 255)";
 colorTile.style.lineWidth = 5;
 ```
