@@ -12,6 +12,12 @@ UISkeleton 是骨骼动画，目前支持[DragonBones](https://github.com/Dragon
 
 * **textureURL** 骨骼纹理的URL。
 
+* **animationNames** 可选的动画名称
+
+* **animationName** 当前播放的动画名称
+
+* ****
+
 ### 成员函数。
 
 * **play(animationName, repeatTimes, onDone, onOneCycle, useFadeIn)** 播放指定名称动画。
@@ -22,22 +28,31 @@ UISkeleton 是骨骼动画，目前支持[DragonBones](https://github.com/Dragon
  + **useFadeIn** 是否启用fade in。
 
 * **pause()** 暂停。
+> 动画停滞在当前时刻。
 
 * **resume()** 恢复。
+> 动画从停滞时刻恢复运动。
 
 * **reload()** 重新载入。
+>重新加载动画数据。
 
-* **setScale(animationScale)** 设置缩放比例。
+* **setScale(animationScale)** 
+>设置缩放比例，主要用于控制动画的大小，建议不要把动画设置成太大。
 
-* **getDuration(animaName)** 获取指定动作的时长。
+* **getDuration(animaName)** 
+>获取指定动作的时长。
 
-* **setSkin(skinName)** 设置皮肤的名称。
+* **setSkin(skinName)** 
+>设置皮肤的名称。
 
-* **getSkin()** 获取当前皮肤的名称。
+* **getSkin()** 
+>获取当前皮肤的名称。
 
-* **getSkins()** 获取全部皮肤的名称(返回数组)。
+* **getSkins()** 
+>获取全部皮肤的名称(返回数组)。
 
-* **setTimeScale(animTimeScale)** 设置时间缩放比例, 小于1变慢，大于1变快。
+* **setTimeScale(animTimeScale)** 
+>设置时间缩放比例, 小于1变慢，大于1变快。
 
 ***
 
@@ -47,5 +62,5 @@ UISkeleton 是骨骼动画，目前支持[DragonBones](https://github.com/Dragon
 * **[onUpdateTransform](https://github.com/drawapp8/cantk/wiki/event_onupdatetransform_zh)** 
 * **[onDoubleClick](https://github.com/drawapp8/cantk/wiki/event_ondoubleclick_zh)** 
 * **[onLoadDone](https://github.com/drawapp8/cantk/wiki/event_onloaddone_zh)**
-
+* **[Promise组织多个动画播放](https://github.com/drawapp8/cantk/wiki/CanTK%E6%94%AF%E6%8C%81Promise-API)**
 ***
