@@ -5,6 +5,10 @@ UILabel 通常用来显示文字内容。
 
 ***
 
+###方法
+* **setText(text)** 设置文字内容
+* **getText()** 获取文字内容
+
 ### 事件
 
 * **[onClick](https://github.com/drawapp8/cantk/wiki/event_onclick_zh)** 
