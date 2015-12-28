@@ -54,6 +54,13 @@ win.find("ui-particles-general").start();
 ```
 
 ``` javascript
+//启动粒子编辑器,发射一次
+var me = this;
+var win = this.getWindow();
+win.find("ui-particles-general").emit(true);
+```
+
+``` javascript
 //停止粒子编辑器
 var me = this;
 var win = this.getWindow();
