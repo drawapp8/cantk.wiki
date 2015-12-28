@@ -2,9 +2,13 @@ UIFrameAnimation它是多张图片轮流显示，以形成动画效果。图片�
 
 它是[UIElement](https://github.com/drawapp8/cantk/wiki/UIElement%E4%B8%AD%E6%96%87%E6%8E%A5%E5%8F%A3%E6%8F%8F%E8%BF%B0)的子类。
 
-## Methods
+--------
+###属性
 
-***
+* **playing** 是否正在播放
+
+--------
+### 方法
 
 * **gotoAndPlay(startFrame, endFrame, repeatTimes, onDone, onOneCycle)** 播放指定范围的图片。
     * *repeatTimes* 是播放的次数。
