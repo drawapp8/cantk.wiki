@@ -4,7 +4,10 @@ UILabel 通常用来显示文字内容。
 它是[UIElement](https://github.com/drawapp8/cantk/wiki/ui_element_zh)的子类。
 
 ***
+###属性
+* **text** 文本内容
 
+-------
 ###方法
 * **setText(text)** 设置文字内容
 * **getText()** 获取文字内容
