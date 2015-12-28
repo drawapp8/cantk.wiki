@@ -6,10 +6,6 @@
 
 * [UIElement](https://github.com/drawapp8/cantk/wiki/ui_element_zh)
 
-* [UIDevice](https://github.com/drawapp8/cantk/wiki/ui_device_zh)
-
-* [UIScreen](https://github.com/drawapp8/cantk/wiki/ui_screen_zh)
-
 * [UIWindowManager](https://github.com/drawapp8/cantk/wiki/ui_windowmanager_zh)
 
 * [UIWindow](https://github.com/drawapp8/cantk/wiki/ui_window_zh)
