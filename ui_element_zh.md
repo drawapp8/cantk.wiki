@@ -71,6 +71,10 @@
 
 * **setScaleY(y)** 设置控件的纵向比例。（y:指纵向比例）。
 
+* **getScaleX()** 获取横向比例。
+
+* **getScaleY()** 获取纵向比例。
+
 * **setOpacity(opacity)** 设置控件的透明度。(opacity:透明度，取值0~1)。
 
 * **getOpacity()** 获取控件透明度。
