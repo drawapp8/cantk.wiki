@@ -1,6 +1,6 @@
 &nbsp;&nbsp;&nbsp;`IDE`图片控件，更新显示图片通常有种方式:
 
-+ 1. `setImageSrc(url)`, 直接制定图片的`url`路径
++ 1. `setImageSrc(url)\setValue(url)`, 直接制定图片的`url`路径
 这种方式在浏览器环境下能够正常使用，在盒子加速环境下，所有图片都从本地资源包读取，所以导致图片`url`无法正常解析。
 
 ----
