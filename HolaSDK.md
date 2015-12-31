@@ -17,6 +17,8 @@ Hola SDK
 
 * **HolaSDK.whenResumed(callback)** 注册恢复事件的回调函数。
 
+* **HolaSDK.whenRestarted(callback)** 注册重玩事件的回调函数。游戏盒子上的Replay按钮被按下。
+
 ### 广告API(一般使用广告控件即可)
 
 * **HolaSDK.showAd(placementID, placementType, impressionTime, closable)** 显示广告。
