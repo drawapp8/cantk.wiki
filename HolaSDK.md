@@ -2,7 +2,7 @@ Hola SDK
 ------------
 **注：时间单位为毫秒。**
 
-### 统计API
+### 统计API(开发者自己调用下列函数需要)
 
 * **HolaSDK.gameStarted()** 游戏开始时调用此函数。
 
@@ -16,7 +16,7 @@ Hola SDK
 
 * **HolaSDK.ping(score, level, duration)** 更新游戏状态。
 
-### 事件API
+### 事件API(开发者根据需要注册下列事件)
 
 * **HolaSDK.whenPaused(callback)** 注册暂停事件的回调函数。
 
