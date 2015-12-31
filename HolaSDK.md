@@ -3,13 +3,18 @@ Hola SDK
 **注：时间单位为毫秒。**
 
 ### 统计API
+
+* **HolaSDK.gameStarted()** 游戏开始时调用此函数。
+
 * **HolaSDK.gameRestarted()** 重玩时调用此函数。
+
+* **HolaSDK.gamePaused()** 游戏暂停时调用此函数。
+
+* **HolaSDK.gameResumed()** 游戏恢复时调用此函数。
 
 * **HolaSDK.gameOver(score, level, duration)** 游戏结束时调用此函数。
 
-* **HolaSDK.gameExited()** 游戏退出时调用此函数。
-
-* **HolaSDK.ping(score, level, duration)** 更新游戏信息。
+* **HolaSDK.ping(score, level, duration)** 更新游戏状态。
 
 ### 事件API
 
