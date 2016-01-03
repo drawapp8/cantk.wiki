@@ -41,6 +41,10 @@
 
 * **setSize(w, h)** 设置控件的大小。
 
+* **setFlipX(value)** 设置是否水平翻转。
+
+* **setFlipY(value)** 设置是否垂直翻转。
+
 * **getPositionInWindow()** 返回控件在窗口里的位置。
 
 * **setRotation(rotation)** 设置控件的旋转角度。
