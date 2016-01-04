@@ -3,7 +3,12 @@
 
 例如, 你想根据指针是否按下改变字体颜色。
 ```javascript
-this.style.textColor = this.pointerDown ? "Gold" : "Black";
+if(this.pointerDown) {
+    this.setTextColor("red");
+}
+else {
+    this.setTextColor("blue");
+}
 ```
 
 一般来说，以下属性可供改变:
