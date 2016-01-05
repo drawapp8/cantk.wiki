@@ -67,5 +67,6 @@ var win = this.getWindow();
 win.find("ui-particles-general").stop();
 ```
 ---
+**系统在载入粒子配置的文件的时候，默认读取配置文件内指定的图片名称，该图片必须和配置文件在同一目录下。**
 
 在线 [Particle Demo](http://www.tangide.com/apprun.html?appid=previewqq%E6%9E%97%E6%99%A8-721451296170210)
