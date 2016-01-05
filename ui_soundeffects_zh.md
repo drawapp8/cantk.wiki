@@ -11,10 +11,8 @@
 ---------------
 ### 方法
 * **play(name)** 播放name的音频文件。名字只要指定文件名，无需全路径。所有继承子UIElement的类都可以通过调用[UIElement](https://github.com/drawapp8/cantk/wiki/UIElement%E4%B8%AD%E6%96%87%E6%8E%A5%E5%8F%A3%E6%8F%8F%E8%BF%B0)的playSoundEffect(name)也可以实现播放音效，这里的play是对该方法的封装。
+* **isPlaying()** 是否使能音效播放功能。
 
 ---------------
 ### 事件
 * **onClick(point)** 反转音效静音/播放，如果静音，所有的音效都不会播放。
-
----------------
-### 示例
