@@ -18,4 +18,3 @@
 
 ---------------
 ### 示例
-[UISoundEffects示例](http://osgames.duapp.com/gamebuilder.php?appid=osgames1-191423021537646)
