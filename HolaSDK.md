@@ -4,9 +4,7 @@ Hola SDK
 
 ### 统计API(开发者需要自己调用下列函数)
 
-* **HolaSDK.gameStarted()** 游戏开始时调用此函数。
-
-* **HolaSDK.gameRestarted()** 重玩时调用此函数。
+* **HolaSDK.gameStarted(level)** 游戏开始时调用此函数。
 
 * **HolaSDK.gamePaused()** 游戏暂停时调用此函数。
 
