@@ -214,6 +214,20 @@ this.pickImage(function(name, url) {
 this.setTimeScale(0.1);
 ```
 
+* **playSoundEffect(name, onDone)** 播放音效。
+ + **name** 音效文件名，不用包含路径。
+ + **onDone** 播放音效完成后的回调函数。 
+
+* **playSoundMusic(name, onDone)** 播放背景音乐。
+ + **name** 背景音乐文件名，不用包含路径。
+ + **onDone** 播放背景音乐完成后的回调函数。
+
+* **stopSoundEffect(name)** 停止播放音效。
+ + **name** 音效文件名，不用包含路径。
+
+* **stopSoundMusic(name)** 停止播放背景音乐。
+ + **name** 背景音乐文件名，不用包含路径。
+
 * **setSoundEffectVolume(volume)** 设置音效的音量。
  + **volume** 音量，范围0到1。
 
@@ -227,6 +241,14 @@ this.setTimeScale(0.1);
 * **playSoundMusic(name, onDone)** 播放音乐。
  + **name** 音乐的文件名(不带路径)。
  + **onDone** 播放完成后的回调函数。
+
+* **setSoundEnable(enable)** 开启/禁止播放音效和背景音乐。
+
+* **getSoundEnable()** 当音效和背景音乐都禁止播放时，返回false，否则返回true。
+
+* **setSoundEffectsEnable(enable)** 开启/禁止播放音效。
+
+* **setSoundMusicsEnable(enable)** 开启/禁止播放背景音乐。
 
 * **getAppInfo()** 获取APP相关信息，返回类似下面的结构。
 ```
