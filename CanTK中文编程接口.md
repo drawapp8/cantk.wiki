@@ -78,7 +78,7 @@
 
 * [UIBitmapFontText](https://github.com/drawapp8/cantk/wiki/ui_bitmapfonttext_zh)
 
-* [UIParticles](https://github.com/drawapp8/cantk/wiki/ui_particles_zh)
+* [UIParticles](https://github.com/drawapp8/cantk/wiki/ui_particlesx_zh)
 
 * [UIFootprint](https://github.com/drawapp8/cantk/wiki/ui_footprint_zh)
 
