@@ -139,7 +139,7 @@
 
  + **zIndex** 位置序数。
 
-* **dupChild(name, zIndex)** 复制指定名称的child，并加入到子控件中。
+* **dupChild(name, zIndex)** 复制指定名称的child，并加入到子控件中。[示例](https://github.com/drawapp8/cantk/wiki/dupchild_zh)。
 
  + **name** child的名称。
 
