@@ -9,7 +9,7 @@ newImage.setPosition(10, 10);
 var win = this.getWindow();
 
 var newImage = win.dupChild("image");
-newImage.remove();
+newImage.remove(false, true);
 newImage.setPosition(0, 0);
 win.find("ball").addChild(newImage);
 ```
