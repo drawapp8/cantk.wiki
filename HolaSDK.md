@@ -11,8 +11,17 @@ Hola SDK
 * **HolaSDK.gameResumed()** 游戏恢复时调用此函数。
 
 * **HolaSDK.gameOver(score, level, duration)** 游戏结束时调用此函数。
+ + **score** 当前分数。
+ + **level** 当前游戏关卡。
+ + **duration** 游戏时间。
 
 * **HolaSDK.ping(score, level, duration)** 更新游戏状态。
+ + **score** 当前分数。
+ + **level** 当前游戏关卡。
+ + **duration** 游戏时间。
+
+### 退出游戏
+* **HolaSDK.exit()** 退出游戏，返回游戏大厅。
 
 ### 事件API(开发者根据需要注册下列事件)
 
