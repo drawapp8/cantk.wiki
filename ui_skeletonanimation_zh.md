@@ -4,19 +4,6 @@ UISkeleton 是骨骼动画，目前支持[DragonBones](https://github.com/Dragon
 它是[UIElement](https://github.com/drawapp8/cantk/wiki/ui_element_zh)的子类。
 
 ***
-### 属性
-
-* **skeletonJsonURL** 描述骨骼的JSON URL。
-
-* **textureJsonURL** 描述骨骼纹理的JSON URL。注意：DragonBones使用自己的格式，直接导出即可。Spine需要使用与Texture Packer的Json Hash兼容格式(不支持旋转)。
-
-* **textureURL** 骨骼纹理的URL。
-
-* **animationNames** 可选的动画名称
-
-* **animationName** 当前播放的动画名称
-
-* ****
 
 ### 成员函数。
 
