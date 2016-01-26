@@ -10,6 +10,7 @@
 * Ctrl+S 保存项目。
 * Ctrl++ 放大视图。
 * Ctrl+- 缩小视图。
+* Delete 删除。
 * 方向键 移动选中的控件。
 * Ctr+方向键 调整选中的控件的大小。
 * Alt+Left 选中前一个控件。
@@ -53,7 +54,12 @@
 * Shift+Up 向上选择。
 * Shift+Left 向左选择。
 * Shift+Right 向右选择。
-
-
+* Ctrl+Alt+S 对选中的内容按行排序。
+* Ctrl+D 删除当前行。
+* Ctrl+Shift+/ 块注释。
+* Ctrl+/ 行注释。
+* Delete 删除
+* Ctrl+[ 向做缩进。
+* Ctrl+] 向做缩进。
 
 
