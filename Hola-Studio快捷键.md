@@ -32,5 +32,28 @@
 * Ctrl+V 粘贴剪切板中的控件。
 
 ### 代码编辑器
+* Ctrl+C 拷贝选中的代码。
+* Ctrl+X 剪切选中的代码。
+* Ctrl+V 粘贴剪切板中的代码。
 * Ctrl+S 保存代码。
 * Ctrl+Q 隐藏代码编辑器。
+* Ctrl+F 查找。
+* Ctrl+H 替换。
+* Alt+E 跳到下一个错误。
+* Alt+Shift+E 跳到前一个错误。
+* Ctrl+A 全选。
+* Ctrl+L 跳到指定行。
+* Alt+L|Ctrl+F1 折叠/展开代码块。
+* Alt+Shift+L|Ctrl+Shift+F1折叠/展开代码块。
+* Home 跳到行首。
+* End 跳到行尾。
+* Ctrl+Home 跳到第一行。
+* Ctrl+End 跳到最后一行。
+* Shift+Down 向下选择。
+* Shift+Up 向上选择。
+* Shift+Left 向左选择。
+* Shift+Right 向右选择。
+
+
+
+
