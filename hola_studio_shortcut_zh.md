@@ -1,3 +1,6 @@
+Hola Studio快捷键
+------------------------------------
+
 ### 设计视图
 * F1 打开选中控件的API文档。
 * F2 显示代码编辑器(如果打开过)。
@@ -10,13 +13,13 @@
 * Ctrl+S 保存项目。
 * Ctrl++ 放大视图。
 * Ctrl+- 缩小视图。
-* Delete 删除。
+* Delete 删除选中的控件。
 * 方向键 移动选中的控件。
-* Ctr+方向键 调整选中的控件的大小。
+* Ctr+方向键 调整选中控件的大小。
 * Alt+Left 选中前一个控件。
 * Alt+Right 选中后一个控件。
-* Alt+Up 选中的父控件。
-* Alt+Down 选中的子控件。
+* Alt+Up 选中父控件。
+* Alt+Down 选中子控件。
 * Tab 选中后一个控件（循环）。
 * PageUp 切换到前一个窗口（循环）。
 * PageDown 切换到后一个窗口（循环）。
@@ -40,10 +43,10 @@
 * Ctrl+Q 隐藏代码编辑器。
 * Ctrl+F 查找。
 * Ctrl+H 替换。
-* Alt+E 跳到下一个错误。
-* Alt+Shift+E 跳到前一个错误。
 * Ctrl+A 全选。
 * Ctrl+L 跳到指定行。
+* Alt+E 跳到下一个错误。
+* Alt+Shift+E 跳到前一个错误。
 * Alt+L|Ctrl+F1 折叠/展开代码块。
 * Alt+Shift+L|Ctrl+Shift+F1折叠/展开代码块。
 * Home 跳到行首。
